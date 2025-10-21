@@ -1,4 +1,56 @@
-:root {
+@import "tailwindcss";
+
+
+@keyframes ripple {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+  70% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+}
+
+.animate-ripple {
+  animation: ripple 2.5s linear infinite;
+}
+
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-geist-sans: var(--font-geist-sans), sans-serif;
+  --font-geist-mono: var(--font-geist-mono), monospace;
+  --font-manrope: var(--font-manrope), serif;
+}
+
+
+
+
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 30s linear infinite;
+}
+
+.group:hover .animate-scroll {
+  animation-play-state: paused;
+}
+
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -39,4 +91,4 @@ a {
   html {
     color-scheme: dark;
   }
-}
+} */

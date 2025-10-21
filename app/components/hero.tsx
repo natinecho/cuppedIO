@@ -1,0 +1,217 @@
+import ButtonCard from "./Button";
+import Image from "next/image";
+import tropy from "@/public/images/trophy.svg";
+import topIcon from "@/public/images/TopIcon.svg";
+import { RiRobot2Fill } from "react-icons/ri";
+import { IoCloudy } from "react-icons/io5";
+import users from "@/public/images/users.svg";
+import user1 from "@/public/images/user1.svg";
+import user2 from "@/public/images/user2.svg";
+import user3 from "@/public/images/user3.svg";
+
+export default function CuppedHero() {
+  // Define colors for clarity
+  const darkBlue = "#09325E";
+  const youtubeEmbedUrl = "https://www.youtube.com/embed/h_gKVGi05go";
+
+  return (
+    <section className="relative bg-white pt-12 pb-10 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Top Badge */}
+        <div className="text-center mb-4">
+          <div className="flex flex-col items-center justify-center gap-2 px-4 py-2 rounded-full text-sm font-medium">
+            <div className="flex items-center text-[#09325E] font-bold text-lg  sm:text-xl gap-2">
+              <Image
+                src={topIcon}
+                alt="trophy"
+                width={14}
+                height={14}
+                className="-rotate-12"
+              />
+              Coding the Perfect Cup, From Bean to Brew ☕
+              <Image
+                src={topIcon}
+                alt="trophy"
+                width={14}
+                height={14}
+                className="scale-x-[-1]"
+              />
+            </div>
+            <div className="flex items-center text-gray-600 font-manrope gap-2">
+              <Image
+                src={tropy}
+                alt="trophy"
+                width={24}
+                height={24}
+                className="-rotate-12"
+              />
+              <div className="inline-flex gap-1 items-center text-lg ">
+                <span className="text-[#005FC5]">Nominated</span> among the
+                leading emerging agencies in{" "}
+                <span className="text-[#005FC5]">US & France</span>
+              </div>
+              <Image
+                src={tropy}
+                alt="trophy"
+                width={24}
+                height={24}
+                className="rotate-12"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Main Headline */}
+        <div className="text-center mb-8">
+          <h1 className=" text-4xl lg:text-5xl mb-4  tracking-tight leading-snug">
+            <span className="text-gray-900">Your Full Dev Team </span>
+            <Image
+              src={users}
+              alt="trophy"
+              width={64}
+              height={64}
+              className="-rotate-12 inline-block mx-2"
+            />
+            <span className="font-extrabold">in One Partner</span>
+          </h1>
+
+          <div className="flex w-[85%] items-center justify-center bg-white py-6 relative mx-auto">
+            {/* Dashed border frame */}
+            <div className="absolute top-4 left-20 right-20 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div>
+
+            {/* Corner circles */}
+            <div className="absolute top-4 left-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute top-4 right-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute bottom-4 left-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute bottom-4 right-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
+
+            {/* Main text */}
+            <h1 className="text-5xl font-bold text-[#0066CC] text-center">
+              Strategy, Design, Development, Scale
+            </h1>
+          </div>
+        </div>
+
+        {/* Description with Icons */}
+        <div className="text-center mb-8 max-w-3xl mx-auto">
+          <p className="text-lg text-[#454545] flex flex-wrap items-center justify-center gap-2">
+            <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-3xl" />
+            Turning <span className="font-medium text-xl"> ideas </span>into
+            <span className="font-medium text-xl">
+              AI Agents, Mobile Apps, SaaS, & CRMs
+            </span>
+            <IoCloudy className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-3xl" />
+          </p>
+          <p className="text-lg text-gray-700 mt-1">
+            <span className="text-blue-600 font-medium">
+              that deliver tangible outcomes.
+            </span>
+          </p>
+        </div>
+
+        {/* CTA Buttons */}
+        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-10">
+          {/* ButtonCard will use the gradient hover from previous steps */}
+          <ButtonCard
+            content="Schedule Your Call"
+            arrow={false}
+            calendar={true}
+          />
+          <button className="rounded-full border py-3 px-8 border-gray-300 text-gray-700 font-semibold hover:bg-gray-50 transition">
+            Learn More
+          </button>
+        </div>
+
+        {/* Trust Indicators */}
+        <div className="text-center mb-16">
+          <div className="flex flex-wrap items-center justify-center gap-2 text-sm text-gray-600">
+            <div className="flex items-center gap-2">
+              <div className="flex -space-x-2">
+                  <Image src = {user1}  alt="user images" className="left-20 w-8 h-8"/>
+                  <Image src = {user2}  alt="user images" className="left-20 w-8 h-8"/>
+                  <Image src = {user1}  alt="user images" className="left-20 w-8 h-8"/>
+                  <Image src = {user3}  alt="user images" className="left-20 w-8 h-8"/>
+              </div>
+              <span className="text-gray-700">Trusted by</span>
+              <span className="text-black font-semibold">
+                50+ Ambitious Teams & Founders
+              </span>
+            </div>
+            <span className="text-gray-400 hidden sm:inline">|</span>
+            <div className="flex items-center gap-1">
+              <span className="text-yellow-500">★★★★★</span>
+              <span className="text-black font-semibold">Rated 4.8/5</span>
+            </div>
+          </div>
+        </div>
+
+        {/* Main Showcase Image Container */}
+        <div className="relative w-full sm:px-4">
+          {/* Decorative dots - left (Preserved) */}
+          <div className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-24 block z-1">
+            <div className="grid grid-cols-16 gap-2 opacity-30">
+              {Array.from({ length: 128 }).map((_, i) => (
+                <div
+                  key={i}
+                  className="w-1.5 h-1.5 rounded-full"
+                  style={{
+                    backgroundColor:
+                      i % 3 === 0
+                        ? "#0066FF"
+                        : i % 3 === 1
+                        ? "#00CCFF"
+                        : "#0099FF",
+                  }}
+                ></div>
+              ))}
+            </div>
+          </div>
+
+          {/* Decorative dots - right (Preserved) */}
+          <div className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-24 block z-1">
+            <div className="grid grid-cols-16 gap-2 opacity-30">
+              {Array.from({ length: 128 }).map((_, i) => (
+                <div
+                  key={i}
+                  className="w-1.5 h-1.5 rounded-full z-0"
+                  style={{
+                    backgroundColor:
+                      i % 3 === 0
+                        ? "#0066FF"
+                        : i % 3 === 1
+                        ? "#00CCFF"
+                        : "#0099FF",
+                  }}
+                ></div>
+              ))}
+            </div>
+          </div>
+
+          {/* Main Frame */}
+          <div className="relative p-2 rounded-3xl  bg-white/50 border border-gray-100/80 z-10 shadow-[0_0_20px_5px_rgba(0,149,255,0.1),0_0_5px_2px_rgba(0,149,255,0.1)] sm:shadow-[0_0_40px_10px_rgba(0,149,255,0.2),0_0_10px_2px_rgba(0,149,255,0.2)]">
+            <div className="relative rounded-3xl overflow-hidden bg-gray-900 ">
+              <div className="aspect-video w-full h-64 sm:h-auto">
+                <iframe
+                  src={youtubeEmbedUrl}
+                  title="YouTube video player"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="w-full h-full"
+                ></iframe>
+              </div>
+
+              {/* Bottom Badge Overlay */}
+              <div className="absolute bottom-4 left-1/2 -translate-x-1/2">
+                <div className="px-2 sm:px-6 py-3 bg-gray-800/80 backdrop-blur-sm rounded-full border border-gray-700/50 shadow-lg">
+                  <span className="text-white text-sm font-medium">
+                    better than all these
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
