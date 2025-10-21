@@ -5,7 +5,7 @@ import startupfunding from "@/public/images/startupfunding.svg"
 
 export default function AboutInvestors() {
   return (
-    <section className="relative overflow-hidden py-20 px-4  bg-[#f8fcff]  rounded-2xl py-6 shadow-lg">
+    <section className="relative overflow-hidden  px-4  bg-[#f8fcff]  rounded-2xl py-6 shadow-lg">
       {/* soft radial highlight at top center */}
          <div 
         className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] pointer-events-none"
