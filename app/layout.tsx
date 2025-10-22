@@ -4,6 +4,7 @@ import "./globals.css";
 import NavBar from "./components/navBar";
 import Image from "next/image";
 import topoverlay from "@/public/images/topoverlay.svg";
+import Footer from "./components/Footer";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -36,8 +37,9 @@ export default function RootLayout({
       >
         <NavBar />
         <div>
-          <Image src={topoverlay} alt="" className="w-full absolute -top-1/4 left-0 z-1"/>
+          <Image src={topoverlay} alt="" className="w-full absolute -top-1/5 left-0 z-1"/>
           {children}</div>
+          <Footer />
       </body>
     </html>
   );

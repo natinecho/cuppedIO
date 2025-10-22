@@ -10,8 +10,7 @@ import user2 from "@/public/images/user2.svg";
 import user3 from "@/public/images/user3.svg";
 
 export default function CuppedHero() {
-  // Define colors for clarity
-  const darkBlue = "#09325E";
+  
   const youtubeEmbedUrl = "https://www.youtube.com/embed/h_gKVGi05go";
 
   return (
@@ -41,11 +40,9 @@ export default function CuppedHero() {
               <Image
                 src={tropy}
                 alt="trophy"
-                width={24}
-                height={24}
-                className="-rotate-12"
+                className="-rotate-12 w-3 h-3 sm:w-6 sm:h-6"
               />
-              <div className="inline-flex gap-1 items-center text-lg ">
+              <div className="inline-flex gap-0.5 items-center text-[9px] sm:text-lg ">
                 <span className="text-[#005FC5]">Nominated</span> among the
                 leading emerging agencies in{" "}
                 <span className="text-[#005FC5]">US & France</span>
@@ -53,9 +50,7 @@ export default function CuppedHero() {
               <Image
                 src={tropy}
                 alt="trophy"
-                width={24}
-                height={24}
-                className="rotate-12"
+                className="rotate-12 w-3 h-3 sm:w-6 sm:h-6 "
               />
             </div>
           </div>
@@ -63,30 +58,28 @@ export default function CuppedHero() {
 
         {/* Main Headline */}
         <div className="text-center mb-8">
-          <h1 className=" text-4xl lg:text-5xl mb-4  tracking-tight leading-snug">
+          <h1 className=" text-2xl sm:text-5xl mb-4  tracking-tight leading-snug">
             <span className="text-gray-900">Your Full Dev Team </span>
             <Image
               src={users}
               alt="trophy"
-              width={64}
-              height={64}
-              className="-rotate-12 inline-block mx-2"
+              className="-rotate-12 inline-block mx-2 w-10 h-10 sm:w-16 sm:h-16"
             />
             <span className="font-extrabold">in One Partner</span>
           </h1>
 
           <div className="flex w-[85%] items-center justify-center bg-white py-6 relative mx-auto">
             {/* Dashed border frame */}
-            <div className="absolute top-4 left-20 right-20 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div>
+            <div className="absolute top-4 left-4 sm:left-20 right-4 sm:right-20 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div>
 
             {/* Corner circles */}
-            <div className="absolute top-4 left-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
-            <div className="absolute top-4 right-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
-            <div className="absolute bottom-4 left-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
-            <div className="absolute bottom-4 right-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute top-4 left-4 sm:left-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute top-4 right-4 sm:right-20  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute bottom-4 left-4 sm:left-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute bottom-4 right-4 sm:right-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
-            <h1 className="text-5xl font-bold text-[#0066CC] text-center">
+            <h1 className="text-2xl sm:text-5xl font-bold text-[#0066CC] text-center">
               Strategy, Design, Development, Scale
             </h1>
           </div>
@@ -94,13 +87,13 @@ export default function CuppedHero() {
 
         {/* Description with Icons */}
         <div className="text-center mb-8 max-w-3xl mx-auto">
-          <p className="text-lg text-[#454545] flex flex-wrap items-center justify-center gap-2">
-            <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-3xl" />
-            Turning <span className="font-medium text-xl"> ideas </span>into
-            <span className="font-medium text-xl">
+          <p className="sm:text-lg text-[#454545] inline-flex  flex-wrap items-center justify-center gap-2">
+            <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-xl sm:text-3xl" />
+            Turning <span className="font-medium text-lg sm:text-xl"> ideas </span>into
+            <span className="font-medium text-lg sm:text-xl">
               AI Agents, Mobile Apps, SaaS, & CRMs
             </span>
-            <IoCloudy className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-3xl" />
+            <IoCloudy className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-xl sm:text-3xl" />
           </p>
           <p className="text-lg text-gray-700 mt-1">
             <span className="text-blue-600 font-medium">
@@ -132,10 +125,12 @@ export default function CuppedHero() {
                   <Image src = {user1}  alt="user images" className="left-20 w-8 h-8"/>
                   <Image src = {user3}  alt="user images" className="left-20 w-8 h-8"/>
               </div>
+              <div className="inline-flex">
               <span className="text-gray-700">Trusted by</span>
               <span className="text-black font-semibold">
                 50+ Ambitious Teams & Founders
               </span>
+              </div>
             </div>
             <span className="text-gray-400 hidden sm:inline">|</span>
             <div className="flex items-center gap-1">

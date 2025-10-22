@@ -1,0 +1,60 @@
+import Image, { StaticImageData } from "next/image";
+
+interface StepCardProps {
+  stepNumber: number;
+  title: string;
+  description: string;
+  timeInvestment: string;
+  iconSrc: StaticImageData | string; // allow imported images or URLs
+}
+
+export function StepCard({
+  stepNumber,
+  title,
+  description,
+  timeInvestment,
+  iconSrc,
+}: StepCardProps) {
+  return (
+    <div className="relative bg-linear-to-b from-[#0082d22b] to-[#EDF7FF] rounded-3xl p-6 sm:p-8 shadow-[0_10px_30px_rgba(2,6,23,0.06)] border border-gray-100 min-h-[260px] flex flex-col justify-between overflow-hidden">
+      {/* Icon in top-left */}
+      <div className="mb-4">
+        <div className="w-12 h-12 flex items-center justify-center bg-blue-50 text-blue-600 rounded-lg shadow-sm">
+          <Image
+            src={iconSrc}
+            alt={`Step ${stepNumber} icon`}
+            width={26}
+            height={26}
+          />
+        </div>
+      </div>
+
+      {/* Main Content */}
+      <div>
+        <div className="flex items-baseline gap-3 mb-3">
+          <span className="text-sm text-gray-500">Step {stepNumber}</span>
+          <h3 className="text-xl sm:text-2xl font-semibold text-gray-800">
+            {title}
+          </h3>
+        </div>
+
+        <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-4">
+          {description}
+        </p>
+
+        <div className="inline-block bg-blue-50 text-blue-700 text-sm font-medium px-3 py-1 rounded-full">
+          Your time investment: {timeInvestment}
+        </div>
+      </div>
+
+      {/* Large decorative number */}
+      <div
+        className="absolute bottom-3 right-3 text-[140px] sm:text-[180px] font-extrabold text-blue-50 opacity-80 pointer-events-none translate-x-1/4 translate-y-1/4 select-none"
+        style={{ lineHeight: 0.8 }}
+        aria-hidden="true"
+      >
+        {stepNumber}
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,83 @@
+import Image from "next/image";
+import logo from "@/public/images/logoFooter.svg";
+import ButtonCard from "./Button";
+
+export default function Footer() {
+  return (
+    <footer className="w-full bg-linear-to-t from-[#EAF3FA] to-white border-t border-gray-200 py-10 px-6 md:px-16 lg:px-24">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:justify-between md:items-start gap-10">
+        {/* Left - Logo */}
+        <div className="flex flex-col items-center md:items-start space-y-4">
+          <Image src={logo} alt="Cupped Logo" width={80} height={80} priority />
+          <p className="text-xs text-gray-600">
+            © 2025 Cupped. All rights reserved.
+          </p>
+        </div>
+
+        {/* Center - Links */}
+        <div className="flex flex-col sm:flex-row gap-10 text-center md:text-left">
+          <div>
+            <h4 className="font-semibold text-gray-900 mb-3">Our Services</h4>
+            <ul className="space-y-2 text-gray-700 text-sm">
+              <li>
+                <a href="#" className="hover:text-blue-600">
+                  Our Work
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-blue-600">
+                  Testimonials
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-blue-600">
+                  FAQ
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-blue-600">
+                  Blog
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-gray-900 mb-3">Legal</h4>
+            <ul className="space-y-2 text-gray-700 text-sm">
+              <li>
+                <a href="#" className="hover:text-blue-600">
+                  Privacy Policy
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-blue-600">
+                  Terms of Service
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Right - Newsletter */}
+        <div className="w-full md:w-1/3 max-w-sm">
+          <h4 className="font-semibold text-gray-900 mb-2">Newsletter</h4>
+          <p className="text-sm text-gray-700 mb-4">
+            Join our newsletter for product tips, tech insights, and exclusive
+            perks, brewed by Cupped.
+          </p>
+
+          <form className="space-y-3">
+            <input
+              type="email"
+              placeholder="Enter your email address ..."
+              className="w-full rounded-xl border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+            />
+
+            <ButtonCard content=" Let’s Talk?" arrow={false} calendar={true} />
+          </form>
+        </div>
+      </div>
+    </footer>
+  );
+}
