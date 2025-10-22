@@ -107,7 +107,7 @@ const NavBar = () => {
     { name: "Our Solutions", href: "#Experiance" },
     { name: "Case Studies", href: "#Skill" },
     { name: "About Us", href: "#Projects" },
-    { name: "Blog", href: "#Contact" },
+    { name: "Blog", href: "/blog" },
     { name: "FAQ", href: "#Contact" },
   ];
 
