@@ -1,14 +1,14 @@
 
-import pipedrive from "@/public/images/ourClients/pipedrive.svg";
-import adalo from "@/public/images/ourClients/adalo.svg";
-import clickup from "@/public/images/ourClients/clickup.svg";   
-import mondial from "@/public/images/ourClients/mondial.svg";
-import deskenjoy from "@/public/images/ourClients/deskenjoy.svg";
-import client1 from "@/public/images/ourClients/client1.svg";
-import walkup from "@/public/images/ourClients/walk-up.svg";
-import thelockedin from "@/public/images/ourClients/thelockedin.svg";
-import emile from "@/public/images/ourClients/emile.svg";
-import lookandfin from "@/public/images/ourClients/lookandfin.svg";
+import pipedrive from "../images/ourClients/pipedrive.svg";
+import adalo from "../images/ourClients/adalo.svg";
+import clickup from "../images/ourClients/clickup.svg";   
+import mondial from "../images/ourClients/mondial.svg";
+import deskenjoy from "../images/ourClients/deskenjoy.svg";
+import client1 from "../images/ourClients/client1.svg";
+import walkup from "../images/ourClients/walk-up.svg";
+import thelockedin from "../images/ourClients/thelockedin.svg";
+import emile from "../images/ourClients/emile.svg";
+import lookandfin from "../images/ourClients/lookandfin.svg";
 
 export const clients = [
   {
