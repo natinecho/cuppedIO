@@ -1,5 +1,5 @@
 import BlogHero from "../components/BlogHero";
-import BlogGrid from "../components/BlogGrid";
+// import BlogGrid from "../components/BlogGrid";
 import FeaturedArticle from "../components/FeaturedArticle";
 import MostPopular from "../components/MostPopular";
 import LatestInsights from "../components/LatestInsights";
@@ -9,7 +9,7 @@ export default function BlogPage() {
       <BlogHero />
       <FeaturedArticle />
       <MostPopular />
-      <LatestInsights />
+      <LatestInsights title="Latest insights and trends"/>
       {/* <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <BlogGrid />
       </section> */}

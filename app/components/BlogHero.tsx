@@ -1,5 +1,4 @@
-import Image from "next/image";
-import heroImg from "@/public/images/ourClients/walk-up.svg";
+
 
 export default function BlogHero() {
   return (

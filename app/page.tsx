@@ -4,7 +4,7 @@ import TheyTalkAboutUs from "./components/theyTalkAboutUs";
 import ProjectCarousel from "./components/ProjectCarousel";
 import Processes from "./components/processes";
 import CuppedMethod from "./components/CuppedMethod";
-import Web3Showcase from "./components/Web3Showcase";
+// import Web3Showcase from "./components/Web3Showcase";
 import FAQSection from "./components/FAQSection"; 
 import AboutUs from "./components/AboutUs";
 import Testimonials from "./components/Testimonials";
@@ -20,7 +20,7 @@ export default function Home() {
       <ProjectCarousel />
       <Processes />
       <CuppedMethod/>
-      <Web3Showcase/>
+      {/* <Web3Showcase/> */}
       <CaseStadies/>
       <AboutUs/>
       <Testimonials/>

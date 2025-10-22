@@ -1,8 +1,8 @@
 import { StepCard } from './stepcard';
-import seedIcon from '@/public/images/LogoHeader.svg';
-import bulbIcon from '@/public/images/LogoHeader.svg';
-import rocketIcon from '@/public/images/LogoHeader.svg';
-import growthIcon from '@/public/images/LogoHeader.svg';
+import seedIcon from '@/public/images/processes/discover.svg';
+import bulbIcon from '@/public/images/processes/craft.svg';
+import rocketIcon from '@/public/images/processes/shape.svg';
+import growthIcon from '@/public/images/processes/launch.svg';
 import ButtonCard from './Button';
 
 export default function Processes() {

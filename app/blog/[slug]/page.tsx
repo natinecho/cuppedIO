@@ -6,6 +6,8 @@ import user1 from "@/public/images/user1.svg";
 import React from "react";
 import type { ContentBlock } from "@/public/files/blogs";
 
+import LatestInsights from "@/app/components/LatestInsights";
+
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
@@ -21,9 +23,10 @@ export default async function BlogDetail({ params }: Props) {
   }
 
   return (
-  <article className="max-w-7xl mx-auto pt-20 pb-12">
-      {/* Top area: left circular back button and centered large title */}
-      <div className="relative mb-10">
+    <div>
+      <article className="max-w-7xl mx-auto pt-20 pb-12">
+        {/* Top area: left circular back button and centered large title */}
+        <div className="relative mb-10">
           {/* Arrow container (separate) */}
           <div className="absolute left-28 top-30">
             <Link
@@ -31,25 +34,12 @@ export default async function BlogDetail({ params }: Props) {
               className="relative flex items-center justify-center w-14 h-14 rounded-full bg-white shadow-md"
               aria-label="Back to blog list"
             >
-               {/* inline svg matching provided design: white circle, blue crescent, blue ring, and left arrow */}
-              <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
-                {/* blue crescent/shadow behind the white circle (lower-left) */}
-                <circle cx="20" cy="40" r="18" fill="#0D6BFF" />
-                {/* main white circle */}
-                <circle cx="32" cy="32" r="22" fill="#FFFFFF" />
-                {/* outer blue ring */}
-                <circle cx="32" cy="32" r="27" fill="none" stroke="#0D6BFF" strokeWidth="2" />
-
-                {/* straight horizontal shaft */}
-                <line x1="45" y1="32" x2="22" y2="32" stroke="#07121A" strokeWidth="3" strokeLinecap="round" />
-                {/* arrowhead */}
-                <polyline points="30,22 18,32 30,42" stroke="#07121A" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-              </svg>
+              {/* inline svg matching provided design: white circle, blue crescent, blue ring, and left arrow */}
+              <ArrowLeft size={24} className="text-[#09325E] cursor-pointer" />
             </Link>
           </div>
         </div>
-      <div className="mt-50 mb-10">
-
+        <div className="mt-50 mb-10">
           {/* Title + tags container (separate) */}
           <div className="text-center pt-6">
             <h1 className="sm:text-[60px] md:text-[55px] font-bold text-[#19487B] leading-tight max-w-5xl mx-auto">
@@ -69,20 +59,33 @@ export default async function BlogDetail({ params }: Props) {
           </div>
         </div>
 
-      {/* Single Hero Image */}
-      <div className="w-full flex justify-center mb-10">
-        <div className="max-w-6xl w-full rounded-2xl overflow-hidden">
-          <Image src={blog.heroImage} alt={blog.title} className="w-1300 h-auto" priority />
+        {/* Single Hero Image */}
+        <div className="w-full flex justify-center mb-10">
+          <div className="max-w-6xl w-full rounded-2xl overflow-hidden">
+            <Image
+              src={blog.heroImage}
+              alt={blog.title}
+              className="w-1300 h-auto"
+              priority
+            />
+          </div>
         </div>
-      </div>
 
-      {/* Body with left contributor panel and right article */}
-    <div className="w-full flex flex-col md:flex-row gap-8">
-        {/* Left contributor column (fixed width) */}
-        <aside className="md:w-52 shrink-0">
-            <div className="text-[#0D4E7A] text-xl font-medium mb-4">Contributor</div>
+        {/* Body with left contributor panel and right article */}
+        <div className="w-full flex flex-col md:flex-row gap-8">
+          {/* Left contributor column (fixed width) */}
+          <aside className="md:w-52 shrink-0">
+            <div className="text-[#0D4E7A] text-xl font-medium mb-4">
+              Contributor
+            </div>
             <div className="flex items-start gap-3 mb-4">
-              <Image src={user1} alt={blog.author} width={48} height={48} className="rounded-full" />
+              <Image
+                src={user1}
+                alt={blog.author}
+                width={48}
+                height={48}
+                className="rounded-full"
+              />
               <div className="max-w-[160px]">
                 <div className="text-xl mt-2">{blog.author}</div>
                 <div className="text-md text-gray-500">2 hours ago</div>
@@ -91,93 +94,132 @@ export default async function BlogDetail({ params }: Props) {
             <div className="w-[130px] h-px bg-gray-400 my-2 ml-16" />
             <div className="text-md text-gray-500 mb-1 ml-15">Reading Time</div>
             <div className="ml-21">{blog.readTime}</div>
-        </aside>
+          </aside>
 
-        {/* Right article column (main content) */}
-        <section className="prose prose-lg max-w-none text-[#6b6b6b] mt-8">
-          {(() => {
-            const isParagraph = (b: ContentBlock): b is { type: "paragraph"; text: string } => b.type === "paragraph";
-            const isImage = (b: ContentBlock): b is { type: "image"; src: string; alt?: string } => b.type === "image";
+          {/* Right article column (main content) */}
+          <section className="prose prose-lg max-w-none text-[#6b6b6b] mt-8">
+            {(() => {
+              const isParagraph = (
+                b: ContentBlock
+              ): b is { type: "paragraph"; text: string } =>
+                b.type === "paragraph";
+              const isImage = (
+                b: ContentBlock
+              ): b is { type: "image"; src: string; alt?: string } =>
+                b.type === "image";
 
-            const firstParagraphIndex = blog.content.findIndex(isParagraph);
-            const firstParagraph = firstParagraphIndex >= 0 ? (blog.content[firstParagraphIndex] as { type: "paragraph"; text: string }) : null;
-            return (
-              <>
-                {firstParagraph ? (
-                  <>
-                    <p className="mt-4 leading-7 text-xl">{firstParagraph.text}</p>
-                    <hr className="border-t border-gray-500 my-8" />
-
-                  </>
-                ) : null}
-
-                {blog.content.map((block: ContentBlock, idx: number) => {
-                  // skip the paragraph we already rendered
-                  if (idx === firstParagraphIndex) return null;
-
-                  // skip image blocks that reference the hero image path
-                  if (isImage(block)) {
-                    const src = block.src || "";
-                    if (src.includes("/images/blogs/") && src.includes("Blog")) {
-                      return null;
-                    }
-                  }
-
-                  if (block.type === "heading") {
-                    return (
-                      <h3 key={idx} className="text-2xl font-bold text-[#09325E] mt-6">
-                        {block.text}
-                      </h3>
-                    );
-                  }
-
-                  if (block.type === "paragraph") {
-                    return (
-                      <p key={idx} className="text-xl mt-4 leading-7 text-[#09325E]">
-                        {block.text}
+              const firstParagraphIndex = blog.content.findIndex(isParagraph);
+              const firstParagraph =
+                firstParagraphIndex >= 0
+                  ? (blog.content[firstParagraphIndex] as {
+                      type: "paragraph";
+                      text: string;
+                    })
+                  : null;
+              return (
+                <>
+                  {firstParagraph ? (
+                    <>
+                      <p className="mt-4 leading-7 text-xl">
+                        {firstParagraph.text}
                       </p>
-                    );
-                  }
+                      <hr className="border-t border-gray-500 my-8" />
+                    </>
+                  ) : null}
 
-                  if (block.type === "list") {
-                    return (
-                      <ul key={idx} className="text-xl list-disc ml-6 mt-4 text-[#09325E]">
-                        {block.items.map((it, i) => (
-                          <li key={i}>{it}</li>
-                        ))}
-                      </ul>
-                    );
-                  }
+                  {blog.content.map((block: ContentBlock, idx: number) => {
+                    // skip the paragraph we already rendered
+                    if (idx === firstParagraphIndex) return null;
 
-                  if (isImage(block)) {
-                    return (
-                      <div key={idx} className="my-6 rounded-lg overflow-hidden border-2 border-blue-200">
-                        <Image src={block.src} alt={block.alt || "blog image"} width={1200} height={600} className="w-full h-auto" />
-                      </div>
-                    );
-                  }
-
-                  return null;
-                })}
-
-                {/* Bottom divider and Return button */}
-                <hr className="border-t border-gray-300 my-10" />
-                <div className="not-prose">
-                  <Link
-                    href="/blog"
-                    className={
-                      "bg-[#09325E] text-white font-bold inline-flex w-fit items-center gap-2 rounded-full px-10 py-1 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
+                    // skip image blocks that reference the hero image path
+                    if (isImage(block)) {
+                      const src = block.src || "";
+                      if (
+                        src.includes("/images/blogs/") &&
+                        src.includes("Blog")
+                      ) {
+                        return null;
+                      }
                     }
-                  >
-                    <ArrowLeft size={16} />
-                    <span>Return to the blog</span>
-                  </Link>
-                </div>
-              </>
-            );
-          })()}
-        </section>
+
+                    if (block.type === "heading") {
+                      return (
+                        <h3
+                          key={idx}
+                          className="text-2xl font-bold text-[#09325E] mt-6"
+                        >
+                          {block.text}
+                        </h3>
+                      );
+                    }
+
+                    if (block.type === "paragraph") {
+                      return (
+                        <p
+                          key={idx}
+                          className="text-xl mt-4 leading-7 text-[#09325E]"
+                        >
+                          {block.text}
+                        </p>
+                      );
+                    }
+
+                    if (block.type === "list") {
+                      return (
+                        <ul
+                          key={idx}
+                          className="text-xl list-disc ml-6 mt-4 text-[#09325E]"
+                        >
+                          {block.items.map((it, i) => (
+                            <li key={i}>{it}</li>
+                          ))}
+                        </ul>
+                      );
+                    }
+
+                    if (isImage(block)) {
+                      return (
+                        <div
+                          key={idx}
+                          className="my-6 rounded-lg overflow-hidden border-2 border-blue-200"
+                        >
+                          <Image
+                            src={block.src}
+                            alt={block.alt || "blog image"}
+                            width={1200}
+                            height={600}
+                            className="w-full h-auto"
+                          />
+                        </div>
+                      );
+                    }
+
+                    return null;
+                  })}
+
+                  {/* Bottom divider and Return button */}
+                  <hr className="border-t border-gray-300 my-10" />
+                  <div className="not-prose">
+                    <Link
+                      href="/blog"
+                      className={
+                        "bg-[#09325E] text-white font-bold inline-flex w-fit items-center gap-2 rounded-full px-10 py-1 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
+                      }
+                    >
+                      <ArrowLeft size={16} />
+                      <span>Return to the blog</span>
+                    </Link>
+                  </div>
+                </>
+              );
+            })()}
+          </section>
+        </div>
+      </article>
+      <div>
+
+        <LatestInsights title = {"Similar Items"} />
       </div>
-    </article>
+    </div>
   );
 }

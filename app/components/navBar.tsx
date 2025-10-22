@@ -12,12 +12,12 @@ const NavBar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { name: "Our Work", href: "#Home" },
-    { name: "Our Solutions", href: "#Experiance" },
-    { name: "Case Studies", href: "#Skill" },
-    { name: "About Us", href: "#Projects" },
+    { name: "Our Work", href: "#ourwork" },
+    { name: "Our Solutions", href: "#oursolution" },
+    { name: "Case Studies", href: "#casestudies" },
+    { name: "About Us", href: "#aboutus" },
     { name: "Blog", href: "/blog" },
-    { name: "FAQ", href: "#Contact" },
+    { name: "FAQ", href: "#faq" },
   ];
 
   return (

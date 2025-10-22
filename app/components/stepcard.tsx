@@ -16,17 +16,17 @@ export function StepCard({
   iconSrc,
 }: StepCardProps) {
   return (
-    <div className="relative bg-linear-to-b from-[#0082d22b] to-[#EDF7FF] rounded-3xl p-6 sm:p-8 shadow-[0_10px_30px_rgba(2,6,23,0.06)] border border-gray-100 min-h-[260px] flex flex-col justify-between overflow-hidden">
+    <div className="relative bg-linear-to-br from-blue-50 to-white rounded-3xl p-6 sm:p-8 shadow-[0_10px_30px_rgba(2,6,23,0.06)] border border-gray-100 min-h-[260px] flex flex-col justify-between overflow-hidden">
       {/* Icon in top-left */}
       <div className="mb-4">
-        <div className="w-12 h-12 flex items-center justify-center bg-blue-50 text-blue-600 rounded-lg shadow-sm">
+        {/* <div className="w-12 h-12 flex items-center justify-center bg-blue-50 text-blue-600 rounded-lg shadow-sm"> */}
           <Image
             src={iconSrc}
             alt={`Step ${stepNumber} icon`}
-            width={26}
-            height={26}
+            width={44}
+            height={44}
           />
-        </div>
+        {/* </div> */}
       </div>
 
       {/* Main Content */}

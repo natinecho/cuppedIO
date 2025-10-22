@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import { Search } from "lucide-react";
 
@@ -65,9 +66,10 @@ export default function MostPopular() {
       {/* Articles Grid */}
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {filtered.map((article) => (
-          <div
+          <Link
             key={article.id}
-            className="bg-[#09325E] rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+            href="/blog/mobile-app-development-trends-2025"
+            className="bg-[#09325E] rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 block"
           >
             <div className="relative">
               <Image
@@ -92,7 +94,7 @@ export default function MostPopular() {
                 {article.description}
               </p>
             </div>
-          </div>
+          </Link>
         ))}
       </div>
     </div>

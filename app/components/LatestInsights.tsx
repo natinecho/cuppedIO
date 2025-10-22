@@ -1,8 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
-import { Search } from "lucide-react";
 
 const articles = [
   {
@@ -79,7 +79,7 @@ const articles = [
   },
 ];
 
-export default function LatestInsights() {
+export default function LatestInsights({title}: {title: string}) {
   const [search, setSearch] = useState("");
 
   const filtered = articles.filter((a) =>
@@ -93,7 +93,8 @@ export default function LatestInsights() {
         <div>
           <p className="text-sm text-gray-400 mb-1">• Blogs & articles</p>
           <h2 className="text-3xl font-semibold text-gray-900">
-            Latest insights and trends
+            {title ? title : ""}
+            
           </h2>
         </div>
 
@@ -102,9 +103,10 @@ export default function LatestInsights() {
       {/* Articles Grid */}
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {filtered.map((article) => (
-          <div
+          <Link
             key={article.id}
-            className="bg-[#D9D9D933] rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+            href="/blog/mobile-app-development-trends-2025"
+            className="bg-[#D9D9D933] rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 block"
           >
             <div className="relative">
               <Image
@@ -129,7 +131,7 @@ export default function LatestInsights() {
                 {article.description}
               </p>
             </div>
-          </div>
+          </Link>
         ))}
       </div>
     </div>
