@@ -4,24 +4,28 @@ import { useState, useEffect } from "react";
 import { ProjectCard } from "./ProjectCard";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Image from "next/image";
-import user2 from "@/public/images/clickupProject.svg";
+import clickup from "@/public/images/projects/clickupProject.svg";
+import limprente from "@/public/images/projects/limprente.svg";
+import twice from "@/public/images/projects/twice.svg";
+import vibemarketing from "@/public/images/projects/VibeMarketing.svg";
+import porteiro from "@/public/images/projects/Porteiro.svg";
+import sirenx from "@/public/images/projects/SirenX.svg";
+
 import ourworkheader from "@/public/images/ourWorkImage.svg";
 
 const projects = [
   {
     id: 1,
     title: "ClickUp",
-    description:
-      "We built an AI app builder powered by ClickUp AI via the",
-    image: user2,
+    description: "We built an AI app builder powered by ClickUp AI via the",
+    image: clickup,
     subtitle: "database",
   },
   {
     id: 2,
     title: "Twice",
-    description:
-      "Twice is an AI social app unifying ",
-    image: user2,
+    description: "Twice is an AI social app unifying ",
+    image: twice,
     subtitle: "networks, calls, messages, NFC and locations.",
   },
   {
@@ -29,7 +33,7 @@ const projects = [
     title: "VibeMarketing",
     description:
       "An interactive AI agent strategist for SaaS, brand campaigns, and ",
-    image: user2,
+    image: vibemarketing,
     subtitle: "social media growth.",
   },
   {
@@ -37,15 +41,14 @@ const projects = [
     title: "Porteiro",
     description:
       "Porteiro is an AI-powered platform for effortless service booking.",
-    image: user2,
+    image: porteiro,
     subtitle: "effortless service booking",
   },
   {
     id: 5,
     title: "Siren X",
-    description:
-      "Siren X is a secure all-in-one ",
-    image: user2,
+    description: "Siren X is a secure all-in-one ",
+    image: sirenx,
     subtitle: "CRM platform.",
   },
   {
@@ -53,7 +56,7 @@ const projects = [
     title: "L'imprimante",
     description:
       "L'imprimante is a SaaS copy-trading bot fully integrated with",
-    image: user2,
+    image: limprente,
     subtitle: " Telegram and MT5",
   },
 ];
@@ -109,26 +112,27 @@ export default function App() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
 
-        <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
-          <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de57] blur-3xl " />
-        </div>
-        <div className="absolute left-3/4 top-0  flex pointer-events-none">
-          <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de57] blur-3xl " />
-        </div>
-
         <div className="flex justify-center mb-4">
           <Image src={ourworkheader} alt="" className="w-14" />
         </div>
-        <div className="mb-6">
+        <div className="relative mb-6">
+          <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
+            <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de37] blur-3xl " />
+          </div>
+          <div className="absolute left-3/4 top-0  flex pointer-events-none">
+            <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de2a] blur-3xl " />
+          </div>
+          
           <div className="flex  gap-6 items-center justify-center mb-3">
-            <div className="h-[2px] w-8 sm:w-28 bg-[#dbeffd] rounded" />
-            <h3 className="text-2xl sm:text-4xl font-bold text-[#09325E]">
+            <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <h3 className="text-3xl sm:text-5xl font-bold text-[#09325E]">
               Our work
             </h3>
-            <div className="h-[2px] w-8 sm:w-28 bg-[#dbeffd] rounded" />
+            <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           </div>
           <p className="text-[#6b7280] text-center">
-            Real projects, real results. See what we&apos;ve built for our partners.
+            Real projects, real results. See what we&apos;ve built for our
+            partners.
           </p>
         </div>
 

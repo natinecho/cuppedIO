@@ -1,85 +1,46 @@
 "use client";
 
-import ButtonCard from "./Button";
+import ButtonCard from "./common/Button";
+import Image from "next/image";
+import allinone from "@/public/images/icons/allinoneIcon.svg";
 
 export default function Web3Showcase() {
-  const bubbles = [
-    { label: "Deposit", size: 48 },
-    { label: "Wallet", size: 36 },
-    { label: "Stablecoins", size: 40 },
-    { label: "Swap", size: 34 },
-    { label: "Private key", size: 42 },
-    { label: "dApp", size: 38 },
-    { label: "DOGE", size: 36 },
-    { label: "SHIB", size: 44 },
-  ];
-
   return (
-    <section className="py-12 px-6 sm:px-12 max-w-6xl mx-auto text-center">
-      <h3 className="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-2">
-        Web3 projects ? we build those too
-      </h3>
-      <p className="text-sm text-slate-500 mb-8">
-        Beyond AI, SaaS, and Mobile solutions, we partner with ambitious teams
-        to build and launch crypto & tokenization projects that push the
-        boundaries of innovation.
-      </p>
+    <section className=" px-4 md:px-8">
+      <div className="max-w-7xl mx-auto flex flex-col items-center gap-8">
+        <div className="w-full">
+          <div className="flex w-4/5  sm:w-[50%] items-center justify-center bg-white py-6 relative mx-auto">
+            {/* Dashed border frame */}
+            <div className="absolute top-4 left-4 sm:left-7 right-4 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div>
 
-      <div className="relative h-[360px] sm:h-[420px] mb-8">
-        {/* soft gradient background */}
-        <div className="absolute inset-0 bg-linear-to-br from-sky-50 to-violet-50 rounded-xl" />
+            {/* Corner circles */}
+            <div className="absolute top-4 left-4 sm:left-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute top-4 right-4 sm:right-7  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute bottom-4 left-4 sm:left-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute bottom-4 right-4 sm:right-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
-        <div className="relative w-full h-full">
-          {bubbles.map((b, i) => {
-            const left = 8 + ((i * 13) % 80); // basic distribution
-            const top = 10 + ((i * 17) % 70);
-            const delay = (i % 5) * 0.3;
-            return (
-              <div
-                key={i}
-                style={{
-                  left: `${left}%`,
-                  top: `${top}%`,
-                  animationDelay: `${delay}s`,
-                }}
-                className={`absolute transform -translate-x-1/2 -translate-y-1/2 animate-float`}
-              >
-                <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white shadow flex items-center justify-center">
-                    <div className="w-6 h-6 bg-blue-400 rounded-full" />
-                  </div>
+            {/* Main text */}
+            <h1 className="text-2xl sm:text-5xl font-bold text-[#0066CC] text-center gap-8">
+              Web3 projects? <br /> We build those too
+            </h1>
+          </div>
 
-                  <div className="hidden sm:block bg-white px-3 py-1 rounded-full text-xs shadow text-slate-600">
-                    {b.label}
-                  </div>
-                </div>
-              </div>
-            );
-          })}
+      
+          <p className="text-sm text-slate-500 mb-8 w-4/5 sm:w-1/2 text-center mx-auto">
+            Beyond AI, SaaS, and Mobile solutions, we partner with ambitious
+            teams to build and launch crypto & tokenization projects that push
+            the boundaries of innovation.
+          </p>
+
+          <div className="flex justify-center">
+            <ButtonCard content="Book a call" arrow={false} calendar={true} />
+          </div>
+        </div>
+
+        <div className="w-full flex justify-center">
+          <Image src={allinone} alt="" className="w-full" />
         </div>
       </div>
-
-      <div className="flex justify-center">
-        <ButtonCard content="Book a call" arrow={false} calendar={true} />
-      </div>
-
-      <style jsx>{`
-        .animate-float {
-          animation: float 6s ease-in-out infinite;
-        }
-
-        @keyframes float {
-          0% {
-            transform: translateY(0) translateX(0);
-          }
-          50% {
-            transform: translateY(-10px) translateX(4px);
-          }
-          100% {
-            transform: translateY(0) translateX(0);
-          }
-        }
-      `}</style>
     </section>
   );
 }

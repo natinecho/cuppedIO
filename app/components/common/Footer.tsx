@@ -23,22 +23,22 @@ export default function Footer() {
               <li>
                 <Link href="#" className="hover:text-blue-600">
                   Our Work
-                </Link> 
+                </Link>
               </li>
               <li>
                 <Link href="#" className="hover:text-blue-600">
                   Testimonials
-                </Link> 
+                </Link>
               </li>
               <li>
                 <Link href="#" className="hover:text-blue-600">
                   FAQ
-                </Link> 
+                </Link>
               </li>
               <li>
                 <Link href="#" className="hover:text-blue-600">
                   Blog
-                </Link> 
+                </Link>
               </li>
             </ul>
           </div>
@@ -49,12 +49,12 @@ export default function Footer() {
               <li>
                 <Link href="#" className="hover:text-blue-600">
                   Privacy Policy
-                </Link> 
+                </Link>
               </li>
               <li>
                 <Link href="#" className="hover:text-blue-600">
                   Terms of Service
-                </Link> 
+                </Link>
               </li>
             </ul>
           </div>

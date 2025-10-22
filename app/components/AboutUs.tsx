@@ -1,6 +1,6 @@
 "use client";
 
-import ButtonCard from './Button'; // Ensure ButtonCard is imported
+import ButtonCard from "./common/Button"; // Ensure ButtonCard is imported
 
 export default function AboutUs() {
   return (
@@ -16,9 +16,9 @@ export default function AboutUs() {
           <p>
             At <strong>Cupped</strong>, our leadership team is a{" "}
             <strong>powerful fusion</strong> of strategic thinkers, meticulous
-            designers, and expert developers. We don&apos;t just build software, we
-            engineer <strong>innovative solutions</strong> designed to meet the
-            rigorous demands of the market and the{" "}
+            designers, and expert developers. We don&apos;t just build software,
+            we engineer <strong>innovative solutions</strong> designed to meet
+            the rigorous demands of the market and the{" "}
             <strong>high expectations</strong> of investors.
           </p>
 

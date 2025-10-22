@@ -1,8 +1,7 @@
-
 import Link from "next/link";
 import casesData from "@/public/files/cases";
 import { ArrowLeft } from "lucide-react";
-import Button from "@/app/components/Button";
+import Button from "@/app/components/common/Button";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -11,12 +10,12 @@ export async function generateStaticParams() {
 }
 
 export default async function CasePage({ params }: Props) {
-    const { slug } = await params;
-    const caseItem = casesData.find((b) => b.slug === slug);
-  
-    if (!caseItem) {
-      return <div className="max-w-4xl mx-auto p-8">Case Study not found</div>;
-    }
+  const { slug } = await params;
+  const caseItem = casesData.find((b) => b.slug === slug);
+
+  if (!caseItem) {
+    return <div className="max-w-4xl mx-auto p-8">Case Study not found</div>;
+  }
 
   return (
     <div className="min-h-screen bg-white py-12 px-4 mt-28">

@@ -30,14 +30,16 @@ const NavBar = () => {
           <Link href={"/"}>
             <Image src={LogoHeader} alt="cupped.io" className="h-16" />
           </Link>
-          
+
           {/* Desktop Navigation Links */}
           <div className="flex items-center gap-1 text-[#09325E] text-lg font-semibold font-sans">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
-                className={`px-5 py-2 ${isactive === link.name.split(" ")[0] && "active_btn"} `}
+                className={`px-5 py-2 ${
+                  isactive === link.name.split(" ")[0] && "active_btn"
+                } `}
                 onClick={() => setIsActive(link.name.split(" ")[0])}
               >
                 {link.name}
@@ -68,43 +70,43 @@ const NavBar = () => {
         {/* =========================================================================
            MOBILE NAVBAR (Menu Header)
            ========================================================================= */}
-        <div className="w-[90%] flex md:hidden bg-[#0000000e] shadow-md backdrop-blur-xl text-black justify-between items-center px-6 py-1 rounded-full" >
-          
+        <div className="w-[90%] flex md:hidden bg-[#0000000e] shadow-md backdrop-blur-xl text-black justify-between items-center px-6 py-1 rounded-full">
           {/* Logo and Text */}
-          <Link href={"/"} className="flex items-center gap-2" onClick={() => setIsMenuOpen(false)}>
+          <Link
+            href={"/"}
+            className="flex items-center gap-2"
+            onClick={() => setIsMenuOpen(false)}
+          >
             <Image src={LogoHeader} alt="cupped.io" className="h-12" />
           </Link>
 
           {/* WhatsApp Button and Menu Icon */}
           <div className="flex items-center gap-2">
-            
             {/* WhatsApp Button with Ripple Effect */}
             <div className="relative flex items-center justify-center w-12 h-12">
               {/* Ripple layers (Mobile - scaled down) */}
               <span className="absolute inline-flex h-[130%] w-[130%] rounded-full bg-green-400 opacity-75 animate-ripple [animation-delay:0s]" />
               <span className="absolute inline-flex h-[110%] w-[110%] rounded-full bg-green-400 opacity-75 animate-ripple [animation-delay:0.8s]" />
               <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 animate-ripple [animation-delay:1.6s]" />
-              
+
               {/* WhatsApp Icon */}
-        
-            <button
+
+              <button
                 className="relative flex items-center justify-center h-12 w-12 rounded-full bg-[#0DA724] text-white hover:text-[#0DA724] hover:bg-white shadow-lg z-10"
                 aria-label="Chat on WhatsApp"
               >
-                <FaWhatsapp className="text-3xl" /> 
+                <FaWhatsapp className="text-3xl" />
               </button>
-
             </div>
-            
-            {/* Hamburger/Close Menu Button */}
-            <button 
-                aria-label="Toggle Menu" 
-                className="p-2 text-[#09325E]" 
-                onClick={() => setIsMenuOpen(!isMenuOpen)}
-            >
-                {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
 
+            {/* Hamburger/Close Menu Button */}
+            <button
+              aria-label="Toggle Menu"
+              className="p-2 text-[#09325E]"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+            >
+              {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
           </div>
         </div>
       </div>
@@ -112,7 +114,7 @@ const NavBar = () => {
       {/* =========================================================================
          MOBILE MENU LINKS DROPDOWN (New)
          ========================================================================= */}
-      <div 
+      <div
         className={`fixed top-0 left-0 w-[98%] py-3 rounded-b-2xl bg-white shadow-lg transition-transform duration-300 ease-in-out z-30 md:hidden pt-24 ${
           isMenuOpen ? "translate-y-8" : "-translate-y-full"
         }`}
@@ -123,7 +125,9 @@ const NavBar = () => {
               key={link.name}
               href={link.href}
               className={`w-full py-3 border-b border-gray-100 transition-colors duration-200 ${
-                isactive === link.name.split(" ")[0] ? "text-[#1268C4] font-bold" : "hover:text-[#1268C4]"
+                isactive === link.name.split(" ")[0]
+                  ? "text-[#1268C4] font-bold"
+                  : "hover:text-[#1268C4]"
               }`}
               onClick={() => {
                 setIsActive(link.name.split(" ")[0]);
@@ -134,9 +138,13 @@ const NavBar = () => {
             </Link>
           ))}
         </div>
-        
+
         <div className="px-6 mt-8">
-            <ButtonCard content="Schedule Your Call" arrow={true} calendar={true} />
+          <ButtonCard
+            content="Schedule Your Call"
+            arrow={true}
+            calendar={true}
+          />
         </div>
       </div>
     </>

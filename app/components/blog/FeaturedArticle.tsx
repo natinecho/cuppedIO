@@ -1,6 +1,6 @@
-import Image from 'next/image';
-import TagFilter from './TagFilter';
-import Button from './Button';
+import Image from "next/image";
+import TagFilter from "./TagFilter";
+import Button from "../common/Button";
 
 const FeaturedArticle = () => {
   return (
@@ -17,10 +17,17 @@ const FeaturedArticle = () => {
             />
           </div>
           <div className="p-8">
-            <span className="inline-block bg-blue-500 text-white text-xs font-semibold px-3 py-1 rounded-full uppercase">Last article</span>
-            <h2 className="mt-4 text-3xl font-bold text-gray-900">Omnem et comitatem et tysq proclivior habet</h2>
+            <span className="inline-block bg-blue-500 text-white text-xs font-semibold px-3 py-1 rounded-full uppercase">
+              Last article
+            </span>
+            <h2 className="mt-4 text-3xl font-bold text-gray-900">
+              Omnem et comitatem et tysq proclivior habet
+            </h2>
             <p className="mt-4 text-gray-600">
-              Omnem et comitatem et et proclivior habet omnem severitas autem amicitia liberior dulcior omnem autem sermonum ad re esse huc. Omnem et comitatem et et proclivior habet omnem severitas autem amicitia liberior dulcior omnem autem sermonum ad re esse huc.
+              Omnem et comitatem et et proclivior habet omnem severitas autem
+              amicitia liberior dulcior omnem autem sermonum ad re esse huc.
+              Omnem et comitatem et et proclivior habet omnem severitas autem
+              amicitia liberior dulcior omnem autem sermonum ad re esse huc.
             </p>
             <div className="mt-6">
               <Button content="Read more" arrow={false} calendar={false} />

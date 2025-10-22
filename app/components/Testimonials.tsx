@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import TestimonialCard from "./TestimonialCard";
-import ButtonCard from "./Button";
+import ButtonCard from "./common/Button";
 
 const items = [
   {
@@ -133,7 +133,7 @@ export default function Testimonials() {
   }, [slidesToShow]);
 
   return (
-    <section className="py-12 px-6 sm:px-12 max-w-7xl mx-auto text-center">
+    <section className="w-full px-6 sm:px-12 mx-auto text-center">
       <div className="mb-6">
         <div className="flex justify-center gap-2 mb-2">
           {Array.from({ length: 5 }).map((_, i) => (
@@ -155,8 +155,8 @@ export default function Testimonials() {
         </p>
       </div>
 
-      <div className="relative">
-        <div className="mx-12 overflow-hidden">
+      <div className="w-full relative">
+        <div className="overflow-hidden px-4 sm:px-12">
           <div
             ref={trackRef}
             className="flex transition-transform duration-500 ease-in-out"
@@ -172,7 +172,7 @@ export default function Testimonials() {
             {items.map((it, i) => (
               <div
                 key={i}
-                className="shrink-0 px-3"
+                className="shrink-0 px-3 box-border"
                 style={{ width: `${100 / slidesToShow}%` }}
               >
                 <TestimonialCard

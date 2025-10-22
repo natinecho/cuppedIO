@@ -6,7 +6,7 @@ import user1 from "@/public/images/user1.svg";
 import React from "react";
 import type { ContentBlock } from "@/public/files/blogs";
 
-import LatestInsights from "@/app/components/LatestInsights";
+import LatestInsights from "@/app/components/blog/LatestInsights";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -217,8 +217,7 @@ export default async function BlogDetail({ params }: Props) {
         </div>
       </article>
       <div>
-
-        <LatestInsights title = {"Similar Items"} />
+        <LatestInsights title={"Similar Items"} />
       </div>
     </div>
   );

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import girlOnComputer from "@/public/images/girloncomputer.svg";
-import ButtonCard from "./Button";
+import ButtonCard from "./common/Button";
 
 export default function VisionPanel() {
   return (
@@ -65,14 +65,14 @@ export default function VisionPanel() {
             </svg>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 p-8 md:p-12 relative">
+          <div className="flex flex-col-reverse sm:flex-row gap-8 p-8 md:p-12 relative">
             {/* Left Content */}
             <div className="flex flex-col justify-center space-y-6">
               <div className="space-y-4">
                 <h1 className="text-[#0a1f44]">Your vision matters</h1>
                 <p className="text-[#64748b]">
-                  Let&apos;s shape it together, from your concept to a project that
-                  reflects your vision.
+                  Let&apos;s shape it together, from your concept to a project
+                  that reflects your vision.
                 </p>
               </div>
 
@@ -96,6 +96,7 @@ export default function VisionPanel() {
               </div>
             </div>
           </div>
+          <div className="bg-[#DDE9F6] rounded-xl absolute -bottom-7 -left-6 z-1 h-10 w-1/2"></div>
         </div>
       </div>
     </div>

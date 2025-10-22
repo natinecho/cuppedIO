@@ -18,20 +18,21 @@ export default function AboutInvestors() {
         {/* Heading */}
         <div className="text-center mb-10 sm:mb-16">
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mb-6">
-            <div className="h-[2px] w-10 sm:w-24 bg-[#dbeffd] rounded" />
+            <span className="h-[2px] w-8 md:w-16 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+
             <h2 className="text-xl sm:text-4xl font-medium leading-snug text-center">
               We Build{" "}
               <span className="text-[#09325E] font-bold">
                 What Investors Want
               </span>
             </h2>
-            <div className="h-[2px] w-10 sm:w-24 bg-[#dbeffd] rounded" />
+            <span className="h-[2px] w-8 md:w-16 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           </div>
 
           <p className="text-gray-600 mx-auto leading-relaxed text-sm sm:text-lg max-w-2xl">
             We specialize in building the innovative products that attract
-            capital. Our focus is on creating investor-ready software that drives
-            valuation and secures funding.
+            capital. Our focus is on creating investor-ready software that
+            drives valuation and secures funding.
           </p>
         </div>
 
@@ -87,8 +88,8 @@ export default function AboutInvestors() {
                 <p className="text-gray-600 leading-relaxed text-xs sm:text-base">
                   Companies with proprietary technology{" "}
                   <span className="font-semibold text-black">
-                    (such as custom-built software platforms, CRMs, apps, or data
-                    systems)
+                    (such as custom-built software platforms, CRMs, apps, or
+                    data systems)
                   </span>{" "}
                   sell for up to{" "}
                   <span className="text-[#0b63d6] font-semibold">

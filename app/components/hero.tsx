@@ -1,4 +1,4 @@
-import ButtonCard from "./Button";
+import ButtonCard from "./common/Button";
 import Image from "next/image";
 import tropy from "@/public/images/trophy.svg";
 import topIcon from "@/public/images/TopIcon.svg";
@@ -10,7 +10,6 @@ import user2 from "@/public/images/user2.svg";
 import user3 from "@/public/images/user3.svg";
 
 export default function CuppedHero() {
-  
   const youtubeEmbedUrl = "https://www.youtube.com/embed/h_gKVGi05go";
 
   return (
@@ -89,7 +88,8 @@ export default function CuppedHero() {
         <div className="text-center mb-8 max-w-3xl mx-auto">
           <p className="sm:text-lg text-[#454545] inline-flex  flex-wrap items-center justify-center gap-2">
             <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-xl sm:text-3xl" />
-            Turning <span className="font-medium text-lg sm:text-xl"> ideas </span>into
+            Turning{" "}
+            <span className="font-medium text-lg sm:text-xl"> ideas </span>into
             <span className="font-medium text-lg sm:text-xl">
               AI Agents, Mobile Apps, SaaS, & CRMs
             </span>
@@ -120,16 +120,32 @@ export default function CuppedHero() {
           <div className="flex flex-wrap items-center justify-center gap-2 text-sm text-gray-600">
             <div className="flex items-center gap-2">
               <div className="flex -space-x-2">
-                  <Image src = {user1}  alt="user images" className="left-20 w-8 h-8"/>
-                  <Image src = {user2}  alt="user images" className="left-20 w-8 h-8"/>
-                  <Image src = {user1}  alt="user images" className="left-20 w-8 h-8"/>
-                  <Image src = {user3}  alt="user images" className="left-20 w-8 h-8"/>
+                <Image
+                  src={user1}
+                  alt="user images"
+                  className="left-20 w-8 h-8"
+                />
+                <Image
+                  src={user2}
+                  alt="user images"
+                  className="left-20 w-8 h-8"
+                />
+                <Image
+                  src={user1}
+                  alt="user images"
+                  className="left-20 w-8 h-8"
+                />
+                <Image
+                  src={user3}
+                  alt="user images"
+                  className="left-20 w-8 h-8"
+                />
               </div>
               <div className="inline-flex">
-              <span className="text-gray-700">Trusted by</span>
-              <span className="text-black font-semibold">
-                50+ Ambitious Teams & Founders
-              </span>
+                <span className="text-gray-700">Trusted by</span>
+                <span className="text-black font-semibold">
+                  50+ Ambitious Teams & Founders
+                </span>
               </div>
             </div>
             <span className="text-gray-400 hidden sm:inline">|</span>

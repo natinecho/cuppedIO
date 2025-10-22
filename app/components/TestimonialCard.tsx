@@ -14,7 +14,7 @@ export default function TestimonialCard({
   avatar,
 }: TestimonialCardProps) {
   return (
-    <div className="bg-linear-to-b from-[#FFFFFF] to-[#EDF7FF] rounded-3xl border border-[#C2E6FF] p-6 shadow-[0_10px_30px_rgba(2,6,23,0.04)] min-h-[220px] flex flex-col justify-between">
+    <div className="relative bg-linear-to-b from-[#FFFFFF] to-[#EDF7FF] rounded-3xl border border-[#C2E6FF] p-6 shadow-[0_10px_30px_rgba(2,6,23,0.04)] min-h-[220px] flex flex-col justify-between overflow-hidden">
       <div className="text-sm text-slate-700">{quote}</div>
 
       <div className="flex items-center gap-3 mt-4">
@@ -48,6 +48,7 @@ export default function TestimonialCard({
           <div className="text-xs text-slate-500">{role}</div>
         </div>
       </div>
+        <div className="bg-[#DDE9F6] rounded-xl absolute -bottom-5 -left-6 z-1 h-8 w-1/3"></div>
     </div>
   );
 }
