@@ -6,7 +6,7 @@ import mondial from "../images/ourClients/mondial.svg";
 import deskenjoy from "../images/ourClients/deskenjoy.svg";
 import client1 from "../images/ourClients/client1.svg";
 import walkup from "../images/ourClients/walk-up.svg";
-import thelockedin from "../images/ourClients/thelockedin.svg";
+// import thelockedin from "../images/ourClients/thelockedin.svg";
 import emile from "../images/ourClients/emile.svg";
 import lookandfin from "../images/ourClients/lookandfin.svg";
 
@@ -39,10 +39,10 @@ export const clients = [
     name: "walk-up", // Corresponds to @/public/images/ourClients/walk-up.svg
     image: walkup,
   },
-  {
-    name: "thelockedin", // Corresponds to @/public/images/ourClients/thelockedin.svg
-    image: thelockedin,
-  },
+  // {
+  //   name: "thelockedin", // Corresponds to @/public/images/ourClients/thelockedin.svg
+  //   image: thelockedin,
+  // },
   {
     name: "emile", // Corresponds to @/public/images/ourClients/emile.svg
     image: emile,
