@@ -8,7 +8,7 @@ import client1 from "@/public/images/ourClients/client1.svg";
 import walkup from "@/public/images/ourClients/walk-up.svg";
 import thelockedin from "@/public/images/ourClients/thelockedin.svg";
 import emile from "@/public/images/ourClients/emile.svg";
-import lookandfin from "@/public/images/ourClients/lookandfin.svg";
+import lookandfin from "@/public/images/ourClients/thelockedIn.svg";
 
 export const clients = [
   {
