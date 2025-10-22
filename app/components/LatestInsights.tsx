@@ -1,0 +1,137 @@
+"use client";
+
+import Image from "next/image";
+import { useState } from "react";
+import { Search } from "lucide-react";
+
+const articles = [
+  {
+    id: 1,
+    title: "Mobile App Development Trends 2025: 5 Keys to a Future-Proof App",
+    description:
+      "In 2025, the mobile app landscape is evolving at breakneck speed. Driven by powerful technological innovations and...",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+  {
+    id: 2,
+    title: "Lorempsumlorempsum",
+    description:
+      "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+  {
+    id: 3,
+    title: "Lorempsumlorempsum",
+    description:
+      "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+  {
+    id: 4,
+    title: "Mobile App Development Trends 2025: 5 Keys to a Future-Proof App",
+    description:
+      "In 2025, the mobile app landscape is evolving at breakneck speed. Driven by powerful technological innovations and...",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+  {
+    id: 5,
+    title: "Lorempsumlorempsum",
+    description:
+      "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+  {
+    id: 6,
+    title: "Lorempsumlorempsum",
+    description:
+      "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+  {
+    id: 7,
+    title: "Mobile App Development Trends 2025: 5 Keys to a Future-Proof App",
+    description:
+      "In 2025, the mobile app landscape is evolving at breakneck speed. Driven by powerful technological innovations and...",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+  {
+    id: 8,
+    title: "Lorempsumlorempsum",
+    description:
+      "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+  {
+    id: 9,
+    title: "Lorempsumlorempsum",
+    description:
+      "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+  },
+];
+
+export default function LatestInsights() {
+  const [search, setSearch] = useState("");
+
+  const filtered = articles.filter((a) =>
+    a.title.toLowerCase().includes(search.toLowerCase())
+  );
+
+  return (
+    <div className="max-w-7xl mx-auto px-4 py-12">
+      {/* Header */}
+      <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-10">
+        <div>
+          <p className="text-sm text-gray-400 mb-1">• Blogs & articles</p>
+          <h2 className="text-3xl font-semibold text-gray-900">
+            Latest insights and trends
+          </h2>
+        </div>
+
+      </div>
+
+      {/* Articles Grid */}
+      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        {filtered.map((article) => (
+          <div
+            key={article.id}
+            className="bg-[#D9D9D933] rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+          >
+            <div className="relative">
+              <Image
+                src={article.image}
+                alt={article.title}
+                width={400}
+                height={250}
+                className="rounded-2xl object-cover w-full h-56"
+              />
+              {article.isNew && (
+                <span className="absolute top-3 left-3 bg-blue-600 text-white text-xs font-semibold px-2 py-0.5 rounded-full">
+                  New
+                </span>
+              )}
+            </div>
+
+            <div className="bg-[#D9D9D933] text-black p-5 rounded-b-2xl">
+              <h3 className="font-semibold text-lg leading-snug mb-2">
+                {article.title}
+              </h3>
+              <p className="text-sm text-gray-600 line-clamp-2">
+                {article.description}
+              </p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
