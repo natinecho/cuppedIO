@@ -11,6 +11,7 @@ import Testimonials from "./components/Testimonials";
 import VisionPanel from "./components/VisionPanel";
 import CaseStadies from "./components/caseStudy";
 import BlogSection from "./components/ourBlogs";
+import Skills from "./components/skils";
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
       <Web3Showcase/>
       <CaseStadies/>
       <AboutUs/>
+      <Skills/>
       <Testimonials/>
       <BlogSection/>
       <VisionPanel/>

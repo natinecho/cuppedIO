@@ -6,57 +6,61 @@ import Link from "next/link";
 export default function Footer() {
   return (
     <footer className="absolute  w-full bg-linear-to-t from-[#EAF3FA] to-white border-t border-gray-200 py-10 px-6 md:px-16 lg:px-24">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:justify-between md:items-start gap-10">
-        {/* Left - Logo */}
-        <div className="flex flex-col items-center md:items-start space-y-4">
-          <Image src={logo} alt="Cupped Logo" width={80} height={80} priority />
-          <p className="text-xs text-gray-600">
-            © 2025 Cupped. All rights reserved.
-          </p>
-        </div>
-
+      <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row md:justify-between md:items-start gap-10">
         {/* Center - Links */}
-        <div className="flex flex-col sm:flex-row gap-10 text-center md:text-left">
-          <div>
-            <h4 className="font-semibold text-gray-900 mb-3">Our Services</h4>
-            <ul className="space-y-2 text-gray-700 text-sm">
-              <li>
-                <Link href="#" className="hover:text-blue-600">
-                  Our Work
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="hover:text-blue-600">
-                  Testimonials
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="hover:text-blue-600">
-                  FAQ
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="hover:text-blue-600">
-                  Blog
-                </Link>
-              </li>
-            </ul>
+        <div className="flex sm:w-[60%]  gap-10 sm:text-center md:text-left mb-4">
+          <div className="flex flex-col  items-start space-y-4">
+            <Image
+              src={logo}
+              alt="Cupped Logo"
+              width={80}
+              height={80}
+              priority
+              className="w-32 sm:w-40"
+            />
           </div>
+          <div className="flex justify-between gap-6 sm:gap-10">
+            <div>
+              <h4 className="font-semibold text-gray-900 mb-3">Our Services</h4>
+              <ul className="space-y-2 text-gray-700 text-sm">
+                <li>
+                  <Link href="#" className="hover:text-blue-600">
+                    Our Work
+                  </Link>
+                </li>
+                <li>
+                  <Link href="#" className="hover:text-blue-600">
+                    Testimonials
+                  </Link>
+                </li>
+                <li>
+                  <Link href="#" className="hover:text-blue-600">
+                    FAQ
+                  </Link>
+                </li>
+                <li>
+                  <Link href="#" className="hover:text-blue-600">
+                    Blog
+                  </Link>
+                </li>
+              </ul>
+            </div>
 
-          <div>
-            <h4 className="font-semibold text-gray-900 mb-3">Legal</h4>
-            <ul className="space-y-2 text-gray-700 text-sm">
-              <li>
-                <Link href="#" className="hover:text-blue-600">
-                  Privacy Policy
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="hover:text-blue-600">
-                  Terms of Service
-                </Link>
-              </li>
-            </ul>
+            <div>
+              <h4 className="font-semibold text-gray-900 mb-3">Legal</h4>
+              <ul className="space-y-2 text-gray-700 text-sm">
+                <li>
+                  <Link href="#" className="hover:text-blue-600">
+                    Privacy Policy
+                  </Link>
+                </li>
+                <li>
+                  <Link href="#" className="hover:text-blue-600">
+                    Terms of Service
+                  </Link>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
 
@@ -79,6 +83,9 @@ export default function Footer() {
           </form>
         </div>
       </div>
+      <p className="max-w-6xl mx-auto  text-gray-600">
+        © 2025 Cupped. All rights reserved.
+      </p>
     </footer>
   );
 }

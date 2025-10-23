@@ -1,205 +1,140 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
-import TestimonialCard from "./TestimonialCard";
-import ButtonCard from "./common/Button";
-
-const items = [
-  {
-    quote:
-      "Their team guided us from design to development with care and precision.",
-    author: "Client Name",
-    role: "Happy Client",
-  },
-  {
-    quote:
-      "Cupped transformed our AI concept into a product that actually works and delivers results.",
-    author: "Client Name",
-    role: "Happy Client",
-  },
-  {
-    quote:
-      "Thanks to Cupped, our app isn't just functional, it's scalable, user friendly, and built on a solid architecture.",
-    author: "Client Name",
-    role: "Happy Client",
-  },
-  {
-    quote:
-      "Cupped's team didn't just implement software, they optimized our workflows and provided a scalable solution.",
-    author: "Client Name",
-    role: "Happy Client",
-  },
-  {
-    quote:
-      "Cupped's team didn't just implement software, they optimized our workflows and provided a scalable solution.",
-    author: "Client Name",
-    role: "Happy Client",
-  },
-];
+import { Star } from "lucide-react";
+import { useState, useRef, useEffect } from "react";
+import { testimonials } from "@/public/files/testimonial";
+import Image from "next/image";
 
 export default function Testimonials() {
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const [slidesToShow, setSlidesToShow] = useState(3);
-  const trackRef = useRef<HTMLDivElement | null>(null);
-  const isDragging = useRef(false);
-  const startX = useRef(0);
-  const startTranslate = useRef(0);
+  const [currentPage, setCurrentPage] = useState(0);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
+  const totalPages = testimonials.length;
 
+  // ✅ Scroll to page when dot is clicked
+  const scrollToPage = (pageIndex: number) => {
+    const container = scrollContainerRef.current;
+    if (!container) return;
+
+    const containerWidth = container.offsetWidth;
+    container.scrollTo({
+      left: pageIndex * containerWidth,
+      behavior: "smooth",
+    });
+
+    setCurrentPage(pageIndex);
+  };
+
+  // ✅ Update dot state when scrolling manually
   useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth < 640) {
-        setSlidesToShow(1);
-      } else if (window.innerWidth < 1024) {
-        setSlidesToShow(2);
-      } else {
-        setSlidesToShow(3);
+    const container = scrollContainerRef.current;
+    if (!container) return;
+
+    const handleScroll = () => {
+      const containerWidth = container.offsetWidth;
+      const scrollLeft = container.scrollLeft;
+      const newPage = Math.round(scrollLeft / containerWidth);
+      if (newPage !== currentPage) {
+        setCurrentPage(newPage);
       }
     };
 
-    handleResize();
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
-
-  useEffect(() => {
-    const maxIndex = Math.max(0, items.length - slidesToShow);
-    if (currentSlide > maxIndex) setCurrentSlide(maxIndex);
-  }, [slidesToShow, currentSlide]);
-
-  const handleDotClick = (index: number) => {
-    const maxIndex = Math.max(0, items.length - slidesToShow);
-    setCurrentSlide(Math.min(index, maxIndex));
-  };
-
-  const getTranslateX = () => {
-    const cardWidth = 100 / slidesToShow;
-    return -(currentSlide * cardWidth);
-  };
-
-  // Pointer drag handlers
-  useEffect(() => {
-    const track = trackRef.current;
-    if (!track) return;
-
-    const onPointerDown = (e: PointerEvent) => {
-      isDragging.current = true;
-      startX.current = e.clientX;
-      // current translate in px
-      const transform = window.getComputedStyle(track).transform;
-      if (transform && transform !== "none") {
-        const match = transform.match(/matrix\((.+)\)/);
-        if (match) {
-          const values = match[1].split(", ");
-          startTranslate.current = parseFloat(values[4]);
-        } else startTranslate.current = 0;
-      } else {
-        startTranslate.current = 0;
-      }
-      (e.target as Element).setPointerCapture(e.pointerId);
-      track.style.transition = "none";
-    };
-
-    const onPointerMove = (e: PointerEvent) => {
-      if (!isDragging.current) return;
-      const dx = e.clientX - startX.current;
-      const newTranslate = startTranslate.current + dx;
-      track.style.transform = `translateX(${newTranslate}px)`;
-    };
-
-    const onPointerUp = (e: PointerEvent) => {
-      if (!isDragging.current) return;
-      isDragging.current = false;
-      const dx = e.clientX - startX.current;
-      const newTranslate = startTranslate.current + dx;
-      // compute nearest index
-      const container = track.parentElement as HTMLElement;
-      const slideWidth = container.clientWidth / slidesToShow;
-      const rawIndex = Math.round(-newTranslate / slideWidth);
-      const maxIndex = Math.max(0, items.length - slidesToShow);
-      const nextIndex = Math.min(Math.max(0, rawIndex), maxIndex);
-      track.style.transition = "";
-      setCurrentSlide(nextIndex);
-    };
-
-    track.addEventListener("pointerdown", onPointerDown);
-    window.addEventListener("pointermove", onPointerMove);
-    window.addEventListener("pointerup", onPointerUp);
-
-    return () => {
-      track.removeEventListener("pointerdown", onPointerDown);
-      window.removeEventListener("pointermove", onPointerMove);
-      window.removeEventListener("pointerup", onPointerUp);
-    };
-  }, [slidesToShow]);
+    container.addEventListener("scroll", handleScroll);
+    return () => container.removeEventListener("scroll", handleScroll);
+  }, [currentPage]);
 
   return (
-    <section className="w-full px-6 sm:px-12 mx-auto text-center">
-      <div className="mb-6">
-        <div className="flex justify-center gap-2 mb-2">
-          {Array.from({ length: 5 }).map((_, i) => (
-            <svg
-              key={i}
-              className="w-4 h-4 text-amber-400"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-            >
-              <path d="M12 .587l3.668 7.431L24 9.748l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.595 0 9.748l8.332-1.73z" />
-            </svg>
-          ))}
-        </div>
-        <h2 className="text-3xl font-extrabold text-slate-900">
-          Our clients say it better than we ever could
-        </h2>
-        <p className="text-sm text-slate-500 mt-2">
-          Stories from people who turned their ideas into successful projects
-        </p>
-      </div>
-
-      <div className="w-full relative">
-        <div className="overflow-hidden px-4 sm:px-12">
-          <div
-            ref={trackRef}
-            className="flex transition-transform duration-500 ease-in-out"
-            style={{
-              transform: `translateX(${
-                getTranslateX() *
-                (trackRef.current
-                  ? trackRef.current.parentElement!.clientWidth / 100
-                  : 1)
-              }px)`,
-            }}
-          >
-            {items.map((it, i) => (
-              <div
+    <section className="relative py-16 bg-white">
+       <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
+            <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de37] blur-3xl " />
+          </div>
+          <div className="absolute left-3/4 top-0  flex pointer-events-none">
+            <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de2a] blur-3xl " />
+          </div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Header */}
+        <div className="text-center mb-12">
+          <div className="flex justify-center gap-1 mb-4">
+            {[...Array(5)].map((_, i) => (
+              <Star
                 key={i}
-                className="shrink-0 px-3 box-border"
-                style={{ width: `${100 / slidesToShow}%` }}
+                className="w-6 h-6 fill-orange-500 text-orange-500"
+              />
+            ))}
+          </div>
+          <div className="flex gap-3 items-center justify-center">
+            <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+
+            <h2 className="text-[#09325E] text-4xl font-bold mb-3">
+              Our clients say it better than we ever could
+            </h2>
+            <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          </div>
+
+          <p className="text-gray-500">
+            Stories from people who turned their ideas into successful projects
+          </p>
+        </div>
+
+        {/* Testimonials */}
+        <div className="overflow-hidden">
+          <div
+            ref={scrollContainerRef}
+            className="flex gap-6 overflow-x-auto pb-4 mb-8 scroll-smooth snap-x snap-mandatory hide-scrollbar"
+          >
+            {testimonials.map((t, index) => (
+              <div
+                key={index}
+                className="shrink-0 w-full sm:w-80 snap-start bg-linear-to-b from-blue-50 to-transparent rounded-2xl border border-gray-200 p-6 hover:shadow-lg transition-all duration-300 flex flex-col"
               >
-                <TestimonialCard
-                  quote={it.quote}
-                  author={it.author}
-                  role={it.role}
-                />
+                <p className="text-gray-600 text-sm mb-6 grow">{t.text}</p>
+
+                <div className="mt-auto">
+                  <div className="rounded-xl p-4 -mx-2 -mb-2">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-full overflow-hidden shrink-0 bg-gray-200">
+                        <Image
+                          src={t.image}
+                          alt={t.name}
+                          width={40}
+                          height={40}
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                      <div>
+                        <div className="flex gap-1 mb-1">
+                          {[...Array(5)].map((_, i) => (
+                            <Star
+                              key={i}
+                              className="w-4 h-4 fill-orange-500 text-orange-500"
+                            />
+                          ))}
+                        </div>
+                        <div className="text-gray-900 text-sm">{t.name}</div>
+                        <div className="text-gray-500 text-xs">{t.title}</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             ))}
           </div>
         </div>
-      </div>
 
-      <div className="flex justify-center gap-3 mt-6">
-        {items.map((_, i) => (
-          <button
-            key={i}
-            onClick={() => handleDotClick(i)}
-            className={`w-3 h-3 rounded-full ${
-              i === currentSlide ? "bg-sky-600" : "bg-slate-200"
-            }`}
-          ></button>
-        ))}
-      </div>
-
-      <div className="flex justify-center mt-6">
-        <ButtonCard content="Book a call" arrow={false} calendar={true} />
+        {/* Dots */}
+        <div className="flex justify-center gap-2">
+          {[...Array(totalPages)].map((_, i) => (
+            <button
+              key={i}
+              onClick={() => scrollToPage(i)}
+              className={`h-2 rounded-full transition-all duration-300 ${
+                currentPage === i
+                  ? "w-8 bg-blue-600"
+                  : "w-2 bg-blue-200 hover:bg-blue-300"
+              }`}
+              aria-label={`Go to testimonial ${i + 1}`}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );
