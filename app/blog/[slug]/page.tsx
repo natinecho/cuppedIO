@@ -31,9 +31,7 @@ export default async function BlogDetail({ params }: Props) {
     <div>
       <article className=" w-11/12 sm:max-w-7xl  mx-auto">
         {/* Top area: left circular back button and centered large title */}
-        <div className="relative mb-10">
-          {/* Arrow container (separate) */}
-          <div className="absolute left-8 top-8 ">
+          <div className="absolute left-8 top-30 lg:left-24 ">
             <Link
               href="/blog"
               className="relative flex items-center justify-center w-14 h-14 rounded-full bg-white  shadow-lg transition-all active:scale-90 shadow-[#007EEB] "
@@ -43,6 +41,8 @@ export default async function BlogDetail({ params }: Props) {
               <ArrowLeft size={24} className="text-[#09325E] cursor-pointer" />
             </Link>
           </div>
+        <div className="relative mb-10">
+          {/* Arrow container (separate) */}
         </div>
         <div className="mt-50 mb-10">
           {/* Title + tags container (separate) */}
@@ -91,7 +91,7 @@ export default async function BlogDetail({ params }: Props) {
                 height={48}
                 className="rounded-full"
               />
-              <div className="max-w-[160px]">
+              <div className="max-w-40">
                 <div className="text-xl mt-2">{blog.author}</div>
                 <div className="text-md text-gray-500">2 hours ago</div>
               </div>
