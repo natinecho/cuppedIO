@@ -17,8 +17,8 @@ export default function AboutInvestors() {
       <div className="w-full max-w-6xl mx-auto px-2 sm:px-6">
         {/* Heading */}
         <div className="text-center mb-10 sm:mb-16">
-          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mb-6">
-            <span className="h-[2px] w-8 md:w-16 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-6 mb-6">
+            <span className="h-[2px] w-2 sm:w-16 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
 
             <h2 className="text-xl sm:text-4xl font-medium leading-snug text-center">
               We Build{" "}
@@ -26,7 +26,7 @@ export default function AboutInvestors() {
                 What Investors Want
               </span>
             </h2>
-            <span className="h-[2px] w-8 md:w-16 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-[2px] w-2 sm:w-16 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           </div>
 
           <p className="text-gray-600 mx-auto leading-relaxed text-sm sm:text-lg max-w-2xl">
@@ -46,7 +46,7 @@ export default function AboutInvestors() {
                 alt="functional mvp"
                 className="w-14 h-14 sm:w-16 sm:h-16 rotate-3 shrink-0"
               />
-              <div>
+              <div className="text-start">
                 <h3 className="text-base sm:text-2xl font-bold mb-3">
                   Power of a Functional MVP
                 </h3>
@@ -74,14 +74,14 @@ export default function AboutInvestors() {
           </article>
 
           {/* Right card */}
-          <article className="relative bg-white rounded-3xl border-2 border-[#C1E6FF] p-2 sm:p-4 md:p-6  min-h-[200px] sm:min-h-[400px] ">
+          <article className="relative h-64 sm:h-auto bg-white rounded-3xl border-2 border-[#C1E6FF] p-2 sm:p-4 md:p-6  min-h-[200px] sm:min-h-[400px] ">
             <div className="flex sm:flex-col items-start gap-4 sm:gap-6">
               <Image
                 src={startupfunding}
                 alt="startup funding"
                 className="w-14 h-14 sm:w-16 sm:h-16 rotate-3 shrink-0"
               />
-              <div>
+              <div className="text-start">
                 <h3 className="text-base sm:text-2xl font-bold mb-3">
                   Proprietary Tech Drives Startup Funding
                 </h3>

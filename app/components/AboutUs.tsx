@@ -4,14 +4,14 @@ import ButtonCard from "./common/Button"; // Ensure ButtonCard is imported
 
 export default function AboutUs() {
   return (
-    <section className="py-12 px-6 sm:px-12 max-w-5xl mx-auto">
+    <section className="px-6 sm:px-12 max-w-5xl mx-auto">
       <div className="bg-linear-to-br from-white to-sky-50 rounded-2xl p-10 border border-sky-100 shadow-[0_10px_30px_rgba(2,6,23,0.04)]">
         <div className="text-center mb-6 gap-3 flex items-center justify-center ">
-          <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <span className="h-[2px] w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           <h2 className="text-3xl sm:text-5xl font-extrabold text-[#09325E]">
             About Us
           </h2>
-          <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <span className="h-[2px] w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
         </div>
 
         <div className="text-sm text-slate-700 space-y-4 leading-relaxed">
@@ -26,9 +26,9 @@ export default function AboutUs() {
 
           <p>
             We build your{" "}
-            <a className="text-sky-600 font-semibold underline" href="#">
+            <span className="text-sky-600 font-semibold">
               Software, AI Agents, Trading Bots, Mobile Apps, and more
-            </a>
+            </span>
             , all designed to be fast, scalable, and impactful. Each product is
             crafted with precision to help businesses grow, attract users, and
             thrive in competitive markets.
@@ -40,10 +40,10 @@ export default function AboutUs() {
             raw idea, refines it with expertise, and delivers a polished product
             ready to serve its market. Our team is composed of highly skilled
             professionals with backgrounds in{" "}
-            <a className="text-sky-600 font-semibold underline" href="#">
+            <span className="text-sky-600 font-semibold">
               YC-backed startups, top tech companies, and innovation-driven
               ventures
-            </a>
+            </span>
             .
           </p>
 

@@ -46,13 +46,13 @@ export default function Processes() {
       <div className="text-center mb-10 mx-auto">
           <div className="flex w-4/5  sm:w-[50%] items-center justify-center bg-white py-6 relative mx-auto">
             {/* Dashed border frame */}
-            <div className="absolute top-4 left-4 sm:left-7 right-4 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div>
+            <div className="absolute top-4 left-2 sm:left-7 right-2 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div>
 
             {/* Corner circles */}
-            <div className="absolute top-4 left-4 sm:left-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
-            <div className="absolute top-4 right-4 sm:right-7  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
-            <div className="absolute bottom-4 left-4 sm:left-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
-            <div className="absolute bottom-4 right-4 sm:right-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute top-4 left-2 sm:left-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute top-4 right-2 sm:right-7  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute bottom-4 left-2 sm:left-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute bottom-4 right-2 sm:right-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
             <h1 className="text-2xl sm:text-5xl font-bold text-[#0066CC] text-center">
@@ -60,7 +60,7 @@ export default function Processes() {
             </h1>
           </div>
 
-        <p className="text-gray-500 w-4/5 sm:w-1/2 mx-auto">
+        <p className="text-gray-500 w-11/12 sm:w-1/2 mx-auto">
           Consider the journey like making a perfect cup of coffee : we guide
           you from the first idea to a fully brewed, scalable project.
         </p>

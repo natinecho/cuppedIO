@@ -5,7 +5,7 @@ import ButtonCard from "./common/Button";
 export default function VisionPanel() {
   return (
     <div className=" flex items-center justify-center ">
-      <div className="max-w-5xl w-full">
+      <div className="max-w-5xl w-11/12">
         {/* Main Card */}
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden relative">
           {/* Decorative Dots - Top Left */}

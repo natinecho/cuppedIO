@@ -66,10 +66,10 @@ export default function BlogSection() {
   };
 
   return (
-    <section className=" bg-white ">
+    <section className="bg-white ">
       <div className="max-w-6xl mx-auto px-6">
         {/* Header */}
-        <h2 className="text-5xl text-center font-bold text-[#09325E] mb-2">Our Blog</h2>
+        <h2 className="text-4xl sm:text-5xl text-center font-bold text-[#09325E] mb-2">Our Blog</h2>
         <p className="text-gray-500 mb-10 text-center">
           Insights, trends, and stories from the world of tech.
         </p>
@@ -77,7 +77,7 @@ export default function BlogSection() {
         {/* Blog Cards */}
         <div
           ref={scrollRef}
-          className="flex gap-6 overflow-x-auto pb-4 mb-8 scroll-smooth snap-x snap-mandatory hide-scrollbar"
+          className="w-full flex justify-center gap-6 overflow-x-auto pb-4 mb-4 scroll-smooth snap-x snap-mandatory hide-scrollbar"
         >
           {articles.map((article) => (
             <Link
@@ -113,7 +113,7 @@ export default function BlogSection() {
         </div>
 
         {/* 🔵 Pagination Dots */}
-        <div className="flex justify-center gap-2 mb-8">
+        <div className="flex justify-center gap-2 mb-4">
           {[...Array(totalPages)].map((_, index) => (
             <button
               key={index}

@@ -20,7 +20,7 @@ const CaseStudyCard = ({
 }: CaseStudyCardProps) => {
   return (
     // Card wrapper: bg-white is crucial to hide the dashed line
-    <div className="bg-white w-[370px] sm:w-96 p-6 rounded-2xl border text-center border-gray-200  flex flex-col h-full relative z-10 shadow-[0_0_10px_5px_rgba(0,149,255,0.1),0_0_5px_4px_rgba(0,149,255,0.1)]">
+    <div className="mx-auto bg-white w-[98%] sm:w-96 p-4 sm:p-6 rounded-2xl border text-center border-gray-200  flex flex-col h-full relative z-10 shadow-[0_0_10px_5px_rgba(0,149,255,0.1),0_0_5px_4px_rgba(0,149,255,0.1)]">
       {/* Card Header */}
       <div className="flex items-center justify-center gap-3 mb-4">
         <div className="shrink-0">{icon}</div>
@@ -44,7 +44,7 @@ const CaseStudyCard = ({
         </p>
         <Link
           href={caseLink}
-          className="inline-block w-1/3 text-center bg-[#266ACA] text-white font-semibold py-3 px-4 rounded-2xl hover:bg-blue-700 transition-colors"
+          className="inline-block w-32 sm:w-1/3 text-center bg-[#266ACA] text-white font-semibold py-3 px-4 rounded-2xl hover:bg-blue-700 transition-colors"
         >
           view case
         </Link>

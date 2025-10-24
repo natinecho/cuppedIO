@@ -4,22 +4,18 @@
 
 import React from "react";
 import CaseStudyCard from "./caseStudyCard";
-import { Bot, Truck, Gem, File, FileText, LayoutGrid } from "lucide-react";
+import { Gem, File, FileText, LayoutGrid } from "lucide-react";
 import { FaUser } from "react-icons/fa6";
-import { FaRobot } from "react-icons/fa6";
 
 import Image from "next/image";
 import phone_usecase from "@/public/images/phone_usecase.svg";
 import dashboard from "@/public/images/dashboard.svg";
 import cloud from "@/public/images/cloud.svg";
-import truck from "@/public/images/truck-front.svg"
+import truck from "@/public/images/truck-front.svg";
+import { RiRobot2Fill } from "react-icons/ri";
+import ourworkheader from "@/public/images/ourWorkImage.svg";
 
-// A placeholder for the custom diamond-shape icon at the top
-const TopIcon = () => (
-  <div className="bg-blue-600 p-2 rounded-lg inline-block text-white shadow-md">
-    <Gem size={24} />
-  </div>
-);
+
 
 // Placeholder for the dark UI mockup in Card 1
 const AiAgentVisual = () => (
@@ -38,16 +34,15 @@ const PhoneMockup = () => (
 const CaseStudies = () => {
   return (
     <section className="relative py-20  overflow-hidden">
-
       <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
         <div className="text-center mb-16">
           {/* This wrapper sits on top of the line, and its BG hides the line */}
-          <div className="inline-block mb-4 p-1 bg-gray-50 relative">
-            <TopIcon />
+          <div className="flex justify-center mb-4">
+            <Image src={ourworkheader} alt="" className="w-16 sm:w-20" />
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">
-            Cases studies
+            Case studies
           </h2>
           <p className="text-lg text-gray-600">
             From brief to business outcomes.
@@ -59,7 +54,9 @@ const CaseStudies = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Card 1: AI AGENT */}
             <CaseStudyCard
-              icon={<FaRobot className="w-12 h-12 text-[#266ACA]" />}
+              icon={
+                <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-3xl sm:text-3xl" />
+              }
               category="AI AGENT"
               title="Reducing repetitive tickets for a SaaS startup"
               footerText="We didn't expect results this fast."
@@ -95,7 +92,7 @@ const CaseStudies = () => {
               title="A unified platform for an accounting firm"
               footerText="Everything is smoother, faster, & less stressful."
               caseLink="/cases/software"
-              >
+            >
               <div className="flex flex-col gap-4 items-center">
                 <div className="flex bg-linear-to-b from-transparent justify-between to-[#DDEDFD] p-4 w-11/12 rounded-2xl">
                   <div className="text-center flex flex-col items-center justify-center">
@@ -115,9 +112,11 @@ const CaseStudies = () => {
                     <p className="mt-2 text-sm text-gray-600">Invoices</p>
                   </div>
                 </div>
-                <div className="w-11/12 flex justify-between text-center py-2 items-center">
+                <div className="w-[95%] sm:w-11/12 flex gap-3 justify-between text-center py-2 items-end">
                   <div className="bg-linear-to-b from-transparent  to-[#DDEDFD] p-4 rounded-2xl">
-                    <p className="text-2xl font-bold text-[#266ACA]">60%</p>
+                    <p className="text-xl sm:text-2xl font-bold text-[#266ACA]">
+                      60%
+                    </p>
                     <p className="text-sm text-gray-500">service time</p>
                   </div>
 
@@ -125,7 +124,9 @@ const CaseStudies = () => {
                     <FaUser className="text-5xl text-[#266ACA]" />
                   </div>
                   <div className="bg-linear-to-b from-transparent to-[#DDEDFD] p-4 rounded-2xl">
-                    <p className="text-2xl font-bold text-[#266ACA]">30%</p>
+                    <p className="text-xl sm:text-2xl font-bold text-[#266ACA]">
+                      30%
+                    </p>
                     <p className="text-sm text-gray-500">Customers</p>
                   </div>
                 </div>
@@ -144,14 +145,14 @@ const CaseStudies = () => {
                 {/* Metrics */}
                 <div className="flex-1 space-y-4">
                   <div className="bg-linear-to-b from-transparent to-[#DDEDFD] p-5 rounded-2xl">
-                    <p className="text-xl font-bold text-gray-900">
+                    <p className="sm:text-xl font-bold text-gray-900">
                       <span className="">2.5h</span> →
                       <span className="text-[#266ACA]">20min</span>
                     </p>
                     <p className="text-sm text-[#22222260]">Dispatch time</p>
                   </div>
                   <div className="bg-linear-to-b from-transparent to-[#DDEDFD] p-5 rounded-2xl">
-                    <p className="text-xl font-bold text-gray-900">
+                    <p className="sm:text-xl font-bold text-gray-900">
                       <span className="">$22k</span>/
                       <span className="text-[#266ACA]">yr saved</span>
                     </p>

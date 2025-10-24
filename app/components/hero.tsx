@@ -110,48 +110,50 @@ export default function CuppedHero() {
             arrow={false}
             calendar={true}
           />
-          <button className="rounded-full border py-3 px-8 border-gray-300 text-gray-700 font-semibold hover:bg-gray-50 transition">
+          <button className="rounded-full border py-3 px-8 border-gray-300 text-gray-700 font-semibold hover:bg-[#b8bdc063] transition">
             Learn More
           </button>
         </div>
 
         {/* Trust Indicators */}
         <div className="text-center mb-16">
-          <div className="flex flex-wrap items-center justify-center gap-2 text-sm text-gray-600">
-            <div className="flex items-center gap-2">
-              <div className="flex -space-x-2">
-                <Image
-                  src={user1}
-                  alt="user images"
-                  className="left-20 w-8 h-8"
-                />
-                <Image
-                  src={user2}
-                  alt="user images"
-                  className="left-20 w-8 h-8"
-                />
-                <Image
-                  src={user1}
-                  alt="user images"
-                  className="left-20 w-8 h-8"
-                />
-                <Image
-                  src={user3}
-                  alt="user images"
-                  className="left-20 w-8 h-8"
-                />
-              </div>
-              <div className="inline-flex">
-                <span className="text-gray-700">Trusted by</span>
+          <div className="flex  items-center justify-center gap-6 text-sm text-gray-600 text-center">
+            {/* Avatars */}
+            <div className="flex items-center -space-x-4 sm:-space-x-2">
+              <Image
+                src={user1}
+                alt="user1"
+                className="w-8 h-8 rounded-full border-2 border-white"
+              />
+              <Image
+                src={user2}
+                alt="user2"
+                className="w-8 h-8 rounded-full border-2 border-white"
+              />
+              <Image
+                src={user3}
+                alt="user3"
+                className="w-8 h-8 rounded-full border-2 border-white"
+              />
+            </div>
+
+            <div className="flex flex-wrap">
+              {/* Text that wraps naturally */}
+              <p className="text-gray-700 text-center leading-snug">
+                Trusted by{" "}
                 <span className="text-black font-semibold">
                   50+ Ambitious Teams & Founders
                 </span>
+              </p>
+
+              {/* Divider */}
+              <span className="hidden sm:inline text-gray-300">|</span>
+
+              {/* Rating */}
+              <div className="flex items-center gap-1">
+                <span className="text-yellow-500">★★★★★</span>
+                <span className="text-black font-semibold">Rated 4.8/5</span>
               </div>
-            </div>
-            <span className="text-gray-400 hidden sm:inline">|</span>
-            <div className="flex items-center gap-1">
-              <span className="text-yellow-500">★★★★★</span>
-              <span className="text-black font-semibold">Rated 4.8/5</span>
             </div>
           </div>
         </div>
@@ -212,8 +214,8 @@ export default function CuppedHero() {
               </div>
 
               {/* Bottom Badge Overlay */}
-              <div className="absolute bottom-4 left-1/2 -translate-x-1/2">
-                <div className="px-2 sm:px-6 py-3 bg-gray-800/80 backdrop-blur-sm rounded-full border border-gray-700/50 shadow-lg">
+              <div className="absolute bottom-2 sm:bottom-4 left-1/2 -translate-x-1/2">
+                <div className="px-2 sm:px-6 py-1 sm:py-3 bg-gray-800/80 backdrop-blur-sm rounded-full border border-gray-700/50 shadow-lg">
                   <span className="text-white text-sm font-medium">
                     better than all these
                   </span>

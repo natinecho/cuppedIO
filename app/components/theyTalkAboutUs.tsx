@@ -9,18 +9,18 @@ export default function TheyTalkAboutUs() {
     <section className="relative py-12 px-4">
       <div className="w-full max-w-5xl mx-auto text-center">
         <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
-          <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de28] blur-3xl " />
+          <div className="w-[50px] sm:w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de28] blur-3xl " />
         </div>
         <div className="absolute left-3/4 top-0  flex pointer-events-none">
-          <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de2e] blur-3xl " />
+          <div className="w-[50px] sm:w-[100px]  h-[200px] rounded-full bg-radial-glow bg-[#57a6de2e] blur-3xl " />
         </div>
 
         <div className="flex  gap-6 items-center justify-center mb-3">
-          <span className="h-[2px] w-24 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <span className="h-[2px] w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           <h3 className="text-2xl sm:text-4xl font-bold text-[#09325E]">
             They Talk About Us
           </h3>
-          <span className="h-[2px] w-24 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <span className="h-[2px] w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
         </div>
 
         {/* logos row (simple placeholders) */}

@@ -1,16 +1,17 @@
-"use client";
-
-import { useState, useEffect } from "react";
-import { ProjectCard } from "./ProjectCard";
+'use client'
+import { useState, useEffect, useRef, useCallback } from "react";
+// Assuming ProjectCard is in the same folder
+import { ProjectCard } from "./ProjectCard"; 
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Image from "next/image";
+
+// Import your images (paths are assumed correct)
 import clickup from "@/public/images/projects/clickupProject.svg";
 import limprente from "@/public/images/projects/limprente.svg";
 import twice from "@/public/images/projects/twice.svg";
 import vibemarketing from "@/public/images/projects/VibeMarketing.svg";
 import porteiro from "@/public/images/projects/Porteiro.svg";
 import sirenx from "@/public/images/projects/SirenX.svg";
-
 import ourworkheader from "@/public/images/ourWorkImage.svg";
 
 const projects = [
@@ -61,69 +62,139 @@ const projects = [
   },
 ];
 
+// Debounce utility function
+function debounce(func: () => void, wait: number) {
+let timeout: NodeJS.Timeout | null = null; // Initialize to null for safety
+
+  // The function returned by debounce is the one that takes time and context
+  return function executedFunction() {
+    const later = () => {
+      if (timeout !== null) {
+        clearTimeout(timeout);
+      }
+      func(); // Call the original function without arguments
+    };
+
+    if (timeout !== null) {
+      clearTimeout(timeout);
+    }
+    timeout = setTimeout(later, wait);
+  };
+}
+
 export default function App() {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [slidesToShow, setSlidesToShow] = useState(3);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
+  const totalSlides = projects.length;
 
+  // --- Responsive Slides Logic ---
   useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth < 640) {
-        setSlidesToShow(1);
-      } else if (window.innerWidth < 1024) {
-        setSlidesToShow(2);
-      } else {
-        setSlidesToShow(3);
-      }
+      if (window.innerWidth < 640) setSlidesToShow(1);
+      else if (window.innerWidth < 1024) setSlidesToShow(2);
+      else setSlidesToShow(3);
     };
-
     handleResize();
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  // Ensure currentSlide is within bounds when slidesToShow changes
-  useEffect(() => {
-    const maxIndex = Math.max(0, projects.length - slidesToShow);
-    if (currentSlide > maxIndex) setCurrentSlide(maxIndex);
-  }, [slidesToShow, currentSlide]);
+  // --- Helper: Get Card Width and Gap ---
+  // This calculates the total width one slide needs to scroll
+  const getScrollWidth = () => {
+    if (!scrollContainerRef.current) return 0;
+    const card = scrollContainerRef.current.children[0] as HTMLElement;
+    if (!card) return 0;
+    
+    const cardWidth = card.clientWidth;
+    // Get gap from the parent's style (gap-6 = 1.5rem = 24px)
+    const gap = parseFloat(getComputedStyle(scrollContainerRef.current).gap) || 24;
+    return cardWidth + gap;
+  };
 
+  // --- Helper: Programmatic Scrolling ---
+  const scrollToSlide = (index: number) => {
+    if (!scrollContainerRef.current) return;
+    const scrollWidth = getScrollWidth();
+    scrollContainerRef.current.scrollTo({
+      left: index * scrollWidth,
+      behavior: "smooth",
+    });
+  };
+
+  // --- Resize Correction ---
+  // If window resizes, correct the slide index and scroll position
+  useEffect(() => {
+    const maxIndex = Math.max(0, totalSlides - slidesToShow);
+    if (currentSlide > maxIndex) {
+      setCurrentSlide(maxIndex);
+      scrollToSlide(maxIndex);
+    }
+  }, [slidesToShow, currentSlide, totalSlides]);
+
+  // --- Handlers: Buttons and Dots ---
   const handlePrev = () => {
-    setCurrentSlide((prev) => (prev === 0 ? 0 : prev - 1));
+    const newIndex = Math.max(0, currentSlide - 1);
+    scrollToSlide(newIndex);
+    // We don't need setCurrentSlide here, onScroll will handle it
   };
 
   const handleNext = () => {
-    const maxIndex = Math.max(0, projects.length - slidesToShow);
-    setCurrentSlide((prev) => (prev >= maxIndex ? maxIndex : prev + 1));
+    const maxIndex = Math.max(0, totalSlides - slidesToShow);
+    const newIndex = Math.min(maxIndex, currentSlide + 1);
+    scrollToSlide(newIndex);
   };
 
   const handleDotClick = (index: number) => {
-    const maxIndex = Math.max(0, projects.length - slidesToShow);
-    setCurrentSlide(Math.min(index, maxIndex));
+    const maxIndex = Math.max(0, totalSlides - slidesToShow);
+    const newIndex = Math.min(index, maxIndex);
+    scrollToSlide(newIndex);
   };
 
-  const getTranslateX = () => {
-    const cardWidth = 100 / slidesToShow;
-    // Left-align slides so the first slide starts at the left edge.
-    return -(currentSlide * cardWidth);
-  };
+  // --- Handler: OnScroll (Source of Truth) ---
+  // This updates the state based on the *actual* scroll position
+  const handleScroll = useCallback(() => {
+    if (!scrollContainerRef.current) return;
+    
+    const scrollWidth = getScrollWidth();
+    if (scrollWidth === 0) return;
+
+    const scrollLeft = scrollContainerRef.current.scrollLeft;
+    const slide = Math.round(scrollLeft / scrollWidth);
+    
+    // Prevent over-scrolling from setting a bad index
+    const maxIndex = Math.max(0, totalSlides - slidesToShow);
+    const boundedSlide = Math.min(Math.max(0, slide), maxIndex);
+    
+    setCurrentSlide(boundedSlide);
+  }, [slidesToShow, totalSlides]);
+
+  // Debounce the scroll handler to avoid janky state updates during animation
+  const debouncedHandleScroll = useCallback(debounce(handleScroll, 100), [handleScroll]);
+
+  // --- Button Disabled State ---
+  const isAtStart = currentSlide === 0;
+  const isAtEnd = currentSlide >= totalSlides - slidesToShow;
 
   return (
-    <div className=" px-4">
+    <div className="px-6">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
-
         <div className="flex justify-center mb-4">
-          <Image src={ourworkheader} alt="" className="w-14" />
+          <Image src={ourworkheader} alt="" className="w-16 sm:w-20" />
         </div>
+
         <div className="relative mb-6">
+          {/* ... (Your background blur divs) ... */}
           <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
-            <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de37] blur-3xl " />
+            <div className="w-[100px] h-[200px] rounded-full bg-[#57a6de37] blur-3xl " />
           </div>
-          <div className="absolute left-3/4 top-0  flex pointer-events-none">
-            <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de2a] blur-3xl " />
+          <div className="absolute left-3/4 top-0 flex pointer-events-none">
+            <div className="w-[100px] h-[200px] rounded-full bg-[#57a6de2a] blur-3xl " />
           </div>
-          
-          <div className="flex  gap-6 items-center justify-center mb-3">
+
+          <div className="flex gap-6 items-center justify-center mb-3">
             <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
             <h3 className="text-3xl sm:text-5xl font-bold text-[#09325E]">
               Our work
@@ -137,14 +208,14 @@ export default function App() {
         </div>
 
         {/* Carousel */}
-        <div className="relative">
+        <div className="relative select-none">
           {/* Navigation Arrows */}
           <button
             onClick={handlePrev}
-            disabled={currentSlide === 0}
-            aria-disabled={currentSlide === 0}
-            className={`absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center transition-colors ${
-              currentSlide === 0
+            disabled={isAtStart}
+            aria-disabled={isAtStart}
+            className={`absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center transition-all active:scale-90  shadow-[#007EEB] ${
+              isAtStart
                 ? "opacity-50 cursor-not-allowed"
                 : "hover:bg-gray-50"
             }`}
@@ -155,14 +226,10 @@ export default function App() {
 
           <button
             onClick={handleNext}
-            disabled={
-              currentSlide >= Math.max(0, projects.length - slidesToShow)
-            }
-            aria-disabled={
-              currentSlide >= Math.max(0, projects.length - slidesToShow)
-            }
-            className={`absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center transition-colors ${
-              currentSlide >= Math.max(0, projects.length - slidesToShow)
+            disabled={isAtEnd}
+            aria-disabled={isAtEnd}
+            className={`absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center transition-all active:scale-90 shadow-[#007EEB]  ${
+              isAtEnd
                 ? "opacity-50 cursor-not-allowed"
                 : "hover:bg-gray-50"
             }`}
@@ -172,34 +239,33 @@ export default function App() {
           </button>
 
           {/* Slider */}
-          <div className="mx-12 overflow-hidden">
-            <div
-              className="flex transition-transform duration-500 ease-in-out"
-              style={{
-                transform: `translateX(${getTranslateX()}%)`,
-              }}
-            >
-              {projects.map((project) => (
-                <div
-                  key={project.id}
-                  className="shrink-0"
-                  style={{ width: `${100 / slidesToShow}%` }}
-                >
-                  <ProjectCard
-                    title={project.title}
-                    description={project.description}
-                    image={project.image}
-                    subtitle={project.subtitle}
-                  />
-                </div>
-              ))}
-            </div>
+          <div
+            className="mx-8 overflow-x-auto hide-scrollbar scroll-smooth snap-x snap-mandatory flex gap-3 cursor-grab active:cursor-grabbing touch-pan-x"
+            ref={scrollContainerRef}
+            onScroll={debouncedHandleScroll}
+          >
+            {projects.map((project) => (
+              <div
+                key={project.id}
+                className="snap-start shrink-0 w-full sm:w-96 "
+              >
+                <ProjectCard
+                  title={project.title}
+                  description={project.description}
+                  image={project.image}
+                  subtitle={project.subtitle}
+                />
+              </div>
+            ))}
           </div>
         </div>
+      </div>
 
-        {/* Pagination Dots */}
-        <div className="flex justify-center gap-2 mt-2">
-          {projects.map((_, index) => (
+      {/* Pagination Dots */}
+      <div className="flex justify-center gap-2 mt-6">
+        {/* We only need (totalSlides - slidesToShow + 1) dots */}
+        {Array.from({ length: Math.max(0, totalSlides - slidesToShow + 1) }).map(
+          (_, index) => (
             <button
               key={index}
               onClick={() => handleDotClick(index)}
@@ -210,8 +276,8 @@ export default function App() {
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />
-          ))}
-        </div>
+          )
+        )}
       </div>
     </div>
   );

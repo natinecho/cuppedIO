@@ -4,7 +4,7 @@ import { useState } from "react";
 import FAQItem from "./FAQItem";
 
 export default function FAQSection() {
-  const [openId, setOpenId] = useState<number | null>(1);
+  const [openId, setOpenId] = useState<number | null>(0);
 
   const faqs = [
     {
@@ -34,7 +34,7 @@ export default function FAQSection() {
   return (
     <section className=" px-6 py-12 sm:px-12 max-w-6xl mx-auto">
       <div className="text-center mb-8">
-        <h2 className="text-5xl font-extrabold text-[#09325E]">
+        <h2 className="text-3xl sm:text-5xl font-extrabold text-[#09325E]">
           Frequently Asked Questions
         </h2>
       </div>

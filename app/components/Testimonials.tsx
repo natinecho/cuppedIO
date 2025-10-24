@@ -45,10 +45,10 @@ export default function Testimonials() {
   return (
     <section className="relative py-16 bg-white">
        <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
-            <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de37] blur-3xl " />
+            <div className="w-[50px] sm:w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de37] blur-3xl " />
           </div>
           <div className="absolute left-3/4 top-0  flex pointer-events-none">
-            <div className="w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de2a] blur-3xl " />
+            <div className="w-[50px] sm:w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de2a] blur-3xl " />
           </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -64,7 +64,7 @@ export default function Testimonials() {
           <div className="flex gap-3 items-center justify-center">
             <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
 
-            <h2 className="text-[#09325E] text-4xl font-bold mb-3">
+            <h2 className="text-[#09325E] text-2xl sm:text-4xl font-bold mb-3">
               Our clients say it better than we ever could
             </h2>
             <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
