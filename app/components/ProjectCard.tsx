@@ -6,6 +6,7 @@ interface ProjectCardProps {
   description: string;
   image: string;
   subtitle?: string;
+  slug:string;
 }
 
 export function ProjectCard({
@@ -13,6 +14,7 @@ export function ProjectCard({
   description,
   image,
   subtitle,
+  slug
 }: ProjectCardProps) {
   return (
     <div className="p-2 sm:p-3">
@@ -40,7 +42,7 @@ export function ProjectCard({
             <span className="text-[#007EEB] font-bold">{subtitle}</span>
           </p>
           <div className="absolute bottom-3 right-4">
-            <ButtonCard content="View More" arrow={false} calendar={false} />
+            <ButtonCard content="View More" arrow={false} calendar={false} href={`/projects/${slug}`} />
           </div>
         </div>
       </div>

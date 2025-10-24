@@ -7,6 +7,7 @@ import React from "react";
 import type { ContentBlock } from "@/public/files/blogs";
 
 import LatestInsights from "@/app/components/blog/LatestInsights";
+import notfoundIcon from "@/public/images/404_Error_Page.svg";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -19,19 +20,23 @@ export default async function BlogDetail({ params }: Props) {
   const blog = blogs.find((b) => b.slug === slug);
 
   if (!blog) {
-    return <div className="max-w-4xl mx-auto p-8">Blog not found</div>;
+    return (
+      <div className="flex items-center justify-center min-h-screen">
+        <Image src={notfoundIcon} alt="404 not found" className="w-90" />;
+      </div>
+    );
   }
 
   return (
     <div>
-      <article className="max-w-7xl mx-auto pt-20 pb-12">
+      <article className=" w-11/12 sm:max-w-7xl  mx-auto">
         {/* Top area: left circular back button and centered large title */}
         <div className="relative mb-10">
           {/* Arrow container (separate) */}
-          <div className="absolute left-28 top-30">
+          <div className="absolute left-8 top-8 ">
             <Link
               href="/blog"
-              className="relative flex items-center justify-center w-14 h-14 rounded-full bg-white shadow-md"
+              className="relative flex items-center justify-center w-14 h-14 rounded-full bg-white  shadow-lg transition-all active:scale-90 shadow-[#007EEB] "
               aria-label="Back to blog list"
             >
               {/* inline svg matching provided design: white circle, blue crescent, blue ring, and left arrow */}

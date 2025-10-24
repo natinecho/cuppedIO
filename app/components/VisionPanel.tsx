@@ -81,6 +81,7 @@ export default function VisionPanel() {
                   content="Book a call"
                   arrow={false}
                   calendar={true}
+                  href="#"
                 />
               </div>
             </div>

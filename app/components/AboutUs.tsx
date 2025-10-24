@@ -55,7 +55,7 @@ export default function AboutUs() {
         </div>
 
         <div className="flex justify-center mt-8">
-          <ButtonCard content="Book a call" arrow={false} calendar={true} />
+          <ButtonCard content="Book a call" arrow={false} calendar={true} href="#"/>
         </div>
       </div>
     </section>

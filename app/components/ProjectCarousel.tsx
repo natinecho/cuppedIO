@@ -18,6 +18,7 @@ const projects = [
   {
     id: 1,
     title: "ClickUp",
+    slug: "clickup",
     description: "We built an AI app builder powered by ClickUp AI via the",
     image: clickup,
     subtitle: "database",
@@ -25,6 +26,7 @@ const projects = [
   {
     id: 2,
     title: "Twice",
+    slug: "twice",
     description: "Twice is an AI social app unifying ",
     image: twice,
     subtitle: "networks, calls, messages, NFC and locations.",
@@ -32,22 +34,25 @@ const projects = [
   {
     id: 3,
     title: "VibeMarketing",
+    slug: "vibe-marketing",
     description:
-      "An interactive AI agent strategist for SaaS, brand campaigns, and ",
+    "An interactive AI agent strategist for SaaS, brand campaigns, and ",
     image: vibemarketing,
     subtitle: "social media growth.",
   },
   {
     id: 4,
     title: "Porteiro",
+    slug: "porteiro",
     description:
-      "Porteiro is an AI-powered platform for effortless service booking.",
+    "Porteiro is an AI-powered platform for effortless service booking.",
     image: porteiro,
     subtitle: "effortless service booking",
   },
   {
     id: 5,
     title: "Siren X",
+    slug: "siren-x",
     description: "Siren X is a secure all-in-one ",
     image: sirenx,
     subtitle: "CRM platform.",
@@ -55,6 +60,7 @@ const projects = [
   {
     id: 6,
     title: "L'imprimante",
+    slug: "l-imprimante",
     description:
       "L'imprimante is a SaaS copy-trading bot fully integrated with",
     image: limprente,
@@ -254,6 +260,7 @@ export default function App() {
                   description={project.description}
                   image={project.image}
                   subtitle={project.subtitle}
+                  slug={project.slug}
                 />
               </div>
             ))}

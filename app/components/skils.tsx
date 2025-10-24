@@ -1,20 +1,3 @@
-// const skills = [
-//   { name: "React", color: "#61DAFB" },
-//   { name: "Python", color: "#3776AB" },
-//   { name: "Figma", color: "#F24E1E" },
-//   { name: "Swift", color: "#FA7343" },
-//   { name: "Flutter", color: "#02569B" },
-//   { name: "Firebase", color: "#FFCA28" },
-//   { name: "Kotlin", color: "#7F52FF" },
-//   { name: "SVG", color: "#FFB13B" },
-//   { name: "Supabase", color: "#3ECF8E" },
-//   { name: "Vue", color: "#42B883" },
-//   { name: "Node.js", color: "#68A063" },
-//   { name: "Cypress", color: "#17202C" },
-//   { name: "TypeScript", color: "#3178C6" },
-//   { name: "JavaScript", color: "#F7DF1E" },
-//   { name: "TailwindCSS", color: "#06B6D4" },
-// ];
 "use client";
 
 import { skills } from "@/public/files/skillsdata";

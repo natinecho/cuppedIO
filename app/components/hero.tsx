@@ -109,6 +109,7 @@ export default function CuppedHero() {
             content="Schedule Your Call"
             arrow={false}
             calendar={true}
+            href="#"
           />
           <button className="rounded-full border py-3 px-8 border-gray-300 text-gray-700 font-semibold hover:bg-[#b8bdc063] transition">
             Learn More

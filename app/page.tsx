@@ -15,7 +15,7 @@ import Skills from "./components/skils";
 
 export default function Home() {
   return (
-    <div className="mt-20 flex flex-col gap-10 sm:gap-6">
+    <div className=" flex flex-col gap-10 sm:gap-6">
       <CuppedHero />
       <OurClients />
       <TheyTalkAboutUs />

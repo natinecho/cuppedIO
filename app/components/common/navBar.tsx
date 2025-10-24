@@ -26,7 +26,7 @@ const NavBar = () => {
         {/* =========================================================================
            DESKTOP NAVBAR 
            ========================================================================= */}
-        <div className="w-[88%] xl:w-[94%] bg-[#0000000e] backdrop-blur-xl text-black justify-between items-center px-6 py-1 rounded-full hidden md:flex ">
+        <div className="w-[88%] xl:w-[94%] bg-[#0000000e] backdrop-blur-xl text-black justify-between items-center px-6 py-1 rounded-full hidden lg:flex ">
           <Link href={"/"}>
             <Image src={LogoHeader} alt="cupped.io" className="h-16" />
           </Link>
@@ -48,7 +48,7 @@ const NavBar = () => {
           </div>
 
           <div className="flex justify-between items-center gap-4">
-            <ButtonCard content="Contact Us" arrow={true} calendar={true} />
+            <ButtonCard content="Contact Us" arrow={true} calendar={true} href="#"/>
 
             <div className="relative flex items-center justify-center w-14 h-14">
               {/* Ripple layers (Desktop) */}
@@ -70,7 +70,7 @@ const NavBar = () => {
         {/* =========================================================================
            MOBILE NAVBAR (Menu Header)
            ========================================================================= */}
-        <div className="w-[90%] flex md:hidden bg-[#0000000e] shadow-md backdrop-blur-xl text-black justify-between items-center px-6 py-1 rounded-full">
+        <div className="w-[90%] flex lg:hidden bg-[#0000000e] shadow-md backdrop-blur-xl text-black justify-between items-center px-6 py-1 rounded-full">
           {/* Logo and Text */}
           <Link
             href={"/"}
@@ -115,7 +115,7 @@ const NavBar = () => {
          MOBILE MENU LINKS DROPDOWN (New)
          ========================================================================= */}
       <div
-        className={`fixed top-0 left-0 w-[98%] py-3 rounded-b-2xl bg-white shadow-lg transition-transform duration-300 ease-in-out z-30 md:hidden pt-24 ${
+        className={`fixed top-0 left-0 w-[98%] py-3 rounded-b-2xl bg-white shadow-lg transition-transform duration-300 ease-in-out z-30 lg:hidden pt-24 ${
           isMenuOpen ? "translate-y-8" : "-translate-y-full"
         }`}
       >
@@ -139,11 +139,12 @@ const NavBar = () => {
           ))}
         </div>
 
-        <div className="px-6 mt-8">
+        <div className="px-6 mt-8 w-64">
           <ButtonCard
-            content="Schedule Your Call"
+            content="Contact Us"
             arrow={true}
             calendar={true}
+            href="#"
           />
         </div>
       </div>

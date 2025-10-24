@@ -64,38 +64,38 @@ export default function MostPopular() {
       </div>
 
       {/* Articles Grid */}
-      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((article) => (
-          <Link
-            key={article.id}
-            href="/blog/mobile-app-development-trends-2025"
-            className="bg-[#09325E] rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 block"
-          >
-            <div className="relative">
-              <Image
-                src={article.image}
-                alt={article.title}
-                width={400}
-                height={250}
-                className="rounded-2xl object-cover w-full h-56"
-              />
-              {article.isNew && (
-                <span className="absolute top-3 left-3 bg-blue-600 text-white text-xs font-semibold px-2 py-0.5 rounded-full">
-                  New
-                </span>
-              )}
-            </div>
+      <div className="overflow-x-auto pb-4 scrollbar-hide">
+        <div className="flex gap-6 snap-x snap-mandatory w-max">
+          {filtered.map((article) => (
+            <Link
+              key={article.id}
+              href="/blog/mobile-app-development-trends-2025"
+              className="w-90 shrink-0 text-start bg-[#d9d9d958] hover:bg-[#09325E] hover:text-white rounded-2xl overflow-hidden group shadow-sm hover:shadow-md transition-all duration-300 block snap-start cursor-pointer"
+            >
+              <div className="relative">
+                <Image
+                  src={article.image}
+                  alt={article.title}
+                  width={400}
+                  height={250}
+                  className="rounded-2xl object-cover w-full h-56 group-hover:scale-110 transition-transform duration-500"
+                />
+                {article.isNew && (
+                  <span className="absolute top-3 left-3 text-white bg-blue-600 text-xs font-semibold px-2 py-0.5 rounded-full">
+                    New
+                  </span>
+                )}
+              </div>
 
-            <div className="bg-[#09325E] text-white p-5 rounded-b-2xl">
-              <h3 className="font-semibold text-lg leading-snug mb-2">
-                {article.title}
-              </h3>
-              <p className="text-sm text-blue-100 line-clamp-2">
-                {article.description}
-              </p>
-            </div>
-          </Link>
-        ))}
+              <div className="p-5 rounded-b-2xl">
+                <h3 className="font-semibold text-lg leading-snug mb-2">
+                  {article.title}
+                </h3>
+                <p className="text-sm line-clamp-2">{article.description}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
       </div>
     </div>
   );

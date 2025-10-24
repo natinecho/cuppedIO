@@ -33,7 +33,7 @@ export default function Web3Showcase() {
           </p>
 
           <div className="flex justify-center">
-            <ButtonCard content="Book a call" arrow={false} calendar={true} />
+            <ButtonCard content="Book a call" arrow={false} calendar={true} href="#"/>
           </div>
         </div>
 

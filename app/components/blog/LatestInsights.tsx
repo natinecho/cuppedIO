@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 const articles = [
   {
@@ -79,12 +79,48 @@ const articles = [
   },
 ];
 
-export default function LatestInsights({title}: {title: string}) {
+export default function LatestInsights({ title }: { title: string }) {
   const [search, setSearch] = useState("");
+  const [currentPage, setCurrentPage] = useState(1);
+  const itemsPerPage = 6;
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [search]);
 
   const filtered = articles.filter((a) =>
     a.title.toLowerCase().includes(search.toLowerCase())
   );
+
+  const indexOfLastItem = currentPage * itemsPerPage;
+  const indexOfFirstItem = indexOfLastItem - itemsPerPage;
+  const currentItems = filtered.slice(indexOfFirstItem, indexOfLastItem);
+  const totalPages = Math.ceil(filtered.length / itemsPerPage);
+
+  const handlePageChange = (pageNumber: number) => {
+    setCurrentPage(pageNumber);
+  };
+
+  const renderPageNumbers = () => {
+    const pageNumbers = [];
+    for (let i = 1; i <= totalPages; i++) {
+      pageNumbers.push(
+        <button
+          key={i}
+          onClick={() => handlePageChange(i)}
+          className={`w-9 h-9 flex items-center justify-center rounded-full text-sm font-semibold transition-colors duration-200
+            ${
+              currentPage === i
+                ? "bg-blue-600 text-white"
+                : "border border-gray-200 text-gray-700 hover:bg-gray-300"
+            }`}
+        >
+          {i}
+        </button>
+      );
+    }
+    return pageNumbers;
+  };
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-12">
@@ -94,19 +130,17 @@ export default function LatestInsights({title}: {title: string}) {
           <p className="text-sm text-gray-400 mb-1">• Blogs & articles</p>
           <h2 className="text-3xl font-semibold text-gray-900">
             {title ? title : ""}
-            
           </h2>
         </div>
-
       </div>
 
       {/* Articles Grid */}
-      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((article) => (
+      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 min-h-[500px]">
+        {currentItems.map((article) => (
           <Link
             key={article.id}
             href="/blog/mobile-app-development-trends-2025"
-            className="bg-[#D9D9D933] rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 block"
+            className="shrink-0 text-start bg-[#d9d9d958] hover:bg-[#09325E] hover:text-white rounded-2xl overflow-hidden group shadow-sm hover:shadow-md transition-all duration-300 block snap-start"
           >
             <div className="relative">
               <Image
@@ -114,26 +148,35 @@ export default function LatestInsights({title}: {title: string}) {
                 alt={article.title}
                 width={400}
                 height={250}
-                className="rounded-2xl object-cover w-full h-56"
+                className="rounded-2xl object-cover w-full h-56 group-hover:scale-110 transition-transform duration-500"
               />
               {article.isNew && (
-                <span className="absolute top-3 left-3 bg-blue-600 text-white text-xs font-semibold px-2 py-0.5 rounded-full">
+                <span className="absolute top-3 left-3   text-white bg-blue-600   text-xs font-semibold px-2 py-0.5 rounded-full">
                   New
                 </span>
               )}
             </div>
 
-            <div className="bg-[#D9D9D933] text-black p-5 rounded-b-2xl">
-              <h3 className="font-semibold text-lg leading-snug mb-2">
+            <div className=" p-5 rounded-b-2xl">
+              <h3 className="font-semibold text-lg leading-snug  mb-2">
                 {article.title}
               </h3>
-              <p className="text-sm text-gray-600 line-clamp-2">
-                {article.description}
-              </p>
+              <p className="text-sm line-clamp-2">{article.description}</p>
             </div>
           </Link>
         ))}
       </div>
+
+      {/* --- Pagination Controls (Updated) --- */}
+      {filtered.length > itemsPerPage && ( // Only show pagination if there are more items than can fit on one page
+        <div className="flex justify-center items-center gap-2 mt-12">
+
+          <div className="flex gap-2">
+            {renderPageNumbers()}
+          </div>
+        </div>
+      )}
+      {/* --- End Pagination Controls --- */}
     </div>
   );
 }

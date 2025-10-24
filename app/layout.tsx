@@ -36,11 +36,11 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable}  ${manrope.variable} w-full`}
       >
         <NavBar />
-        <div className=" min-h-screen w-full">
+        <div className=" min-h-screen w-full mt-20">
           <Image
             src={topoverlay}
             alt=""
-            className="w-full  absolute -top-1/2 left-0 z-1"
+            className="w-full  absolute -top-1/4 left-0 -z-10"
           />
           {children}
         </div>

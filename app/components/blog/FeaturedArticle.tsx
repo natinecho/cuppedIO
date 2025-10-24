@@ -1,6 +1,6 @@
 import Image from "next/image";
 import TagFilter from "./TagFilter";
-import Button from "../common/Button";
+import ButtonCard from "../common/Button";
 
 const FeaturedArticle = () => {
   return (
@@ -8,7 +8,7 @@ const FeaturedArticle = () => {
       <TagFilter />
       <div className="bg-white rounded-2xl overflow-hidden mt-6">
         <div className="grid grid-cols-1 md:grid-cols-2">
-          <div className="relative h-64 md:h-full">
+          <div className="relative h-48 md:h-full">
             <Image
               src="/images/blog-featured.png"
               alt="Featured article"
@@ -29,8 +29,8 @@ const FeaturedArticle = () => {
               Omnem et comitatem et et proclivior habet omnem severitas autem
               amicitia liberior dulcior omnem autem sermonum ad re esse huc.
             </p>
-            <div className="mt-6">
-              <Button content="Read more" arrow={false} calendar={false} />
+            <div className="mt-6 w-36">
+              <ButtonCard content="Read more" arrow={false} calendar={false} href="#" />
             </div>
           </div>
         </div>
