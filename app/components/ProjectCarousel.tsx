@@ -1,7 +1,7 @@
-'use client'
+"use client";
 import { useState, useEffect, useRef, useCallback } from "react";
 // Assuming ProjectCard is in the same folder
-import { ProjectCard } from "./ProjectCard"; 
+import { ProjectCard } from "./ProjectCard";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Image from "next/image";
 
@@ -36,7 +36,7 @@ const projects = [
     title: "VibeMarketing",
     slug: "vibe-marketing",
     description:
-    "An interactive AI agent strategist for SaaS, brand campaigns, and ",
+      "An interactive AI agent strategist for SaaS, brand campaigns, and ",
     image: vibemarketing,
     subtitle: "social media growth.",
   },
@@ -45,7 +45,7 @@ const projects = [
     title: "Porteiro",
     slug: "porteiro",
     description:
-    "Porteiro is an AI-powered platform for effortless service booking.",
+      "Porteiro is an AI-powered platform for effortless service booking.",
     image: porteiro,
     subtitle: "effortless service booking",
   },
@@ -70,7 +70,7 @@ const projects = [
 
 // Debounce utility function
 function debounce(func: () => void, wait: number) {
-let timeout: NodeJS.Timeout | null = null; // Initialize to null for safety
+  let timeout: NodeJS.Timeout | null = null; // Initialize to null for safety
 
   // The function returned by debounce is the one that takes time and context
   return function executedFunction() {
@@ -112,10 +112,11 @@ export default function App() {
     if (!scrollContainerRef.current) return 0;
     const card = scrollContainerRef.current.children[0] as HTMLElement;
     if (!card) return 0;
-    
+
     const cardWidth = card.clientWidth;
     // Get gap from the parent's style (gap-6 = 1.5rem = 24px)
-    const gap = parseFloat(getComputedStyle(scrollContainerRef.current).gap) || 24;
+    const gap =
+      parseFloat(getComputedStyle(scrollContainerRef.current).gap) || 24;
     return cardWidth + gap;
   };
 
@@ -162,22 +163,24 @@ export default function App() {
   // This updates the state based on the *actual* scroll position
   const handleScroll = useCallback(() => {
     if (!scrollContainerRef.current) return;
-    
+
     const scrollWidth = getScrollWidth();
     if (scrollWidth === 0) return;
 
     const scrollLeft = scrollContainerRef.current.scrollLeft;
     const slide = Math.round(scrollLeft / scrollWidth);
-    
+
     // Prevent over-scrolling from setting a bad index
     const maxIndex = Math.max(0, totalSlides - slidesToShow);
     const boundedSlide = Math.min(Math.max(0, slide), maxIndex);
-    
+
     setCurrentSlide(boundedSlide);
   }, [slidesToShow, totalSlides]);
 
   // Debounce the scroll handler to avoid janky state updates during animation
-  const debouncedHandleScroll = useCallback(debounce(handleScroll, 100), [handleScroll]);
+  const debouncedHandleScroll = useCallback(debounce(handleScroll, 100), [
+    handleScroll,
+  ]);
 
   // --- Button Disabled State ---
   const isAtStart = currentSlide === 0;
@@ -216,33 +219,56 @@ export default function App() {
         {/* Carousel */}
         <div className="relative select-none">
           {/* Navigation Arrows */}
-          <button
-            onClick={handlePrev}
-            disabled={isAtStart}
-            aria-disabled={isAtStart}
-            className={`absolute -left-6 top-1/3 -translate-y-1/3 z-10 w-10 h-10 bg-white rounded-full shadow-lg  items-center justify-center transition-all active:scale-90  shadow-[#007EEB] hidden sm:flex ${
-              isAtStart
-                ? "opacity-50 cursor-not-allowed"
-                : "hover:bg-gray-50"
-            }`}
-            aria-label="Previous slide"
-          >
-            <ArrowLeft className="w-6 h-6 text-[#0066ff]" />
-          </button>
 
-          <button
+          <div className="absolute -left-6 top-1/3 -translate-y-1/3 z-10">
+            <div className="relative">
+              {/* Background button (z-0) */}
+              <button
+                className="absolute inset-0 -translate-x-0.5 translate-y-1 bg-[#2F7CDC] rounded-full  shadow-lg hidden sm:flex"
+                aria-label="Previous slide shadow"
+              ></button>
+
+              {/* Foreground button (z-10) */}
+              <button
+                onClick={handlePrev}
+                disabled={isAtStart}
+                aria-disabled={isAtStart}
+                className={`relative z-10 w-10 h-10 text-[#0066ff] bg-white border border-[#d9d9d9] rounded-full shadow-lg items-center justify-center transition-all active:scale-90 hidden sm:flex ${
+                  isAtStart
+                    ? "text-[#0066ff3b] cursor-not-allowed"
+                    : "hover:bg-gray-50"
+                }`}
+                aria-label="Previous slide"
+              >
+                <ArrowLeft className="w-6 h-6 " />
+              </button>
+            </div>
+          </div>
+          <div className="absolute -right-6 top-1/3 -translate-y-1/3 z-10">
+            <div className="relative">
+              {/* Background button (z-0) */}
+              <button
+                className="absolute inset-0 translate-x-1 translate-y-1 bg-[#2F7CDC] rounded-full  shadow-lg hidden sm:flex"
+                aria-label="Previous slide shadow"
+              ></button>
+
+              {/* Foreground button (z-10) */}
+              <button
             onClick={handleNext}
             disabled={isAtEnd}
             aria-disabled={isAtEnd}
-            className={`absolute -right-6 top-1/3 -translate-y-1/3 z-10 w-10 h-10 bg-white rounded-full shadow-lg  items-center justify-center transition-all active:scale-90 shadow-[#007EEB] hidden sm:flex  ${
-              isAtEnd
-                ? "opacity-50 cursor-not-allowed"
-                : "hover:bg-gray-50"
-            }`}
-            aria-label="Next slide"
-          >
-            <ArrowRight className="w-6 h-6 text-[#0066ff]" />
-          </button>
+                className={`relative z-10 w-10 h-10 text-[#0066ff] bg-white border border-[#d9d9d9] rounded-full shadow-lg items-center justify-center transition-all active:scale-90 hidden sm:flex ${
+                  isAtStart
+                    ? "text-[#0066ff3b] cursor-not-allowed"
+                    : "hover:bg-gray-50"
+                }`}
+                aria-label="Previous slide"
+              >
+          <ArrowRight className="w-6 h-6 text-[#0066ff]" />
+              </button>
+            </div>
+          </div>
+
 
           {/* Slider */}
           <div
@@ -271,20 +297,20 @@ export default function App() {
       {/* Pagination Dots */}
       <div className="flex justify-center gap-2 mt-6">
         {/* We only need (totalSlides - slidesToShow + 1) dots */}
-        {Array.from({ length: Math.max(0, totalSlides - slidesToShow + 1) }).map(
-          (_, index) => (
-            <button
-              key={index}
-              onClick={() => handleDotClick(index)}
-              className={`transition-all rounded-full ${
-                index === currentSlide
-                  ? "w-8 h-2 bg-[#0066ff]"
-                  : "w-2 h-2 bg-[#cbd5e1] hover:bg-[#94a3b8]"
-              }`}
-              aria-label={`Go to slide ${index + 1}`}
-            />
-          )
-        )}
+        {Array.from({
+          length: Math.max(0, totalSlides - slidesToShow + 1),
+        }).map((_, index) => (
+          <button
+            key={index}
+            onClick={() => handleDotClick(index)}
+            className={`transition-all rounded-full ${
+              index === currentSlide
+                ? "w-8 h-2 bg-[#0066ff]"
+                : "w-2 h-2 bg-[#cbd5e1] hover:bg-[#94a3b8]"
+            }`}
+            aria-label={`Go to slide ${index + 1}`}
+          />
+        ))}
       </div>
     </div>
   );
