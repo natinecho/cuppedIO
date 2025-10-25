@@ -69,14 +69,14 @@ export default function VisionPanel() {
             {/* Left Content */}
             <div className="flex flex-col justify-center space-y-6">
               <div className="space-y-4">
-                <h1 className="text-[#0a1f44]">Your vision matters</h1>
+                <h1 className="text-[#09325E] text-2xl sm:text-4xl font-bold">Your vision matters</h1>
                 <p className="text-[#64748b]">
                   Let&apos;s shape it together, from your concept to a project
                   that reflects your vision.
                 </p>
               </div>
 
-              <div>
+              <div className="w-44">
                 <ButtonCard
                   content="Book a call"
                   arrow={false}
@@ -88,7 +88,7 @@ export default function VisionPanel() {
 
             {/* Right Image */}
             <div className="flex items-center justify-center">
-              <div className="rounded-2xl overflow-hidden w-full max-w-md">
+              <div className="rounded-2xl overflow-hidden w-full h-full max-w-md">
                 <Image
                   src={girlOnComputer}
                   alt="Person working on laptop"

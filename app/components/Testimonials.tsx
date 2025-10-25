@@ -8,8 +8,30 @@ import Image from "next/image";
 export default function Testimonials() {
   const [currentPage, setCurrentPage] = useState(0);
   const scrollContainerRef = useRef<HTMLDivElement>(null);
-  const totalPages = testimonials.length;
+  const [visiblePages, setVisiblePages] = useState(1);
 
+  useEffect(() => {
+    const updateVisiblePages = () => {
+      const container = scrollContainerRef.current;
+      if (!container) return;
+
+      const card = container.querySelector(
+        "div.w-full, div.sm\\:w-80"
+      ) as HTMLElement;
+      if (card) {
+        const containerWidth = container.offsetWidth;
+        const cardWidth = card.offsetWidth + 24; // account for gap
+        const count = Math.max(1, Math.floor(containerWidth / cardWidth));
+        setVisiblePages(count);
+      }
+    };
+
+    updateVisiblePages();
+    window.addEventListener("resize", updateVisiblePages);
+    return () => window.removeEventListener("resize", updateVisiblePages);
+  }, []);
+
+  const totalPages = Math.ceil(testimonials.length / visiblePages);
   // ✅ Scroll to page when dot is clicked
   const scrollToPage = (pageIndex: number) => {
     const container = scrollContainerRef.current;
@@ -44,12 +66,12 @@ export default function Testimonials() {
 
   return (
     <section className="relative py-16 bg-white">
-       <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
-            <div className="w-[50px] sm:w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de37] blur-3xl " />
-          </div>
-          <div className="absolute left-3/4 top-0  flex pointer-events-none">
-            <div className="w-[50px] sm:w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de2a] blur-3xl " />
-          </div>
+      <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
+        <div className="w-[50px] sm:w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de37] blur-3xl " />
+      </div>
+      <div className="absolute left-3/4 top-0  flex pointer-events-none">
+        <div className="w-[50px] sm:w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de2a] blur-3xl " />
+      </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
@@ -62,12 +84,12 @@ export default function Testimonials() {
             ))}
           </div>
           <div className="flex gap-3 items-center justify-center">
-            <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-0.5 w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
 
             <h2 className="text-[#09325E] text-2xl sm:text-4xl font-bold mb-3">
               Our clients say it better than we ever could
             </h2>
-            <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-0.5 w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           </div>
 
           <p className="text-gray-500">

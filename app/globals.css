@@ -27,6 +27,9 @@
   --font-geist-sans: var(--font-geist-sans), sans-serif;
   --font-geist-mono: var(--font-geist-mono), monospace;
   --font-manrope: var(--font-manrope), serif;
+  --font-plus-jakarta-sans: var(--font-plus-jakarta-sans), sans-serif;
+  /* desktop version start from 990px */
+  --breakpoint-ds: 1003px;
 }
 
 
@@ -59,6 +62,27 @@
 .group:hover .animate-scroll {
   animation-play-state: paused;
 }
+
+@utility radiall {
+  background: radial-gradient(
+    ellipse at top,
+    rgba(255, 255, 255, 1) 8%,
+    rgba(225, 246, 255, 0.15) 20%,
+    rgba(99, 179, 237, 0.25) 30%,
+    rgba(225, 246, 255, 0.15) 40%,
+    transparent 50%
+  );
+}
+
+@utility radialsm {
+  background: radial-gradient(
+    ellipse at top,
+    rgba(99, 179, 237, 0.4) 0%,
+    rgba(225, 246, 255, 0.15) 40%,
+    transparent 50%
+  );
+}
+
 
 /* :root {
   --background: #ffffff;

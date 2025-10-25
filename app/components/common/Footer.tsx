@@ -20,7 +20,7 @@ export default function Footer() {
             />
           </div>
           <div className="flex justify-between gap-6 sm:gap-10">
-            <div>
+            <div className="text-start">
               <h4 className="font-semibold text-gray-900 mb-3">Our Services</h4>
               <ul className="space-y-2 text-gray-700 text-sm">
                 <li>
@@ -46,7 +46,7 @@ export default function Footer() {
               </ul>
             </div>
 
-            <div>
+            <div className="text-start">
               <h4 className="font-semibold text-gray-900 mb-3">Legal</h4>
               <ul className="space-y-2 text-gray-700 text-sm">
                 <li>
@@ -78,8 +78,14 @@ export default function Footer() {
               placeholder="Enter your email address ..."
               className="w-full rounded-xl border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
             />
-
-            <ButtonCard content=" Let’s Talk?" arrow={false} calendar={true} href="#"/>
+            <div className="w-44">
+              <ButtonCard
+                content=" Let’s Talk?"
+                arrow={false}
+                calendar={true}
+                href="#"
+              />
+            </div>
           </form>
         </div>
       </div>

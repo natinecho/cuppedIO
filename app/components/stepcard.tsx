@@ -82,7 +82,7 @@ export function StepCard({
   iconSrc,
 }: StepCardProps) {
   return (
-    <div className="relative bg-linear-to-br from-blue-50 to-white border-[#D0DFF0]  border-2 rounded-xl p-4 sm:p-6 shadow-[0_10px_30px_rgba(2,6,23,0.06)] min-h-[260px] flex flex-col justify-between overflow-hidden">
+    <div className="relative bg-[#0082d20a] border-[#D0DFF0]  border-2 rounded-xl p-4 sm:p-6 shadow-[0_10px_30px_rgba(2,6,23,0.06)] min-h-[260px] flex flex-col justify-between overflow-hidden">
       
       {/* Icon in top-left */}
       <div className="h-16">
@@ -97,13 +97,13 @@ export function StepCard({
       <div className="h-full">
         <div className="flex items-baseline gap-3 mb-3">
           <span className="text-sm text-gray-500">Step {stepNumber}</span>
-          <h3 className="text-xl sm:text-2xl font-semibold text-gray-800">
+          <h3 className="text-sm sm:text-2xl font-semibold text-gray-800">
             {title}
           </h3>
         </div>
 
         {/* Description */}
-        <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-4">
+        <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
           {description}
         </p>
 
@@ -115,7 +115,7 @@ export function StepCard({
 
       {/* Large decorative number in the corner */}
       <div
-        className="absolute bottom-3 right-3 text-[140px] sm:text-[180px] font-extrabold opacity-60 bg-linear-to-b from-[#266ACA] to-[#F5FAFD] bg-clip-text text-transparent translate-x-1/5 translate-y-1/5 select-none"
+        className="absolute bottom-2 right-2 sm:bottom-3 sm:right-3 text-[100px] sm:text-[180px] font-extrabold opacity-40 sm:opacity-60 bg-linear-to-b from-[#266ACA] to-[#F5FAFD] bg-clip-text text-transparent translate-x-1/5 translate-y-1/5 select-none"
         style={{ lineHeight: 0.8 }} // Ensures the number fits vertically
         aria-hidden="true"
       >

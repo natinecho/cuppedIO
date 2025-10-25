@@ -1,23 +1,25 @@
 "use client";
 
-import ButtonCard from "./common/Button";
+// import ButtonCard from "./common/Button";
 import Image from "next/image";
 import allinone from "@/public/images/icons/allinoneIcon.svg";
+import Link from "next/link";
+import { Calendar } from "lucide-react";
 
 export default function Web3Showcase() {
   return (
     <section className=" px-4 md:px-8">
-      <div className="max-w-7xl mx-auto flex flex-col items-center gap-8">
+      <div className="max-w-7xl mx-auto flex flex-col items-center gap-8 mb-6">
         <div className="w-full">
-          <div className="flex w-4/5  sm:w-[50%] items-center justify-center bg-white py-6 relative mx-auto">
+          <div className="flex w-4/5  sm:w-[50%] items-center justify-center bg-white py-6 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
             {/* Dashed border frame */}
-            <div className="absolute top-4 left-4 sm:left-7 right-4 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div>
+            {/* <div className="absolute top-4 left-4 sm:left-7 right-4 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div> */}
 
             {/* Corner circles */}
-            <div className="absolute top-4 left-4 sm:left-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
-            <div className="absolute top-4 right-4 sm:right-7  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
-            <div className="absolute bottom-4 left-4 sm:left-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
-            <div className="absolute bottom-4 right-4 sm:right-7 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute top-0 left-0 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute top-0 right-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute bottom-0 left-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute bottom-0 right-0 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
             <h1 className="text-2xl sm:text-5xl font-bold text-[#0066CC] text-center gap-8">
@@ -25,21 +27,28 @@ export default function Web3Showcase() {
             </h1>
           </div>
 
-      
           <p className="text-sm text-slate-500 mb-8 w-4/5 sm:w-1/2 text-center mx-auto">
             Beyond AI, SaaS, and Mobile solutions, we partner with ambitious
             teams to build and launch crypto & tokenization projects that push
             the boundaries of innovation.
           </p>
-
-          <div className="flex justify-center">
-            <ButtonCard content="Book a call" arrow={false} calendar={true} href="#"/>
-          </div>
         </div>
 
         <div className="w-full flex justify-center">
           <Image src={allinone} alt="" className="w-full" />
         </div>
+      </div>
+      <div className="flex justify-center text-center">
+         <Link
+            href={"https://cal.com/briceroman/welcome-cupped"}
+            target="_blank"
+            className={
+              "bg-[#09325E] text-white w-44 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+            }
+          >
+            <Calendar className="w-4 h-4" />
+            Book a call
+          </Link>
       </div>
     </section>
   );

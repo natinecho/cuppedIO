@@ -4,7 +4,12 @@ import Image from "next/image";
 
 const OurClients = () => {
   return (
-    <div className="bg-[#F4F4F4] py-3 overflow-hidden">
+    <div className="w-full bg-radial from-[#f0eded42] to-[#F4F4F4] py-3 overflow-hidden"
+    style={{
+          background:
+            "radial-gradient(ellipse at top,rgba(255, 255, 255, 0.4) 0%,   #F4F4F4 100%, transparent 70%)",
+        }}
+        >
       <h2 className="text-center text-2xl font-semibold mb-4">Our Clients</h2>
 
       {/* Main scroll container */}

@@ -184,14 +184,14 @@ export default function App() {
   const isAtEnd = currentSlide >= totalSlides - slidesToShow;
 
   return (
-    <div className="px-6">
+    <div className="sm:px-6">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="flex justify-center mb-4">
           <Image src={ourworkheader} alt="" className="w-16 sm:w-20" />
         </div>
 
-        <div className="relative mb-6">
+        <div className="relative mb-6 px-6 sm:px-0">
           {/* ... (Your background blur divs) ... */}
           <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
             <div className="w-[100px] h-[200px] rounded-full bg-[#57a6de37] blur-3xl " />
@@ -201,11 +201,11 @@ export default function App() {
           </div>
 
           <div className="flex gap-6 items-center justify-center mb-3">
-            <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
-            <h3 className="text-3xl sm:text-5xl font-bold text-[#09325E]">
+            <span className="h-0.5 w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <h3 className="text-2xl sm:text-5xl font-bold text-[#09325E]">
               Our work
             </h3>
-            <span className="h-[2px] w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-0.5 w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           </div>
           <p className="text-[#6b7280] text-center">
             Real projects, real results. See what we&apos;ve built for our
@@ -220,7 +220,7 @@ export default function App() {
             onClick={handlePrev}
             disabled={isAtStart}
             aria-disabled={isAtStart}
-            className={`absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center transition-all active:scale-90  shadow-[#007EEB] ${
+            className={`absolute -left-6 top-1/3 -translate-y-1/3 z-10 w-10 h-10 bg-white rounded-full shadow-lg  items-center justify-center transition-all active:scale-90  shadow-[#007EEB] hidden sm:flex ${
               isAtStart
                 ? "opacity-50 cursor-not-allowed"
                 : "hover:bg-gray-50"
@@ -234,7 +234,7 @@ export default function App() {
             onClick={handleNext}
             disabled={isAtEnd}
             aria-disabled={isAtEnd}
-            className={`absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center transition-all active:scale-90 shadow-[#007EEB]  ${
+            className={`absolute -right-6 top-1/3 -translate-y-1/3 z-10 w-10 h-10 bg-white rounded-full shadow-lg  items-center justify-center transition-all active:scale-90 shadow-[#007EEB] hidden sm:flex  ${
               isAtEnd
                 ? "opacity-50 cursor-not-allowed"
                 : "hover:bg-gray-50"
@@ -246,14 +246,14 @@ export default function App() {
 
           {/* Slider */}
           <div
-            className="mx-8 overflow-x-auto hide-scrollbar scroll-smooth snap-x snap-mandatory flex gap-3 cursor-grab active:cursor-grabbing touch-pan-x"
+            className="mx-2 sm:mx-8 overflow-x-auto hide-scrollbar scroll-smooth snap-x snap-mandatory flex  gap-2 sm:gap-3 cursor-grab active:cursor-grabbing touch-pan-x"
             ref={scrollContainerRef}
             onScroll={debouncedHandleScroll}
           >
             {projects.map((project) => (
               <div
                 key={project.id}
-                className="snap-start shrink-0 w-full sm:w-96 "
+                className="snap-start shrink-0 py-2 w-[168px] sm:w-[230px] md:w-[320px] "
               >
                 <ProjectCard
                   title={project.title}

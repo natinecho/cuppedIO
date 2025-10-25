@@ -1,30 +1,35 @@
-import ButtonCard from "./common/Button";
+// import ButtonCard from "./common/Button";
 import Image from "next/image";
 import tropy from "@/public/images/trophy.svg";
 import topIcon from "@/public/images/TopIcon.svg";
-import { RiRobot2Fill } from "react-icons/ri";
-import { IoCloudy } from "react-icons/io5";
+// import { RiRobot2Fill } from "react-icons/ri";
+// import { IoCloudy } from "react-icons/io5";
 import users from "@/public/images/users.svg";
 import user1 from "@/public/images/user1.svg";
 import user2 from "@/public/images/user2.svg";
 import user3 from "@/public/images/user3.svg";
+import robot from "@/public/images/robot.svg";
+import cloud from "@/public/images/cloud.svg";
+import { Calendar } from "lucide-react";
+import Link from "next/link";
 
 export default function CuppedHero() {
   const youtubeEmbedUrl = "https://www.youtube.com/embed/h_gKVGi05go";
 
   return (
-    <section className="relative bg-white pt-12 pb-10 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="relative w-full pt-12 pb-10 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
         {/* Top Badge */}
         <div className="text-center mb-4">
-          <div className="flex flex-col items-center justify-center gap-2 px-4 py-2 rounded-full text-sm font-medium">
-            <div className="flex items-center text-[#09325E] font-bold text-lg  sm:text-xl gap-2">
+          <div className="flex flex-col items-center justify-center gap-2 px-2 sm:px-4 py-2 rounded-full text-sm font-medium">
+            <div className="flex items-center text-[#09325E] font-semibold xs:font-bold   text-xs xs:text-sm  sm:text-base gap-1 sm:gap-2">
               <Image
                 src={topIcon}
                 alt="trophy"
                 width={14}
                 height={14}
-                className="-rotate-12"
+                className="-rotate-12 w-3 "
+                priority
               />
               Coding the Perfect Cup, From Bean to Brew ☕
               <Image
@@ -32,24 +37,34 @@ export default function CuppedHero() {
                 alt="trophy"
                 width={14}
                 height={14}
-                className="scale-x-[-1]"
+                className="scale-x-[-1] w-3"
+                priority
               />
             </div>
-            <div className="flex items-center text-gray-600 font-manrope gap-2">
+
+            <div className="flex items-center text-gray-600 font-manrope gap-1 sm:gap-2">
               <Image
                 src={tropy}
                 alt="trophy"
-                className="-rotate-12 w-3 h-3 sm:w-6 sm:h-6"
+                className="-rotate-10 w-3 h-3 sm:w-6 sm:h-6"
               />
-              <div className="inline-flex gap-0.5 items-center text-[9px] sm:text-lg ">
-                <span className="text-[#005FC5]">Nominated</span> among the
-                leading emerging agencies in{" "}
-                <span className="text-[#005FC5]">US & France</span>
-              </div>
+
+              <p className="inline-flex flex-wrap  justify-center items-center text-[10px] sm:text-[13px] gap-x-1">
+                <span className="text-[#005FC5] whitespace-nowrap">
+                  Nominated
+                </span>
+                <span className="whitespace-normal text-center">
+                  among the leading emerging agencies in
+                </span>
+                <span className="text-[#005FC5] whitespace-nowrap">
+                  US & France
+                </span>
+              </p>
+
               <Image
                 src={tropy}
                 alt="trophy"
-                className="rotate-12 w-3 h-3 sm:w-6 sm:h-6 "
+                className="rotate-10 w-3 h-3 sm:w-6 sm:h-6"
               />
             </div>
           </div>
@@ -57,45 +72,53 @@ export default function CuppedHero() {
 
         {/* Main Headline */}
         <div className="text-center mb-8">
-          <h1 className=" text-2xl sm:text-5xl mb-4  tracking-tight leading-snug">
+          <h1 className=" text-[21px] sm:text-3xl md:text-4xl mb-4  tracking-tight leading-snug">
             <span className="text-gray-900">Your Full Dev Team </span>
             <Image
               src={users}
-              alt="trophy"
-              className="-rotate-12 inline-block mx-2 w-10 h-10 sm:w-16 sm:h-16"
+              alt="users"
+              className="-rotate-12 inline-block mx-0.5 w-8 h-8 sm:w-16 sm:h-16"
+              priority
             />
             <span className="font-extrabold">in One Partner</span>
           </h1>
 
-          <div className="flex w-[85%] items-center justify-center bg-white py-6 relative mx-auto">
-            {/* Dashed border frame */}
-            <div className="absolute top-4 left-4 sm:left-20 right-4 sm:right-20 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div>
-
+          <div className="flex w-[85%] items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
             {/* Corner circles */}
-            <div className="absolute top-4 left-4 sm:left-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
-            <div className="absolute top-4 right-4 sm:right-20  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
-            <div className="absolute bottom-4 left-4 sm:left-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
-            <div className="absolute bottom-4 right-4 sm:right-20 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute top-0 left-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute top-0 right-0   w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute bottom-0 left-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 translate-y-1/2"></div>
+            <div className="absolute bottom-0 right-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
-            <h1 className="text-2xl sm:text-5xl font-bold text-[#0066CC] text-center">
+            <h1 className="text-2xl sm:text-5xl font-bold text-[#0066CC] text-center relative border-dashed">
               Strategy, Design, Development, Scale
             </h1>
           </div>
         </div>
 
         {/* Description with Icons */}
-        <div className="text-center mb-8 max-w-3xl mx-auto">
-          <p className="sm:text-lg text-[#454545] inline-flex  flex-wrap items-center justify-center gap-2">
-            <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-xl sm:text-3xl" />
-            Turning{" "}
-            <span className="font-medium text-lg sm:text-xl"> ideas </span>into
-            <span className="font-medium text-lg sm:text-xl">
-              AI Agents, Mobile Apps, SaaS, & CRMs
-            </span>
-            <IoCloudy className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-xl sm:text-3xl" />
-          </p>
-          <p className="text-lg text-gray-700 mt-1">
+        <div className="text-center text-[10px] sm:text-lg mb-8 max-w-3xl mx-auto flex flex-col gap-2">
+          <div className=" text-[#454545] inline-flex font-medium  flex-wrap items-center justify-center gap-1 sm:gap-2">
+            <Image
+              src={robot}
+              alt="trophy"
+              className="w-3 h-3 sm:w-6 sm:h-6 "
+              priority
+            />
+            {/* <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-xl sm:text-3xl" /> */}
+            <p className="inline-flex flex-wrap font-medium  justify-center items-center text-[9px] xs:text-[10px] sm:text-lg gap-x-1">
+              Turning <span className="font-bold "> ideas </span>
+              into
+              <span className="font-bold">
+                AI Agents, Mobile Apps, SaaS, & CRMs
+              </span>
+            </p>
+
+            <Image src={cloud} alt="cloud" className="w-3 h-3 sm:w-6 sm:h-6 " priority />
+            {/* <IoCloudy className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-xl sm:text-3xl" /> */}
+          </div>
+          <p className=" text-gray-700 text-[9px] xs:text-[10px] sm:text-lg">
             <span className="text-blue-600 font-medium">
               that deliver tangible outcomes.
             </span>
@@ -103,22 +126,27 @@ export default function CuppedHero() {
         </div>
 
         {/* CTA Buttons */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-10">
+        <div className="flex flex-col  sm:flex-row gap-4 justify-center items-center  mb-10">
           {/* ButtonCard will use the gradient hover from previous steps */}
-          <ButtonCard
-            content="Schedule Your Call"
-            arrow={false}
-            calendar={true}
-            href="#"
-          />
-          <button className="rounded-full border py-3 px-8 border-gray-300 text-gray-700 font-semibold hover:bg-[#b8bdc063] transition">
+          <Link
+            href={"https://cal.com/briceroman/welcome-cupped"}
+            target="_blank"
+            className={
+              "bg-[#09325E] text-white w-64 sm:w-52 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+            }
+          >
+            <Calendar className="w-4 h-4" />
+            Schedule Your Call
+          </Link>
+
+          <button className="rounded-full w-64 sm:w-44 border py-2 px-8 border-gray-300 text-gray-700 font-semibold hover:bg-[#b8bdc063] transition">
             Learn More
           </button>
         </div>
 
         {/* Trust Indicators */}
-        <div className="text-center mb-16">
-          <div className="flex  items-center justify-center gap-6 text-sm text-gray-600 text-center">
+        <div className="mb-16">
+          <div className="flex  items-center justify-center gap-3 text-sm text-gray-600">
             {/* Avatars */}
             <div className="flex items-center -space-x-4 sm:-space-x-2">
               <Image
@@ -138,13 +166,13 @@ export default function CuppedHero() {
               />
             </div>
 
-            <div className="flex flex-wrap">
+            <div className="flex text-xs sm:text-sm flex-col sm:flex-row gap-1">
               {/* Text that wraps naturally */}
-              <p className="text-gray-700 text-center leading-snug">
+              <p className="text-gray-700 leading-snug">
                 Trusted by{" "}
-                <span className="text-black font-semibold">
+                <strong>
                   50+ Ambitious Teams & Founders
-                </span>
+                </strong>
               </p>
 
               {/* Divider */}

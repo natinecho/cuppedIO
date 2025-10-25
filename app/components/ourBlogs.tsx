@@ -35,7 +35,30 @@ export default function BlogSection() {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [currentPage, setCurrentPage] = useState(0);
 
-  const totalPages = articles.length;
+  const [visiblePages, setVisiblePages] = useState(1);
+  
+    useEffect(() => {
+      const updateVisiblePages = () => {
+        const container = scrollRef.current;
+        if (!container) return;
+  
+        const card = container.querySelector(
+          "div.w-full, div.sm\\:w-80"
+        ) as HTMLElement;
+        if (card) {
+          const containerWidth = container.offsetWidth;
+          const cardWidth = card.offsetWidth + 24; // account for gap
+          const count = Math.max(1, Math.floor(containerWidth / cardWidth));
+          setVisiblePages(count);
+        }
+      };
+  
+      updateVisiblePages();
+      window.addEventListener("resize", updateVisiblePages);
+      return () => window.removeEventListener("resize", updateVisiblePages);
+    }, []);
+  
+    const totalPages = Math.ceil(articles.length / visiblePages);
 
   // 🔹 Update page on scroll
   useEffect(() => {

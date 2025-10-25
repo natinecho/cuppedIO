@@ -2,6 +2,7 @@
 
 import { skills } from "@/public/files/skillsdata";
 import topIcon from "@/public/images/TopIcon.svg";
+import texture from "@/public/images/bgtexture.svg";
 import Image from "next/image";
 
 const Skills = () => {
@@ -50,7 +51,17 @@ const Skills = () => {
 
         {/* Main Frame */}
         <div className="relative w-[90%] mx-auto rounded-3xl pt-3 border border-gray-100/80 z-1 bg-white sm:bg-linear-to-r from-white via-[#2f78a818] to-[#ffffff] ">
-          <div className="relative rounded-3xl overflow-hidden">
+          <div className="absolute top-0 left-0 w-full h-8">
+            <Image
+              src={texture}
+              alt="texture"
+              fill
+              className="object-cover rounded-t-3xl"
+              priority
+            />
+          </div>
+
+          <div className="relative rounded-3xl overflow-hidden ">
             <div className="">
               {/* Header */}
               <div className="text-center mb-12 p-2">

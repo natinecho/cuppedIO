@@ -1,4 +1,4 @@
-import blogImage from "@/public/images/blogs/Blog.svg";
+import blogImage from "@/public/images/blogs/blog_image.webp";
 
 export type ContentBlock =
   | { type: "heading"; text: string }
