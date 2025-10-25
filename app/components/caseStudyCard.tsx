@@ -142,7 +142,7 @@ const CaseStudyCard = ({
     // sm:max-w-none removes the constraint on larger screens to let the grid manage sizing.
     <div className="mx-auto w-full max-w-sm sm:max-w-none bg-white p-4 sm:p-6 rounded-2xl border text-center border-gray-200 flex flex-col h-full relative z-10 shadow-[0_0_10px_5px_rgba(0,149,255,0.1),0_0_5px_4px_rgba(0,149,255,0.1)]">
       {/* Card Header */}
-      <div className="flex items-center justify-center gap-2 mb-2 md:mb-4">
+      <div className="flex items-center justify-center gap-2  mb-2 md:mb-6">
         <div className="shrink-0">{icon}</div>
         <span className="text-xl md:text-2xl font-bold uppercase tracking-wider text-black">
           {category}
@@ -150,7 +150,7 @@ const CaseStudyCard = ({
       </div>
 
       {/* Card Title */}
-      <h3 className="flex text-lg sm:text-xl font-bold text-[#266ACA] mb-4 justify-center items-center h-6">
+      <h3 className="flex text-lg sm:text-xl font-bold text-[#266ACA] mb-4 justify-center items-center">
         <p className="w-11/12">{title}</p>
       </h3>
 

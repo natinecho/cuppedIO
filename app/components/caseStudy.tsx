@@ -386,7 +386,7 @@ const CaseStudies = () => {
             {/* Card 1: AI AGENT */}
             <CaseStudyCard
               icon={
-                <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-3xl sm:text-4xl" />
+                <RiRobot2Fill className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-3xl sm:text-4xl " />
               }
               category="AI AGENT"
               title="Reducing repetitive tickets for a SaaS startup"
@@ -430,11 +430,11 @@ const CaseStudies = () => {
                     <LayoutGrid className="w-8 h-8 text-[#266ACA]" />
                     <p className="mt-2 text-xs sm:text-sm text-gray-600">Onboarding</p>
                   </div>
-                  <div className="text-center flex-1">
+                  <div className="text-center flex flex-col items-center justify-center flex-1">
                     <File className="w-8 h-8 text-[#266ACA]" />
                     <p className="mt-2 text-xs sm:text-sm text-gray-600">Files</p>
                   </div>
-                  <div className="text-center flex-1">
+                  <div className="text-center flex flex-col items-center justify-center flex-1">
                     <FileText className="w-8 h-8 text-[#266ACA]" />
                     <p className="mt-2 text-xs sm:text-sm text-gray-600">Invoices</p>
                   </div>
