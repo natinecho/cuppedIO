@@ -32,7 +32,7 @@ export default function FAQSection() {
   const toggle = (id: number) => setOpenId((prev) => (prev === id ? null : id));
 
   return (
-    <section className=" px-6 py-12 sm:px-12 max-w-6xl mx-auto">
+    <section className=" px-6 py-12 sm:px-12 max-w-6xl mx-auto" id="faq">
       <div className="text-center mb-8">
         <h2 className="text-3xl sm:text-5xl font-extrabold text-[#09325E]">
           Frequently Asked Questions

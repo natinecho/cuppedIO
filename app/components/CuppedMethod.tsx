@@ -352,7 +352,7 @@ const CuppedMethod = () => {
   const shouldShowDots = dotCount > 1;
 
   return (
-    <section className="w-full px-4 font-inter bg-gray-50 py-12 md:py-20 rounded-xl">
+    <section className="w-full px-4 font-inter py-12 md:py-20 rounded-xl" id="oursolution">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">

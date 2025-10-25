@@ -23,12 +23,12 @@ export default function Header() {
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
 
   const navLinks = [
-    { name: "Our Work", href: "#ourwork" },
-    { name: "Our Solutions", href: "#oursolution" },
-    { name: "Case Studies", href: "#casestudies" },
-    { name: "About Us", href: "#aboutus" },
+    { name: "Our Work", href: "/#ourwork" },
+    { name: "Our Solutions", href: "/#oursolution" },
+    { name: "Case Studies", href: "/#casestudies" },
+    { name: "About Us", href: "/#aboutus" },
     { name: "Blog", href: "/blog" },
-    { name: "FAQ", href: "#faq" },
+    { name: "FAQ", href: "/#faq" },
   ];
 
   // =========================================================================

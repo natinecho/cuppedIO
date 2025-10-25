@@ -4,14 +4,14 @@ import ButtonCard from "./common/Button"; // Ensure ButtonCard is imported
 
 export default function AboutUs() {
   return (
-    <section className="w-full px-6 sm:px-12 max-w-5xl mx-auto">
+    <section className="w-full px-6 sm:px-12 max-w-5xl mx-auto" id="aboutus">
       <div className="bg-linear-to-br from-white to-sky-50 rounded-2xl p-10 border border-sky-100 shadow-[0_10px_30px_rgba(2,6,23,0.04)]">
         <div className="text-center mb-6 gap-3 flex items-center justify-center ">
-          <span className="h-[2px] w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           <h2 className="text-3xl sm:text-5xl font-extrabold text-[#09325E]">
             About Us
           </h2>
-          <span className="h-[2px] w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
         </div>
 
         <div className="text-sm text-slate-700 space-y-4 leading-relaxed">
