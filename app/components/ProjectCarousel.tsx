@@ -221,11 +221,14 @@ export default function App() {
           {/* Navigation Arrows */}
 
           <div className="absolute -left-6 top-1/3 -translate-y-1/3 z-10">
-            <div className="relative">
+            <div
+              className={`relative hidden sm:flex items-center justify-center transition-transform active:scale-90`} // 🔥 moved active:scale-90 here
+            >
               {/* Background button (z-0) */}
               <button
-                className="absolute inset-0 -translate-x-0.5 translate-y-1 bg-[#2F7CDC] rounded-full  shadow-lg hidden sm:flex"
-                aria-label="Previous slide shadow"
+                className="absolute inset-0 -translate-x-0.5 translate-y-1 bg-[#2F7CDC] rounded-full shadow-lg z-0"
+                aria-hidden="true"
+                tabIndex={-1}
               ></button>
 
               {/* Foreground button (z-10) */}
@@ -233,42 +236,43 @@ export default function App() {
                 onClick={handlePrev}
                 disabled={isAtStart}
                 aria-disabled={isAtStart}
-                className={`relative z-10 w-10 h-10 text-[#0066ff] bg-white border border-[#d9d9d9] rounded-full shadow-lg items-center justify-center transition-all active:scale-90 hidden sm:flex ${
+                className={`relative z-10 w-10 h-10 text-[#0066ff] bg-white border border-[#d9d9d9] rounded-full shadow-lg items-center justify-center transition-all hidden sm:flex ${
                   isAtStart
                     ? "text-[#0066ff3b] cursor-not-allowed"
                     : "hover:bg-gray-50"
                 }`}
                 aria-label="Previous slide"
               >
-                <ArrowLeft className="w-6 h-6 " />
+                <ArrowLeft className="w-6 h-6" />
               </button>
             </div>
           </div>
+
           <div className="absolute -right-6 top-1/3 -translate-y-1/3 z-10">
-            <div className="relative">
+            <div className="relative hidden sm:flex items-center justify-center transition-transform duration-150 ease-out active:scale-90">
               {/* Background button (z-0) */}
               <button
-                className="absolute inset-0 translate-x-1 translate-y-1 bg-[#2F7CDC] rounded-full  shadow-lg hidden sm:flex"
-                aria-label="Previous slide shadow"
+                className="absolute inset-0 translate-x-1 translate-y-1 bg-[#2F7CDC] rounded-full shadow-lg z-0"
+                aria-hidden="true"
+                tabIndex={-1}
               ></button>
 
               {/* Foreground button (z-10) */}
               <button
-            onClick={handleNext}
-            disabled={isAtEnd}
-            aria-disabled={isAtEnd}
-                className={`relative z-10 w-10 h-10 text-[#0066ff] bg-white border border-[#d9d9d9] rounded-full shadow-lg items-center justify-center transition-all active:scale-90 hidden sm:flex ${
-                  isAtStart
+                onClick={handleNext}
+                disabled={isAtEnd}
+                aria-disabled={isAtEnd}
+                className={`relative z-10 w-10 h-10 text-[#0066ff] bg-white border border-[#d9d9d9] rounded-full shadow-lg items-center justify-center transition-all hidden sm:flex ${
+                  isAtEnd
                     ? "text-[#0066ff3b] cursor-not-allowed"
                     : "hover:bg-gray-50"
                 }`}
-                aria-label="Previous slide"
+                aria-label="Next slide"
               >
-          <ArrowRight className="w-6 h-6 text-[#0066ff]" />
+                <ArrowRight className="w-6 h-6" />
               </button>
             </div>
           </div>
-
 
           {/* Slider */}
           <div
