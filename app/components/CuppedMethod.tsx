@@ -102,28 +102,28 @@
 //           </div>
 
 //           {/* Main component card */}
-//           <div className="relative w-full max-w-2xl px-3 py-2 text-center bg-white  hover:bg-[#004475] rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 group">
-//             {/* First line of text */}
-//             <h3 className="text-base sm:text-xl md:text-3xl font-extrabold mb-3 group-hover:text-white">
-//               Ready to bring your idea to life?
-//             </h3>
+          // <div className="relative w-full max-w-2xl px-3 py-2 text-center bg-white  hover:bg-[#004475] rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 group">
+          //   {/* First line of text */}
+          //   <h3 className="text-base sm:text-xl md:text-3xl font-extrabold mb-3 group-hover:text-white">
+          //     Ready to bring your idea to life?
+          //   </h3>
 
-//             {/* Second line of text */}
-//             <p className="text-base sm:text-xl md:text-3xl font-extrabold group-hover:text-white">
-//               {/* "Book a free call" with its gradient underline */}
-//               <span className="relative inline-block">
-//                 <span className="text-[#0066ff] group-hover:text-white">
-//                   Book a free call
-//                 </span>
+          //   {/* Second line of text */}
+          //   <p className="text-base sm:text-xl md:text-3xl font-extrabold group-hover:text-white">
+          //     {/* "Book a free call" with its gradient underline */}
+          //     <span className="relative inline-block">
+          //       <span className="text-[#0066ff] group-hover:text-white">
+          //         Book a free call
+          //       </span>
 
-//                 {/* The gradient underline element */}
-//                 <span className="absolute -bottom-1 left-0 w-full h-[3px] bg-linear-to-r from-[#bfe1ff] to-[#0066ff] rounded-full" />
-//               </span>
+          //       {/* The gradient underline element */}
+          //       <span className="absolute -bottom-1 left-0 w-full h-[3px] bg-linear-to-r from-[#bfe1ff] to-[#0066ff] rounded-full" />
+          //     </span>
 
-//               {/* "& get your project quote" */}
-//               <span> & get your project quote</span>
-//             </p>
-//           </div>
+          //     {/* "& get your project quote" */}
+          //     <span> & get your project quote</span>
+          //   </p>
+          // </div>
 //         </div>
 
 //         {/* Tagline */}
@@ -365,7 +365,7 @@ const CuppedMethod = () => {
         </div>
 
         {/* CTA Box */}
-        <Link href="#" className="flex items-center justify-center pb-2 relative mb-12 group/cta">
+        <Link href="#" className="flex items-center justify-center pb-2 relative mb-12 group">
           {/* lower card (visual peek effect) */}
           <div className="absolute inset-0 flex justify-center pointer-events-none z-0">
             {/* The translate-y-0.5 is subtle but effective */}
@@ -373,17 +373,17 @@ const CuppedMethod = () => {
           </div>
 
           {/* Main component card */}
-          <div className="relative w-full max-w-2xl px-4 py-3 sm:px-6 sm:py-4 text-center bg-white rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 transition-all duration-300 ease-out hover:scale-[1.01] hover:shadow-[0_0_20px_10px_rgba(0,102,255,0.3)]">
+          <div className="relative w-full max-w-2xl px-4 py-3 sm:px-6 sm:py-4 text-center bg-white hover:bg-[#004475]  group rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 transition-all duration-300 ease-out hover:scale-[1.01] hover:shadow-[0_0_20px_10px_rgba(0,102,255,0.3)]">
             {/* First line of text */}
-            <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold mb-1.5 text-slate-900 group-hover/cta:text-[#09325E]">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold mb-1.5 text-slate-900 group-hover:text-white">
               Ready to bring your idea to life?
             </h3>
 
             {/* Second line of text */}
-            <p className="text-xl sm:text-2xl md:text-4xl font-extrabold text-slate-700">
+            <p className="text-xl sm:text-2xl md:text-4xl font-extrabold text-slate-700 group-hover:text-white">
               {/* "Book a free call" with its gradient underline */}
               <span className="relative inline-block transition-all duration-300">
-                <span className="text-[#0066ff] group-hover/cta:text-[#004475] transition-colors duration-300">
+                <span className="text-[#0066ff] group-hover:text-white transition-colors duration-300">
                   Book a free call
                 </span>
 
