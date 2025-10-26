@@ -82,11 +82,6 @@ export default function BlogPage() {
           title="Latest insights and trends" 
           articles={latestInsightsArticles} 
       />
-      
-      {/* Placeholder for Footer component (as seen in the screenshot) */}
-      <footer className="h-40 bg-gray-50 border-t border-gray-100 flex items-center justify-center">
-        <p className="text-gray-500">Footer Component Placeholder</p>
-      </footer>
     </div>
   );
 }

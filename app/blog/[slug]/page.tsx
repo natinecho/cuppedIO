@@ -1,7 +1,7 @@
 import { blogs } from "@/public/files/blogs";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Clock } from "lucide-react";
 import user1 from "@/public/images/user1.svg";
 import React from "react";
 import type { ContentBlock } from "@/public/files/blogs";
@@ -30,24 +30,30 @@ export default async function BlogDetail({ params }: Props) {
   return (
     <div>
       <article className=" w-11/12 sm:max-w-7xl  mx-auto">
-        {/* Top area: left circular back button and centered large title */}
-          <div className="absolute left-8 top-30 lg:left-24 ">
+        <div className="relative mb-10">
+          <div className="absolute left-2 -top-16 lg:left-24 transition-transform active:scale-90">
+            {/* Background button (z-0) */}
+            <button
+              className="absolute inset-0 -translate-x-0.5 translate-y-1 bg-[#2F7CDC] rounded-full shadow-lg z-0"
+              aria-hidden="true"
+              tabIndex={-1}
+            ></button>
+
+            {/* Foreground button (z-10) */}
             <Link
               href="/blog"
-              className="relative flex items-center justify-center w-14 h-14 rounded-full bg-white  shadow-lg transition-all active:scale-90 shadow-[#007EEB] "
+              className="relative flex items-center justify-center w-12 h-12 rounded-full bg-white  shadow-lg transition-all active:scale-90 shadow-[#007EEB] "
               aria-label="Back to blog list"
             >
               {/* inline svg matching provided design: white circle, blue crescent, blue ring, and left arrow */}
               <ArrowLeft size={24} className="text-[#09325E] cursor-pointer" />
             </Link>
           </div>
-        <div className="relative mb-10">
-          {/* Arrow container (separate) */}
         </div>
         <div className="mt-50 mb-10">
           {/* Title + tags container (separate) */}
           <div className="text-center pt-6">
-            <h1 className="sm:text-[60px] md:text-[55px] font-bold text-[#19487B] leading-tight max-w-5xl mx-auto">
+            <h1 className="text-2xl sm:text-[36px] md:text-[40px] font-bold text-[#19487B] leading-tight max-w-5xl mx-auto">
               {blog.title}
             </h1>
 
@@ -55,7 +61,7 @@ export default async function BlogDetail({ params }: Props) {
               {blog.tags.map((t) => (
                 <span
                   key={t}
-                  className="px-10 font-semibold border border-gray-200 text-sm text-[#09325E] bg-white shadow-sm"
+                  className="px-10 font-semibold border border-gray-200 text-xs sm:text-sm text-[#09325E] bg-white shadow-sm"
                 >
                   {t}
                 </span>
@@ -80,7 +86,7 @@ export default async function BlogDetail({ params }: Props) {
         <div className="w-full flex flex-col md:flex-row gap-8">
           {/* Left contributor column (fixed width) */}
           <aside className="md:w-52 shrink-0">
-            <div className="text-[#0D4E7A] text-xl font-medium mb-4">
+            <div className="text-[#0D4E7A] text-lg sm:text-xl font-medium mb-4">
               Contributor
             </div>
             <div className="flex items-start gap-3 mb-4">
@@ -92,13 +98,21 @@ export default async function BlogDetail({ params }: Props) {
                 className="rounded-full"
               />
               <div className="max-w-40">
-                <div className="text-xl mt-2">{blog.author}</div>
-                <div className="text-md text-gray-500">2 hours ago</div>
+                <div className="text-base sm:text-xl mt-2">{blog.author}</div>
+                <div className="text-sm sm:text-md text-gray-500">
+                  2 hours ago
+                </div>
               </div>
             </div>
             <div className="w-[130px] h-px bg-gray-400 my-2 ml-16" />
-            <div className="text-md text-gray-500 mb-1 ml-15">Reading Time</div>
-            <div className="ml-21">{blog.readTime}</div>
+
+            <div className="text-sm sm:text-md text-gray-500 mb-1 ml-15">
+              Reading Time
+            </div>
+            <div className="flex gap-2 ml-15">
+              <Clock />
+              <div className="text-sm:text-md">{blog.readTime}</div>
+            </div>
           </aside>
 
           {/* Right article column (main content) */}
@@ -125,7 +139,7 @@ export default async function BlogDetail({ params }: Props) {
                 <>
                   {firstParagraph ? (
                     <>
-                      <p className="mt-4 leading-7 text-xl">
+                      <p className="mt-4 leading-7 text-base sm:text-xl">
                         {firstParagraph.text}
                       </p>
                       <hr className="border-t border-gray-500 my-8" />
@@ -151,7 +165,7 @@ export default async function BlogDetail({ params }: Props) {
                       return (
                         <h3
                           key={idx}
-                          className="text-2xl font-bold text-[#09325E] mt-6"
+                          className="text-base sm:text-2xl font-bold text-[#09325E] mt-6"
                         >
                           {block.text}
                         </h3>
@@ -162,7 +176,7 @@ export default async function BlogDetail({ params }: Props) {
                       return (
                         <p
                           key={idx}
-                          className="text-xl mt-4 leading-7 text-[#09325E]"
+                          className="text-md sm:text-xl mt-4 leading-7 text-[#09325E]"
                         >
                           {block.text}
                         </p>
@@ -173,7 +187,7 @@ export default async function BlogDetail({ params }: Props) {
                       return (
                         <ul
                           key={idx}
-                          className="text-xl list-disc ml-6 mt-4 text-[#09325E]"
+                          className="text-md sm:text-xl list-disc ml-6 mt-4 text-[#09325E]"
                         >
                           {block.items.map((it, i) => (
                             <li key={i}>{it}</li>
@@ -208,7 +222,7 @@ export default async function BlogDetail({ params }: Props) {
                     <Link
                       href="/blog"
                       className={
-                        "bg-[#09325E] text-white font-bold inline-flex w-fit items-center gap-2 rounded-full px-10 py-1 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
+                        "bg-[#09325E] text-white font-bold inline-flex w-fit items-center gap-2 rounded-full px-4 sm:px-6 py-1 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
                       }
                     >
                       <ArrowLeft size={16} />

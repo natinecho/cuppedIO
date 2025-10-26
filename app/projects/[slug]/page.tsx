@@ -41,7 +41,7 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
   return (
     <div className="w-11/12 mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20">
       {/* Back Navigation */}
-
+      {/* 
       <Link
         href={"/"}
         aria-label="Previous page"
@@ -51,10 +51,32 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
           <ArrowLeft className="w-6 h-6 text-[#0066ff]" />
         </h1>
         Home
+      </Link> */}
+
+      <Link
+        href="/"
+        aria-label="Go back home"
+        className="group flex items-center gap-3 text-xl font-semibold text-[#09325E] my-8 transition-transform active:scale-95"
+      >
+        {/* Wrapper for both layers */}
+        <div className="relative w-12 h-12">
+          {/* Blue under-button (bottom layer) */}
+          <div className="absolute inset-0 translate-x-0.5 translate-y-[3px] bg-[#2F7CDC] rounded-full shadow-md transition-all duration-300 group-hover:translate-x-[3px] group-hover:translate-y-1" />
+
+          {/* White main button (top layer) */}
+          <div className="relative z-10 flex items-center justify-center w-12 h-12 bg-white rounded-full shadow-lg transition-transform duration-300 group-hover:shadow-[0_0_15px_rgba(0,126,235,0.5)] group-hover:-translate-x-px group-hover:-translate-y-px">
+            <ArrowLeft className="w-6 h-6 text-[#09325E] transition-transform duration-300 group-hover:-translate-x-1" />
+          </div>
+        </div>
+
+        {/* Label */}
+        <span className="transition-colors duration-300 group-hover:text-[#007EEB]">
+          Home
+        </span>
       </Link>
 
       {/* Title */}
-      <h1 className="text-4xl font-extrabold text-[#004475] mb-10">
+      <h1 className="text-xl sm:text-4xl font-extrabold text-[#004475] mb-10">
         {project.title}
       </h1>
 
@@ -64,7 +86,7 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
             <h2 className="text-2xl font-bold uppercase tracking-wider text-[#222222] mb-4">
               About Project
             </h2>
-            <div className="text-gray-700 text-lg">
+            <div className="text-gray-700 text-sm sm:text-lg">
               <RenderParagraphs text={project.aboutProject} />
             </div>
 
@@ -75,7 +97,7 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
               className="w-52 bg-[#09325E] text-white font-bold flex group items-center gap-2 rounded-full px-6 py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
             >
               View Project Live
-              <MdArrowOutward className="transition-transform duration-300 group-hover:translate-x-1 group-hover:translate-y-[-2px]" />
+              <MdArrowOutward className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
             </Link>
           </div>
 

@@ -36,12 +36,12 @@
 //   const [currentPage, setCurrentPage] = useState(0);
 
 //   const [visiblePages, setVisiblePages] = useState(1);
-  
+
 //     useEffect(() => {
 //       const updateVisiblePages = () => {
 //         const container = scrollRef.current;
 //         if (!container) return;
-  
+
 //         const card = container.querySelector(
 //           "div.w-full, div.sm\\:w-80"
 //         ) as HTMLElement;
@@ -52,12 +52,12 @@
 //           setVisiblePages(count);
 //         }
 //       };
-  
+
 //       updateVisiblePages();
 //       window.addEventListener("resize", updateVisiblePages);
 //       return () => window.removeEventListener("resize", updateVisiblePages);
 //     }, []);
-  
+
 //     const totalPages = Math.ceil(articles.length / visiblePages);
 
 //   // 🔹 Update page on scroll
@@ -171,6 +171,8 @@ import React, { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
+import textureBg from "@/public/images/bgtexture.svg";
+
 const articles = [
   {
     id: 1,
@@ -203,15 +205,13 @@ const getCardScrollWidth = (container: HTMLDivElement | null): number => {
   if (!container) return 0;
 
   // Try to find the first article card (Link element)
-  const card = container.querySelector(
-    "a.shrink-0" 
-  ) as HTMLElement;
+  const card = container.querySelector("a.shrink-0") as HTMLElement;
 
   if (card) {
     // We get the card's width and add the Tailwind gap-6 (24px)
-    return card.offsetWidth + 24; 
+    return card.offsetWidth + 24;
   }
-  
+
   // Fallback value (w-80 = 320px + gap-6 = 24px)
   return 344;
 };
@@ -222,7 +222,7 @@ export default function BlogSection() {
 
   // visiblePages state is used to determine if we are in single-card view (mobile) or multi-card view (desktop)
   const [visiblePages, setVisiblePages] = useState(1);
-  
+
   // 🔹 Effect to calculate how many cards are visible
   useEffect(() => {
     const updateVisiblePages = () => {
@@ -230,17 +230,18 @@ export default function BlogSection() {
       if (!container) return;
 
       // Find a card element for its width
-      const card = container.querySelector(
-        "a.shrink-0"
-      ) as HTMLElement;
-      
+      const card = container.querySelector("a.shrink-0") as HTMLElement;
+
       if (card) {
         const containerWidth = container.offsetWidth;
         // The card width is 320px (w-80). We add the gap (24px).
-        const cardWidthWithGap = card.offsetWidth + 24; 
-        
+        const cardWidthWithGap = card.offsetWidth + 24;
+
         // This calculates how many full cards can fit, which is useful for totalPages on larger screens
-        const count = Math.max(1, Math.floor(containerWidth / cardWidthWithGap));
+        const count = Math.max(
+          1,
+          Math.floor(containerWidth / cardWidthWithGap)
+        );
         setVisiblePages(count);
       }
     };
@@ -249,9 +250,8 @@ export default function BlogSection() {
     window.addEventListener("resize", updateVisiblePages);
     return () => window.removeEventListener("resize", updateVisiblePages);
   }, []);
-  
 
-   const totalPages = Math.ceil(articles.length / visiblePages);
+  const totalPages = Math.ceil(articles.length / visiblePages);
 
   // 🔹 Update page on scroll (for user-initiated scroll)
   useEffect(() => {
@@ -265,9 +265,10 @@ export default function BlogSection() {
       // Determine the current page based on scroll position and card width
       // This is crucial for single-card snapping on mobile
       const newPage = Math.round(
-        scrollPosition / (visiblePages === 1 ? cardWidth : container.offsetWidth)
+        scrollPosition /
+          (visiblePages === 1 ? cardWidth : container.offsetWidth)
       );
-      
+
       setCurrentPage(newPage);
     };
 
@@ -296,16 +297,28 @@ export default function BlogSection() {
       left: scrollAmount,
       behavior: "smooth",
     });
-    
+
     // Update currentPage immediately for better UX
     setCurrentPage(pageIndex);
   };
 
   return (
-    <section className="bg-white ">
-      <div className="max-w-6xl mx-auto px-6">
+    <section className="relative">
+      <div className="absolute top-1/3  left-0 w-full h-44">
+        <Image
+          src={textureBg}
+          alt="texture"
+          fill
+          className="object-fit"
+          priority
+        />
+      </div>
+
+      <div className="max-w-6xl mx-auto px-6 z-10">
         {/* Header */}
-        <h2 className="text-4xl sm:text-5xl text-center font-bold text-[#09325E] mb-2">Our Blog</h2>
+        <h2 className="text-4xl sm:text-5xl text-center font-bold text-[#09325E] mb-2">
+          Our Blog
+        </h2>
         <p className="text-gray-500 mb-10 text-center">
           Insights, trends, and stories from the world of tech.
         </p>
@@ -314,7 +327,7 @@ export default function BlogSection() {
         <div
           ref={scrollRef}
           // Added 'hide-scrollbar' custom CSS to tailwind config or a global CSS file for cleaner look
-          className="w-full flex justify-start gap-6 overflow-x-auto pb-4 mb-4 scroll-smooth snap-x snap-mandatory hide-scrollbar"
+          className="w-full flex justify-start gap-6 sm:gap-10 md:gap-14 lg:gap-16 overflow-x-auto pb-4 mb-4 scroll-smooth snap-x snap-mandatory hide-scrollbar"
         >
           {articles.map((article) => (
             <Link
@@ -342,9 +355,7 @@ export default function BlogSection() {
                 <h3 className="font-semibold text-lg leading-snug mb-2">
                   {article.title}
                 </h3>
-                <p className="text-sm line-clamp-2">
-                  {article.description}
-                </p>
+                <p className="text-sm line-clamp-2">{article.description}</p>
               </div>
             </Link>
           ))}

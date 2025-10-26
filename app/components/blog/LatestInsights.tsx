@@ -188,6 +188,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 
+import notfoundIcon from "@/public/images/Empty-bro.svg";
+
 interface Article {
     id: number;
     title: string;
@@ -248,19 +250,19 @@ export default function LatestInsights({ title, articles }: LatestInsightsProps)
   };
 
   return (
-    <div id="latest-insights-section" className="max-w-7xl mx-auto px-4 py-12">
+    <div id="latest-insights-section" className="max-w-7xl mx-auto px-4 py-6 sm:py-12">
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-10">
         <div>
-          <p className="text-sm text-gray-400 mb-1">• Blogs & articles</p>
-          <h2 className="text-3xl font-semibold text-gray-900">
+          <p className="text-xs text:text-sm text-gray-400 mb-1">• Blogs & articles</p>
+          <h2 className="text-lg sm:text-3xl font-semibold text-gray-900">
             {title}
           </h2>
         </div>
       </div>
 
       {/* Articles Grid */}
-      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 min-h-[500px]">
+      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 ">
         {currentItems.length > 0 ? (
           currentItems.map((article) => (
           <Link
@@ -292,7 +294,10 @@ export default function LatestInsights({ title, articles }: LatestInsightsProps)
           </Link>
           ))
         ) : (
-          <p className="text-gray-500 col-span-full text-center py-10">No articles found matching your criteria.</p>
+            <div className="w-full flex flex-col items-center justify-center py-12">
+              <Image src={notfoundIcon} alt="404 not found" className="w-60 sm:w-80 h-auto" />
+               <div className="text-3xl font-bold"> No blog gound</div>
+            </div>
         )}
       </div>
 

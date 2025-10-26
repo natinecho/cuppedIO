@@ -35,7 +35,7 @@ export default function Web3Showcase() {
         </div>
 
         <div className="w-full flex justify-center">
-          <Image src={allinone} alt="" className="w-full" />
+          <Image src={allinone} alt="" className="w-full" priority />
         </div>
       </div>
       <div className="flex justify-center mt-10">
