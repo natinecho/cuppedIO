@@ -77,7 +77,7 @@ export default function CuppedHero() {
         {/* Main Headline */}
         <div className="text-center mb-8">
           <h1 className=" text-[28px] sm:text-[40px] md:text-[54px]  tracking-tight leading-snug">
-            <span className="font-bold">Your Full Dev Team </span>
+            <span className="">Your Full Dev Team </span>
             <Image
               src={users}
               alt="users"
