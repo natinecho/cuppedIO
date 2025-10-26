@@ -370,10 +370,10 @@ const CaseStudies = () => {
           <div className="flex justify-center mb-4">
             <Image src={ourworkheader} alt="Our Work Icon" className="w-16 sm:w-20" />
           </div>
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-2">
             Case studies
           </h2>
-          <p className="text-lg text-gray-600">
+          <p className="text-base xs:text-lg text-gray-600">
             From brief to business outcomes.
           </p>
         </div>

@@ -15,14 +15,14 @@ const OurClients = () => {
       {/* Main scroll container */}
       <div className="relative w-full overflow-hidden group">
         {/* We render two identical tracks for a continuous effect */}
-        <div className="flex items-center w-max animate-scroll space-x-12">
+        <div className="flex items-center w-max animate-scroll space-x-4 sm:space-x-8 md:space-x-12">
           {clients.map((client, index) => (
             <Image
               key={`client-1-${index}`}
               src={client.image}
               alt={`Client ${index}`}
-              className={`w-36 object-fit ${
-                client.name === "client1" && "h-16"
+              className={`w-28 sm:w-36 object-fit ${
+                client.name === "client1" && "h-12 sm:h-16"
               }`}
             />
           ))}

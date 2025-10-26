@@ -10,13 +10,13 @@ export default function AboutUs() {
       <div className="bg-linear-to-br from-white to-sky-50 rounded-2xl p-10 border border-sky-100 shadow-[0_10px_30px_rgba(2,6,23,0.04)]">
         <div className="text-center mb-6 gap-3 flex items-center justify-center ">
           <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-[#09325E]">
+          <h2 className="text-[20px] xs:text-3xl sm:text-5xl font-extrabold text-[#09325E]">
             About Us
           </h2>
           <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
         </div>
 
-        <div className="text-sm text-slate-700 space-y-4 leading-relaxed">
+        <div className="text-[10px] xs:text-sm text-slate-700 space-y-4 leading-relaxed">
           <p>
             At <strong>Cupped</strong>, our leadership team is a{" "}
             <strong>powerful fusion</strong> of strategic thinkers, meticulous
@@ -63,7 +63,7 @@ export default function AboutUs() {
               href={"https://cal.com/briceroman/welcome-cupped"}
               target="_blank"
               className={
-                "bg-[#09325E] text-white w-40 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+                "bg-[#09325E] text-white w-36 xs:w-40 font-bold flex items-center gap-2 rounded-full px-3 xs:px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
               }
             >
               <Calendar className="w-4 h-4" />

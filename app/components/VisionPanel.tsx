@@ -179,7 +179,7 @@ export default function VisionPanel() {
           {/* Removed flex-col-reverse and sm:flex-row. Used 'flex' for a constant row layout. */}
           <div className="flex flex-col-reverse sm:flex-row relative h-full items-stretch">
             {/* Left Text Content - Added 'self-stretch' for full height, and fixed p-8 padding issue */}
-            <div className="flex flex-col justify-start space-y-2 sm:space-y-4 w-3/5 sm:w-3/5 p-8 self-stretch">
+            <div className="flex flex-col justify-start space-y-2 sm:space-y-4 xs:w-4/5 sm:w-3/5 p-8 self-stretch">
               <div className="space-y-2 sm:space-y-4">
                 {/* Reduced font size slightly for better fit on small screens */}
                 <h1 className="text-[#09325E] text-xl md:text-4xl font-bold">
@@ -198,7 +198,7 @@ export default function VisionPanel() {
                   href={"https://cal.com/briceroman/welcome-cupped"}
                   target="_blank"
                   className={
-                    "bg-[#09325E] text-center text-white text-sm md:text-base w-40 font-bold flex items-center gap-2 rounded-full py-1 px-4 sm:py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+                    "bg-[#09325E] text-center text-white text-[11px] xs:text-sm md:text-base w-28 xs:w-40 font-bold flex items-center gap-2 rounded-full py-1.5 px-2 xs:px-4 sm:py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
                   }
                 >
                   {/* Assumes Calendar component is imported */}

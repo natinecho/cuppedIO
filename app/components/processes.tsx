@@ -52,7 +52,7 @@ export default function Processes() {
         <div className="w-[50px] sm:w-[100px]  h-[200px] rounded-full bg-radial-glow bg-[#57a6de3b] blur-3xl " />
       </div>
       <div className="text-center mb-10 mx-auto">
-        <div className="flex w-4/5  sm:w-[50%] items-center justify-center bg-white py-2 px-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm ">
+        <div className="flex w-[90%] xs:w-4/5  sm:w-[70%] md:w-[50%] items-center justify-center bg-white py-2 px-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm mb-2 ">
           {/* Dashed border frame */}
           {/* <div className="absolute top-4 left-2 sm:left-7 right-2 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div> */}
 
@@ -63,12 +63,12 @@ export default function Processes() {
           <div className="absolute bottom-0 right-0 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
           {/* Main text */}
-          <h1 className="text-[22px] sm:text-5xl font-bold text-[#09325E] text-center">
+          <h1 className="text-lg xs:text-[22px] sm:text-2xl md:text-3xl ds:text-5xl font-bold text-[#09325E] text-center">
             The Process Simplified
           </h1>
         </div>
 
-        <p className="text-gray-500 w-11/12 sm:w-1/2 mx-auto">
+        <p className="text-[10px] sm:text-lg md:text-xl text-gray-500 w-11/12 sm:w-1/2 mx-auto">
           Consider the journey like making a perfect cup of coffee : we guide
           you from the first idea to a fully brewed, scalable project.
         </p>

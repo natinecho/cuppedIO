@@ -355,17 +355,17 @@ const CuppedMethod = () => {
     <section className="w-full px-4 font-inter py-12 md:py-20 rounded-xl scroll-mt-24" id="oursolution">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-5xl font-extrabold text-[#09325E] font-manrope mb-3">
+        <div className="text-center mb-4 xs:mb-8 sm:mb-12">
+          <h2 className="text-xl xs:text-3xl md:text-5xl font-extrabold text-[#09325E] font-manrope mb-3">
             The Cupped Method
           </h2>
-          <p className="text-gray-600 text-sm sm:text-lg max-w-2xl mx-auto">
+          <p className="text-gray-600 text-[9px] xs:text-sm sm:text-lg max-w-2xl mx-auto">
             We co-build your digital products that spark innovation and deliver real business value.
           </p>
         </div>
 
         {/* CTA Box */}
-        <Link href="#" className="flex items-center justify-center pb-2  relative mb-12 group">
+        <Link href="#" className="flex items-center justify-center pb-2  relative mb-4 xs:mb-8 sm:mb-12 group">
           {/* lower card (visual peek effect) */}
           <div className="absolute inset-0 flex justify-center pointer-events-none z-0">
             {/* The translate-y-0.5 is subtle but effective */}
@@ -375,12 +375,12 @@ const CuppedMethod = () => {
           {/* Main component card */}
           <div className="relative w-full max-w-2xl px-4 py-3 sm:px-6 sm:py-4 text-center bg-white group-hover:bg-[#004475]  group rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 transition-all duration-300 ease-out hover:scale-[1.01] hover:shadow-[0_0_20px_10px_rgba(0,102,255,0.3)]">
             {/* First line of text */}
-            <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold mb-1.5 text-slate-900 group-hover:text-white">
+            <h3 className="text-base xs:text-xl sm:text-2xl md:text-3xl font-extrabold mb-1.5 text-slate-900 group-hover:text-white">
               Ready to bring your idea to life?
             </h3>
 
             {/* Second line of text */}
-            <p className="text-xl sm:text-2xl md:text-4xl font-extrabold text-slate-700 group-hover:text-white">
+            <p className="text-base xs:text-xl sm:text-2xl md:text-4xl font-extrabold text-slate-700 group-hover:text-white">
               {/* "Book a free call" with its gradient underline */}
               <span className="relative inline-block transition-all duration-300">
                 <span className="text-[#0066ff] group-hover:text-white transition-colors duration-300">
@@ -399,7 +399,7 @@ const CuppedMethod = () => {
 
         {/* Tagline */}
         <div className="mx-auto text-center mb-12">
-          <p className="inline-block bg-[#DBF0FF] px-4 py-2 rounded-full text-[#006BAC] text-sm sm:text-lg font-semibold shadow-inner shadow-blue-100">
+          <p className="inline-block bg-[#DBF0FF] px-4 py-2 rounded-full text-[#006BAC] text-[10px] xs:text-sm sm:text-lg font-semibold shadow-inner shadow-blue-100">
             Built for those who don&apos;t settle for average
           </p>
         </div>

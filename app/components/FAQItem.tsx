@@ -68,7 +68,7 @@
 
 "use client";
 
-import React from "react";
+import React, { useRef } from "react"; // 1. Import useRef
 
 interface FAQItemProps {
   id: number;
@@ -85,36 +85,60 @@ export default function FAQItem({
   isOpen,
   onToggle,
 }: FAQItemProps) {
+  // 2. Create a ref to measure the content's height
+  const contentRef = useRef<HTMLDivElement>(null);
+
+  // 3. Calculate the dynamic maxHeight
+  const maxHeight =
+    isOpen && contentRef.current
+      ? `${contentRef.current.scrollHeight}px`
+      : "0px";
+
   return (
     <div className="flex items-start gap-4">
       {/* Left content box */}
       <div
-        className={`flex-1 bg-blue-50 border border-blue-100 rounded-2xl p-5 transition-shadow ${
+        className={`flex-1 bg-blue-50 border border-blue-100 rounded-2xl p-5 transition-shadow cursor-pointer ${
           isOpen ? "shadow-md" : ""
         }`}
         onClick={() => onToggle(id)}
+        // Bonus: Make the clickable div accessible
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && onToggle(id)}
       >
-        <div className="font-semibold text-xs sm:text-base text-slate-900 mb-2">{question}</div>
+        <div className="font-semibold text-xs sm:text-base text-slate-900 mb-2">
+          {question}
+        </div>
         <div
-          className="text-[10px] sm:text-sm text-slate-600 overflow-hidden transition-all"
-          style={{ maxHeight: isOpen ? 200 : 0 }}
+          className="text-[10px] sm:text-sm text-slate-600 overflow-hidden transition-all duration-500 ease-in-out"
+          // 4. Apply the dynamic maxHeight
+          style={{ maxHeight: maxHeight }}
           aria-hidden={!isOpen}
+          // Bonus: Connect panel to the button's aria-controls
+          id={`faq-panel-${id}`}
         >
-          <div className="pb-2">{answer}</div>
+          {/* 5. Attach the ref to the inner div that has the padding */}
+          <div className="pb-2" ref={contentRef}>
+            {answer}
+          </div>
         </div>
       </div>
 
       {/* Right chevron pill */}
-      {/* The following div now uses flex to ensure the button takes up the full height of the adjacent content */}
       <div className="flex self-stretch">
         <button
           aria-expanded={isOpen}
           onClick={() => onToggle(id)}
-          className={`min-w-12 self-stretch rounded-2xl flex items-center justify-center bg-blue-50 border border-blue-100  
-          `}
+          className={`min-w-12 self-stretch rounded-2xl flex items-center justify-center bg-blue-50 border border-blue-100`}
           aria-controls={`faq-panel-${id}`}
         >
-          <div className={`transition-all ${isOpen && " rotate-180"}`}>
+          {/* Using transition-transform is more specific and performant */}
+          <div
+            className={`transition-transform duration-300 ease-in-out ${
+              isOpen ? "rotate-180" : "rotate-0"
+            }`}
+          >
             <svg
               className="w-5 h-5 text-slate-700"
               viewBox="0 0 24 24"

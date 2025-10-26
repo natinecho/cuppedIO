@@ -30,6 +30,7 @@
   --font-plus-jakarta-sans: var(--font-plus-jakarta-sans), sans-serif;
   /* desktop version start from 990px */
   --breakpoint-ds: 1003px;
+  --breakpoint-xs: 340px;
 }
 
 

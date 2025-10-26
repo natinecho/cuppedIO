@@ -1,5 +1,6 @@
 import Image from "next/image";
-import logo from "@/public/images/FooterLogo.svg";
+// import logo from "@/public/images/FooterLogo.svg";
+import logo from "@/public/images/final_logo_3_4x.webp";
 import Link from "next/link";
 import { Calendar } from "lucide-react";
 
@@ -21,8 +22,8 @@ export default function Footer() {
           </div>
           <div className="flex justify-between gap-6 sm:gap-10">
             <div className="text-start">
-              <h4 className="font-semibold text-gray-900 mb-3">Our Services</h4>
-              <ul className="space-y-2 text-gray-700 text-sm">
+              <h4 className="font-semibold text-gray-900 mb-3 text-[10px] xs:text-xs sm:text-sm">Our Services</h4>
+              <ul className="space-y-2 text-gray-700 text-[10px] xs:text-xs sm:text-sm">
                 <li>
                   <Link href="#ourwork" className="hover:text-blue-600">
                     Our Work
@@ -46,9 +47,9 @@ export default function Footer() {
               </ul>
             </div>
 
-            <div className="text-start">
-              <h4 className="font-semibold text-gray-900 mb-3">Legal</h4>
-              <ul className="space-y-2 text-gray-700 text-sm">
+            <div className="text-start ">
+              <h4 className="font-semibold text-gray-900 mb-3 text-[10px] xs:text-xs sm:text-sm">Legal</h4>
+              <ul className="space-y-2 text-gray-700 text-[10px] xs:text-xs sm:text-sm">
                 <li>
                   <Link href="#" className="hover:text-blue-600">
                     Privacy Policy
@@ -96,7 +97,7 @@ export default function Footer() {
           </form>
         </div>
       </div>
-      <p className="max-w-6xl mx-auto  text-gray-600">
+      <p className="max-w-6xl mx-auto  text-gray-600 text-[10px] xs:text-xs sm:text-sm">
         © 2025 Cupped. All rights reserved.
       </p>
     </footer>

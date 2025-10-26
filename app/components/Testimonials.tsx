@@ -1,6 +1,8 @@
 "use client";
 
 import { Star } from "lucide-react";
+import { TiStarFullOutline } from "react-icons/ti";
+
 import { useState, useRef, useEffect } from "react";
 import { testimonials } from "@/public/files/testimonial";
 import Image from "next/image";
@@ -77,19 +79,19 @@ export default function Testimonials() {
         <div className="text-center mb-12">
           <div className="flex justify-center gap-1 mb-4">
             {[...Array(5)].map((_, i) => (
-              <Star
+              <TiStarFullOutline
                 key={i}
                 className="w-6 h-6 fill-orange-500 text-orange-500"
               />
             ))}
           </div>
           <div className="flex gap-3 items-center justify-center">
-            <span className="h-0.5 w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-0.5 w-12 sm:w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
 
-            <h2 className="text-[#09325E] text-2xl sm:text-4xl font-bold mb-3">
+            <h2 className="text-[#09325E] text-lg xs:text-2xl sm:text-4xl font-bold mb-3">
               Our clients say it better than we ever could
             </h2>
-            <span className="h-0.5 w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-0.5 w-12 sm:w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           </div>
 
           <p className="text-gray-500">

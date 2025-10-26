@@ -65,7 +65,7 @@ const Skills = () => {
             <div className="">
               {/* Header */}
               <div className="text-center mb-12 p-2">
-                <div className="  flex items-center justify-center text-[#09325E] font-bold text-lg  sm:text-xl gap-2">
+                <div className="  flex items-center justify-center text-[#09325E] font-bold text-sm xs:text-lg  sm:text-xl gap-2">
                   <Image
                     src={topIcon}
                     alt="trophy"
@@ -82,7 +82,7 @@ const Skills = () => {
                     className="scale-x-[-1]"
                   />
                 </div>
-                <p className="text-gray-500 max-w-3xl mx-auto">
+                <p className="text-gray-500 max-w-3xl mx-auto text-xs xs:text-base">
                   Our team is made up of highly skilled engineers, AI
                   specialists, and product builders
                   <br />
@@ -103,12 +103,12 @@ const Skills = () => {
                     {skills.map((skill, index) => (
                       <div
                         key={`skill-1-${index}`}
-                        className="shrink-0 px-6 py-3 rounded-xl border-2 border-[#87CEFF] transition-all duration-300 hover:scale-110 shadow-md shadow-[#87CEFF]"
+                        className="shrink-0 px-3 py-2 sm:px-6 sm:py-3 rounded-xl border-2 border-[#87CEFF] transition-all duration-300 hover:scale-110 shadow-md shadow-[#87CEFF]"
                       >
                         <Image
                           src={skill.image}
                           alt={skill.name}
-                          className="object-contain w-12 h-12"
+                          className="object-contain w-10 h-10 sm:w-12 sm:h-12"
                         />
                       </div>
                     ))}
@@ -117,12 +117,12 @@ const Skills = () => {
                     {skills.map((skill, index) => (
                       <div
                         key={`skill-2-${index}`}
-                        className="shrink-0 px-6 py-3 rounded-xl border-2 border-[#87CEFF] transition-all duration-300 hover:scale-110 shadow-md shadow-[#87CEFF]"
+                        className="shrink-0  px-3 py-2 sm:px-6 sm:py-3 rounded-xl border-2 border-[#87CEFF] transition-all duration-300 hover:scale-110 shadow-md shadow-[#87CEFF]"
                       >
                         <Image
                           src={skill.image}
                           alt={skill.name}
-                          className="object-contain w-12 h-12"
+                          className="object-contain w-10 h-10 sm:w-12 sm:h-12"
                         />
                       </div>
                     ))}

@@ -144,13 +144,13 @@ const CaseStudyCard = ({
       {/* Card Header */}
       <div className="flex items-center justify-center gap-2  mb-2 md:mb-6">
         <div className="shrink-0">{icon}</div>
-        <span className="text-xl md:text-2xl font-bold uppercase tracking-wider text-black">
+        <span className=" text-lg sm:text-xl md:text-2xl font-bold uppercase tracking-wider text-black">
           {category}
         </span>
       </div>
 
       {/* Card Title */}
-      <h3 className="flex text-lg sm:text-xl font-bold text-[#266ACA] mb-4 justify-center items-center">
+      <h3 className="flex text-base xs:text-lg sm:text-xl font-bold text-[#266ACA] mb-4 justify-center items-center">
         <p className="w-11/12">{title}</p>
       </h3>
 
@@ -161,12 +161,12 @@ const CaseStudyCard = ({
 
       {/* Card Footer (pushed to bottom) */}
       <div className="mt-2 border-t border-gray-100">
-        <p className="text-[#000000] font-bold mb-4 min-h-12 text-base">
+        <p className="text-[#000000] font-bold mb-4 min-h-12 text-sm sm:text-base">
           {footerText}
         </p>
         <Link
           href={caseLink}
-          className="inline-block text-center bg-[#266ACA] text-white font-semibold py-3 px-4 rounded-2xl hover:bg-blue-700 transition-colors"
+          className="inline-block text-center bg-[#266ACA] text-white font-semibold py-2 px-2 sm:py-3 sm:px-4 rounded-2xl hover:bg-blue-700 transition-colors"
         >
           view case
         </Link>

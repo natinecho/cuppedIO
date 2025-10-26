@@ -191,7 +191,7 @@ export default function App() {
   const isAtEnd = currentSlide >= totalSlides - slidesToShow;
 
   return (
-    <div className="w-[90%]  mx-auto scroll-mt-24" id="ourwork">
+    <div className="w-[90%] mx-auto scroll-mt-24" id="ourwork">
       <div className="">
         {/* Header */}
         <div className="flex justify-center mb-4">
@@ -208,13 +208,13 @@ export default function App() {
           </div>
 
           <div className="flex gap-6 items-center justify-center mb-3">
-            <span className="h-0.5 w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
-            <h3 className="text-2xl sm:text-5xl font-bold text-[#09325E]">
+            <span className="h-0.5 w-10 sm:w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <h3 className=" text-lg sm:text-2xl md:text-5xl font-bold text-[#09325E]">
               Our work
             </h3>
-            <span className="h-0.5 w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-0.5 w-10 sm:w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           </div>
-          <p className="text-[#6b7280] text-center">
+          <p className="text-sm sm:text-[#6b7280] text-center">
             Real projects, real results. See what we&apos;ve built for our
             partners.
           </p>

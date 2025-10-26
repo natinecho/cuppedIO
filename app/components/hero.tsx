@@ -24,7 +24,7 @@ export default function CuppedHero() {
         {/* Top Badge */}
         <div className="text-center mb-4">
           <div className="flex flex-col items-center justify-center gap-2 px-2 sm:px-4 py-2 rounded-full text-sm font-medium">
-            <div className="flex items-center text-[#09325E] font-semibold xs:font-bold   text-xs xs:text-sm  sm:text-base gap-1 sm:gap-2">
+            <div className="flex items-center text-[#09325E] font-semibold xs:font-bold   text-[10px] xs:text-xs  sm:text-base gap-1 sm:gap-2">
               <Image
                 src={topIcon}
                 alt="trophy"
@@ -51,8 +51,8 @@ export default function CuppedHero() {
                 className="-rotate-10 w-3 h-3 sm:w-6 sm:h-6"
               />
 
-              <p className="inline-flex flex-wrap  justify-center items-center text-[10px] sm:text-[13px] gap-x-1">
-                <span className="text-[#005FC5] whitespace-nowrap">
+              <p className="inline-flex flex-wrap  justify-center items-center text-[8px] xs:text-[10px] sm:text-[13px] gap-x-1">
+                <span className="text-[#005FC5]   whitespace-nowrap">
                   Nominated
                 </span>
                 <span className="whitespace-normal text-center">
@@ -85,7 +85,7 @@ export default function CuppedHero() {
             <span className="font-extrabold">in One Partner</span>
           </h1>
 
-          <div className=" inline-flex  px-2  items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
+          <div className=" inline-flex px-2  items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
             {/* Corner circles */}
             <div className="absolute top-0 left-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
             <div className="absolute top-0 right-0   w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
@@ -168,7 +168,7 @@ export default function CuppedHero() {
               />
             </div>
 
-            <div className="flex text-xs sm:text-sm flex-col sm:flex-row gap-1">
+            <div className="flex text-[10px] xs:text-xs sm:text-sm flex-col sm:flex-row gap-1">
               {/* Text that wraps naturally */}
               <p className="text-gray-700 leading-snug">
                 Trusted by{" "}

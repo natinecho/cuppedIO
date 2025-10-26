@@ -316,10 +316,10 @@ export default function BlogSection() {
 
       <div className="max-w-6xl mx-auto px-6 z-10">
         {/* Header */}
-        <h2 className="text-4xl sm:text-5xl text-center font-bold text-[#09325E] mb-2">
+        <h2 className="text-2xl xs:text-4xl sm:text-5xl text-center font-bold text-[#09325E] mb-2">
           Our Blog
         </h2>
-        <p className="text-gray-500 mb-10 text-center">
+        <p className="text-gray-500 mb-10 text-sm xs:text-base text-center">
           Insights, trends, and stories from the world of tech.
         </p>
 
@@ -352,10 +352,10 @@ export default function BlogSection() {
               </div>
 
               <div className="p-5 rounded-b-2xl">
-                <h3 className="font-semibold text-lg leading-snug mb-2">
+                <h3 className="font-semibold text-base xs:text-lg leading-snug mb-2">
                   {article.title}
                 </h3>
-                <p className="text-sm line-clamp-2">{article.description}</p>
+                <p className="text-xs xs:text-sm line-clamp-2">{article.description}</p>
               </div>
             </Link>
           ))}

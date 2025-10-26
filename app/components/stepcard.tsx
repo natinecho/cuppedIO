@@ -96,26 +96,26 @@ export function StepCard({
       {/* Main Content */}
       <div className="h-full">
         <div className="flex items-baseline gap-3 mb-3">
-          <span className="text-sm text-gray-500">Step {stepNumber}</span>
-          <h3 className="text-sm sm:text-2xl font-semibold text-gray-800">
+          <span className="text-[9px] xs:text-sm text-gray-500">Step {stepNumber}</span>
+          <h3 className="text-[9px] xs:text-sm sm:text-2xl font-semibold text-gray-800">
             {title}
           </h3>
         </div>
 
         {/* Description */}
-        <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
+        <p className="text-[10px] xs:text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
           {description}
         </p>
 
         {/* Time Investment Tag */}
-        <div className="inline-block bg-[#E8F1F7] text-[#006BAC] text-sm font-medium px-3 py-1 rounded-full">
+        <div className="inline-block bg-[#E8F1F7] text-[#006BAC] text-[8px]  sm:text-sm font-medium px-3 py-1 rounded-full">
           Your time investment: {timeInvestment}
         </div>
       </div>
 
       {/* Large decorative number in the corner */}
       <div
-        className="absolute bottom-2 right-2 sm:bottom-3 sm:right-3 text-[100px] sm:text-[140px] font-extrabold opacity-40 sm:opacity-60 bg-linear-to-b from-[#266ACA] to-[#F5FAFD] bg-clip-text text-transparent translate-x-1/5 translate-y-1/5 select-none"
+        className="absolute bottom-2 right-2 sm:bottom-3 sm:right-3 text-[80px] xs:text-[100px] sm:text-[140px] font-extrabold opacity-40 sm:opacity-60 bg-linear-to-b from-[#266ACA] to-[#F5FAFD] bg-clip-text text-transparent translate-x-1/5 translate-y-1/5 select-none"
         style={{ lineHeight: 0.8 }} // Ensures the number fits vertically
         aria-hidden="true"
       >

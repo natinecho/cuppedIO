@@ -24,7 +24,7 @@ export default function TheyTalkAboutUs() {
         </div>
 
         {/* logos row (simple placeholders) */}
-        <div className="flex items-center  justify-center gap-6 sm:gap-8 mb-20 ">
+        <div className="flex items-center  justify-center gap-6 sm:gap-8 mb-10 xs:mb-12 sm:mb-16 md:mb-20 ">
           <Image src={dev} alt="Dev" className="w-8 sm:w-12 md:w-16" />
           <Image src={substack} alt="Substack" className="w-20 sm:w-36" />
           <Image src={medium} alt="Medium" className="w-20 sm:w-36" />
