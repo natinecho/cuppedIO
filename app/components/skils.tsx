@@ -65,7 +65,7 @@ const Skills = () => {
             <div className="">
               {/* Header */}
               <div className="text-center mb-12 p-2">
-                <div className="  flex items-center justify-center text-[#09325E] font-bold text-sm xs:text-lg  sm:text-xl gap-2">
+                <div className="  flex items-center justify-center text-[#09325E] font-bold text-[12px] xs:text-sm sm:text-lg  md:text-xl gap-2 mb-2">
                   <Image
                     src={topIcon}
                     alt="trophy"
@@ -82,11 +82,9 @@ const Skills = () => {
                     className="scale-x-[-1]"
                   />
                 </div>
-                <p className="text-gray-500 max-w-3xl mx-auto text-xs xs:text-base">
+                <p className="text-gray-500 max-w-3xl w-[90%] mx-auto text-[12px] xs:text-xs md:text-base">
                   Our team is made up of highly skilled engineers, AI
-                  specialists, and product builders
-                  <br />
-                  who master the latest technologies to deliver scalable and
+                  specialists, and product builders who master the latest technologies to deliver scalable and
                   reliable solutions
                 </p>
               </div>

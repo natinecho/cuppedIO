@@ -10,7 +10,7 @@ export default function AboutUs() {
       <div className="bg-linear-to-br from-white to-sky-50 rounded-2xl p-10 border border-sky-100 shadow-[0_10px_30px_rgba(2,6,23,0.04)]">
         <div className="text-center mb-6 gap-3 flex items-center justify-center ">
           <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
-          <h2 className="text-[20px] xs:text-3xl sm:text-5xl font-extrabold text-[#09325E]">
+          <h2 className="text-[20px] xs:text-2xl sm:text-5xl font-extrabold text-[#09325E]">
             About Us
           </h2>
           <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />

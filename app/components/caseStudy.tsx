@@ -370,10 +370,10 @@ const CaseStudies = () => {
           <div className="flex justify-center mb-4">
             <Image src={ourworkheader} alt="Our Work Icon" className="w-16 sm:w-20" />
           </div>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-2">
+          <h2 className="text-[22px] sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-2">
             Case studies
           </h2>
-          <p className="text-base xs:text-lg text-gray-600">
+          <p className="text-[12px] xs:text-lg text-gray-600">
             From brief to business outcomes.
           </p>
         </div>
@@ -399,18 +399,18 @@ const CaseStudies = () => {
                 </div>
                 <div className="flex justify-between text-center pt-2">
                   <div className="flex-1">
-                    <p className="text-xl md:text-2xl lg:text-[22px] font-bold text-[#266ACA]">60%</p>
-                    <p className="text-xs md:text-sm text-[#222222b2]">Tickets handled</p>
+                    <p className="text-[12px] sm:text-xl md:text-2xl lg:text-[22px] font-bold text-[#266ACA]">60%</p>
+                    <p className="text-[8px] sm:text-xs md:text-sm text-[#222222b2]">Tickets handled</p>
                   </div>
                   <div className="mx-2 text-gray-300">|</div>
                   <div className="flex-1">
-                    <p className="text-xl md:text-2xl lg:text-[22px] font-bold">&lt;2 min</p>
-                    <p className="text-xs md:text-sm text-[#222222b2]">Response</p>
+                    <p className="text-[12px] sm:text-xl md:text-2xl lg:text-[22px] font-bold">&lt;2 min</p>
+                    <p className="text-[8px] sm:text-xs  md:text-sm text-[#222222b2]">Response</p>
                   </div>
                   <div className="mx-2 text-gray-300">|</div>
                   <div className="flex-1">
-                    <p className="text-xl md:text-2xl lg:text-[22px] font-bold text-[#266ACA]">$18k</p>
-                    <p className="text-xs md:text-sm text-[#222222b2]">Saved</p>
+                    <p className="text-[12px] sm:text-xl md:text-2xl lg:text-[22px] font-bold text-[#266ACA]">$18k</p>
+                    <p className="text-[8px] sm:text-xs  md:text-sm text-[#222222b2]">Saved</p>
                   </div>
                 </div>
               </>

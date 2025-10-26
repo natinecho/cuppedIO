@@ -11,7 +11,7 @@ export default function Web3Showcase() {
     <section className=" px-4 md:px-8">
       <div className="max-w-7xl mx-auto flex flex-col items-center gap-8 mb-6">
         <div className="w-full">
-          <div className="flex w-4/5  sm:w-[50%] items-center justify-center mb-3 bg-white py-3 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
+          <div className="flex w-4/5 xs:w-[50%]  md:w-[40%] items-center justify-center mb-3 bg-white py-2  md:py-3 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
             {/* Dashed border frame */}
             {/* <div className="absolute top-4 left-4 sm:left-7 right-4 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div> */}
 
@@ -22,7 +22,7 @@ export default function Web3Showcase() {
             <div className="absolute bottom-0 right-0 w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
-            <h1 className="text-2xl sm:text-5xl font-bold text-[#09325E] text-center gap-8 font-manrope">
+            <h1 className="text-[22px] sm:text-2xl md:text-3xl lg:text-4xl font-bold text-[#09325E] text-center gap-8 font-manrope">
               Web3 projects? <br /> We build those too
             </h1>
           </div>

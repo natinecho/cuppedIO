@@ -16,11 +16,11 @@ export default function TheyTalkAboutUs() {
         </div>
 
         <div className="flex  gap-6 items-center justify-center mb-5 sm:mb-10">
-          <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
-          <h3 className="text-[18px] sm:text-[22px] md:text-5xl font-bold text-[#09325E]">
+          <span className="h-0.5 w-8 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <h3 className="text-[18px] xs:text-[22px] md:text-3xl lg:text-5xl font-bold text-[#09325E]">
             They Talk About Us
           </h3>
-          <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+          <span className="h-0.5 w-8 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
         </div>
 
         {/* logos row (simple placeholders) */}

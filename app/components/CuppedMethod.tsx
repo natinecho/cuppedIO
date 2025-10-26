@@ -352,11 +352,11 @@ const CuppedMethod = () => {
   const shouldShowDots = dotCount > 1;
 
   return (
-    <section className="w-full px-4 font-inter py-12 md:py-20 rounded-xl scroll-mt-24" id="oursolution">
+    <section className="w-full px-4 font-inter py-8 xs:py-12 md:py-20 rounded-xl scroll-mt-24" id="oursolution">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-4 xs:mb-8 sm:mb-12">
-          <h2 className="text-xl xs:text-3xl md:text-5xl font-extrabold text-[#09325E] font-manrope mb-3">
+          <h2 className="text-xl xs:text-[22px] md:text-3xl lg:text-5xl font-extrabold text-[#09325E] font-manrope mb-3">
             The Cupped Method
           </h2>
           <p className="text-gray-600 text-[9px] xs:text-sm sm:text-lg max-w-2xl mx-auto">
@@ -399,7 +399,7 @@ const CuppedMethod = () => {
 
         {/* Tagline */}
         <div className="mx-auto text-center mb-12">
-          <p className="inline-block bg-[#DBF0FF] px-4 py-2 rounded-full text-[#006BAC] text-[10px] xs:text-sm sm:text-lg font-semibold shadow-inner shadow-blue-100">
+          <p className="inline-block bg-[#DBF0FF] px-4 py-2 rounded-full text-[#006BAC] text-[10px] xs:text-xs sm:text-lg font-semibold shadow-inner shadow-blue-100">
             Built for those who don&apos;t settle for average
           </p>
         </div>

@@ -209,7 +209,7 @@ export default function App() {
 
           <div className="flex gap-6 items-center justify-center mb-3">
             <span className="h-0.5 w-10 sm:w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
-            <h3 className=" text-lg sm:text-2xl md:text-5xl font-bold text-[#09325E]">
+            <h3 className=" text-lg xs:text-[22px] md:text-3xl lg:text-5xl font-bold text-[#09325E]">
               Our work
             </h3>
             <span className="h-0.5 w-10 sm:w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />

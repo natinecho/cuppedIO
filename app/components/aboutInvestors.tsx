@@ -14,7 +14,7 @@ export default function AboutInvestors() {
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4 mb-1 md:mb-2 sm:mb-4">
             <span className="h-0.5 w-2 sm:w-16 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
 
-            <h2 className="text-[20px] xs:text-[22px] sm:text-4xl font-medium leading-snug text-center z-2">
+            <h2 className="text-[20px] md:text-3xl lg:text-4xl font-medium leading-snug text-center z-2">
               We Build{" "}
               <span className="text-[#09325E] font-bold">
                 What Investors Want

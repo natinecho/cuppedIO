@@ -150,7 +150,7 @@ const CaseStudyCard = ({
       </div>
 
       {/* Card Title */}
-      <h3 className="flex text-base xs:text-lg sm:text-xl font-bold text-[#266ACA] mb-4 justify-center items-center">
+      <h3 className="flex text-[14px] xs:text-lg sm:text-xl font-bold text-[#266ACA] mb-4 justify-center items-center">
         <p className="w-11/12">{title}</p>
       </h3>
 
@@ -161,7 +161,7 @@ const CaseStudyCard = ({
 
       {/* Card Footer (pushed to bottom) */}
       <div className="mt-2 border-t border-gray-100">
-        <p className="text-[#000000] font-bold mb-4 min-h-12 text-sm sm:text-base">
+        <p className="text-[#000000] font-bold mb-4 min-h-12 text-[12px] sm:text-base">
           {footerText}
         </p>
         <Link
