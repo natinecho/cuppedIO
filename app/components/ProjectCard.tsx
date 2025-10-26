@@ -45,7 +45,7 @@ export function ProjectCard({
         </p>
 
         {/* Link Button */}
-        <div className="mt-auto  absolute bottom-2 right-2">
+        <div className="mt-auto  absolute bottom-3 right-4">
           <Link
             href={`/projects/${slug}`}
             className={
@@ -59,17 +59,6 @@ export function ProjectCard({
             </span>
           </Link>
         </div>
-        {/* 
-                     <Link
-            href={"https://cal.com/briceroman/welcome-cupped"}
-            target="_blank"
-            className={
-              "bg-[#09325E] text-white w-64 sm:w-52 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
-            }
-          >
-            <Calendar className="w-4 h-4" />
-            Book a call
-          </Link> */}
       </div>
     </div>
     // </div>

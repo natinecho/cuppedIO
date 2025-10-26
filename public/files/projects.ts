@@ -5,6 +5,12 @@ import vibemarketing4 from "@/public/images/projects/vibemarketing/vibemarketing
 
 
 import vibemarketing_logo from "@/public/images/projects/vibemarketing/vibemarketing_logo.svg";
+import clickup_logo from "@/public/images/projects/clickup_logo.svg.svg";
+import twice_logo from "@/public/images/projects/twicelogo.svg";
+import porteirologo from "@/public/images/projects/portierologo.svg";
+import sirenlogo from "@/public/images/projects/sirenxlogo.svg";
+import imprimante from "@/public/images/projects/limparate.svg";
+
 // import clickup_logo from "@/public/images/projects/clickupProject.svg";
 
 
@@ -63,7 +69,7 @@ and structured AI memory, the platform allows instant generation of forms, dashb
 This project showcases how AI can go beyond assistance to become an operational backbone. ClickUp AI doesn’t just help users write or summarize it becomes 
 the database that fuels app creation, enabling businesses to launch custom tools faster, reduce overhead, and centralize everything in one intelligent hub.
   `,
-    logoUrl: vibemarketing_logo,
+    logoUrl: clickup_logo,
     liveLink: "https://www.vibemarketing.com",
     screenshots: {
       main: vibemarketing4,
@@ -83,7 +89,7 @@ it learns from your interactions, shared interests, and social behavior to recom
 
 More than just another social app, Twice redefines networking by turning fragmented social interactions into a single, intelligent, and meaningful experience.
   `,
-    logoUrl: vibemarketing_logo,
+    logoUrl: twice_logo,
     liveLink: "https://www.vibemarketing.com",
     screenshots: {
       main: vibemarketing4,
@@ -100,7 +106,7 @@ More than just another social app, Twice redefines networking by turning fragmen
     Porteiro is a smart, AI-driven booking platform designed to make finding and hiring service providers effortless. Covering a wide range of industries, it streamlines the process by intelligently matching users with providers that best fit their needs, preferences, and location.
 Built to deliver a seamless experience across web, iOS, and Android, Porteiro transforms the way people connect with trusted professionals, turning what used to be a time-consuming search into a fast, reliable, and personalized experience.
   `,
-    logoUrl: vibemarketing_logo,
+    logoUrl: porteirologo,
     liveLink: "https://www.vibemarketing.com",
     screenshots: {
       main: vibemarketing4,
@@ -124,7 +130,7 @@ With tiered pricing for independents and agencies, encrypted data exports, and f
 than just booking. It’s a complete ecosystem for managing services, revenue, and growth 
 at scale.
   `,
-    logoUrl: vibemarketing_logo,
+    logoUrl: sirenlogo,
     liveLink: "https://www.vibemarketing.com",
     screenshots: {
       main: vibemarketing4,
@@ -147,7 +153,7 @@ Traders can set fixed lot sizes, adjust risk percentages, and manage their strat
 
 In short, L’Imprimante is a smart trading assistant that bridges Telegram signals and your trading account, giving you automation, flexibility, and control.
   `,
-    logoUrl: vibemarketing_logo,
+    logoUrl: imprimante,
     liveLink: "https://www.vibemarketing.com",
     screenshots: {
       main: vibemarketing4,

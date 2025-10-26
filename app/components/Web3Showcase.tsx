@@ -34,7 +34,7 @@ export default function Web3Showcase() {
           </p>
         </div>
 
-        <div className="w-full flex justify-center">
+        <div className="w-full max-h-[400px] flex justify-center">
           <Image src={allinone} alt="" className="w-full" priority />
         </div>
       </div>
@@ -44,11 +44,12 @@ export default function Web3Showcase() {
           href={"https://cal.com/briceroman/welcome-cupped"}
           target="_blank"
           className={
-            "bg-[#09325E] text-white w-40 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+            "bg-[#09325E] text-white w-40 sm:w-60 font-bold flex items-center justify-center gap-2 rounded-full px-4 py-2 sm:px-6 sm:py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
           }
         >
-          <Calendar className="w-4 h-4" />
-          Book a Call
+            <Calendar className="w-4 h-4" />
+            Book a Call
+
         </Link>
       </div>
     </section>

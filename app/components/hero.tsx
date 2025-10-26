@@ -11,6 +11,8 @@ import user3 from "@/public/images/user3.svg";
 import robot from "@/public/images/robot.svg";
 import cloud from "@/public/images/cloud.svg";
 
+import texture from "@/public/images/bgtexture.svg"
+
 import { Calendar } from "lucide-react";
 import Link from "next/link";
 import RatingStars from "./common/RattingStar";
@@ -23,14 +25,14 @@ export default function CuppedHero() {
       <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
         {/* Top Badge */}
         <div className="text-center mb-4">
-          <div className="flex flex-col items-center justify-center gap-2 px-2 sm:px-4 py-2 rounded-full text-sm font-medium">
-            <div className="flex items-center text-[#09325E] font-semibold xs:font-bold   text-[10px] xs:text-xs  sm:text-base gap-1 sm:gap-2">
+          <div className="flex flex-col items-center justify-center gap-2 px-2 sm:px-4 py-2 rounded-full  font-medium">
+            <div className="flex items-center text-[#09325E] font-semibold xs:font-bold   text-[14px]   md:text-[16px] gap-1 sm:gap-2">
               <Image
                 src={topIcon}
                 alt="trophy"
                 width={14}
                 height={14}
-                className="-rotate-12 w-3 "
+                className="-rotate-12 w-6 "
                 priority
               />
               Coding the Perfect Cup, From Bean to Brew ☕
@@ -39,7 +41,7 @@ export default function CuppedHero() {
                 alt="trophy"
                 width={14}
                 height={14}
-                className="scale-x-[-1] w-3"
+                className="scale-x-[-1] w-6"
                 priority
               />
             </div>
@@ -48,10 +50,10 @@ export default function CuppedHero() {
               <Image
                 src={tropy}
                 alt="trophy"
-                className="-rotate-10 w-3 h-3 sm:w-6 sm:h-6"
+                className="-rotate-10 w-6 h-6"
               />
 
-              <p className="inline-flex flex-wrap  justify-center items-center text-[8px] xs:text-[10px] sm:text-[13px] gap-x-1">
+              <p className="inline-flex flex-wrap  justify-center items-center  text-[12px]   md:text-[14px] gap-x-1">
                 <span className="text-[#005FC5]   whitespace-nowrap">
                   Nominated
                 </span>
@@ -66,7 +68,7 @@ export default function CuppedHero() {
               <Image
                 src={tropy}
                 alt="trophy"
-                className="rotate-10 w-3 h-3 sm:w-6 sm:h-6"
+                className="rotate-10 w-6 h-6"
               />
             </div>
           </div>
@@ -74,8 +76,8 @@ export default function CuppedHero() {
 
         {/* Main Headline */}
         <div className="text-center mb-8">
-          <h1 className=" text-[21px] sm:text-3xl md:text-4xl  tracking-tight leading-snug">
-            <span className="text-gray-900">Your Full Dev Team </span>
+          <h1 className=" text-[28px] sm:text-[40px] md:text-[54px]  tracking-tight leading-snug">
+            <span className="font-bold">Your Full Dev Team </span>
             <Image
               src={users}
               alt="users"
@@ -93,14 +95,14 @@ export default function CuppedHero() {
             <div className="absolute bottom-0 right-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
-            <h1 className="text-xl sm:text-2xl md:text-4xl font-bold text-[#0066CC] text-center relative border-dashed">
+            <h1 className="text-[20px] sm:text-[40px] md:text-[54px] font-bold text-[#0066CC] text-center relative border-dashed">
               Strategy, Design, Development, Scale
             </h1>
           </div>
         </div>
 
         {/* Description with Icons */}
-        <div className="text-center text-[10px] sm:text-lg mb-8 max-w-3xl mx-auto flex flex-col gap-2">
+        <div className="text-center text-[14px] sm:text-lg mb-8 max-w-3xl mx-auto flex flex-col gap-2">
           <div className=" text-[#454545] inline-flex font-medium  flex-wrap items-center justify-center gap-1 sm:gap-2">
             <Image
               src={robot}
@@ -190,9 +192,9 @@ export default function CuppedHero() {
         </div>
 
         {/* Main Showcase Image Container */}
-        <div className="relative w-full sm:px-4">
+        <div className="relative w-full sm:px-4 z-10 ">
           {/* Decorative dots - left (Preserved) */}
-          <div className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-24 block z-1">
+          <div className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-24  -z-1">
             <div className="grid grid-cols-16 gap-2 opacity-30">
               {Array.from({ length: 128 }).map((_, i) => (
                 <div
@@ -210,9 +212,10 @@ export default function CuppedHero() {
               ))}
             </div>
           </div>
-
+          
+        
           {/* Decorative dots - right (Preserved) */}
-          <div className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-24 block z-1">
+          <div className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-24  -z-1">
             <div className="grid grid-cols-16 gap-2 opacity-30">
               {Array.from({ length: 128 }).map((_, i) => (
                 <div
@@ -232,7 +235,7 @@ export default function CuppedHero() {
           </div>
 
           {/* Main Frame */}
-          <div className="relative p-2 rounded-3xl  bg-white/50 border border-gray-100/80 z-10 shadow-[0_0_20px_5px_rgba(0,149,255,0.1),0_0_5px_2px_rgba(0,149,255,0.1)] sm:shadow-[0_0_40px_10px_rgba(0,149,255,0.2),0_0_10px_2px_rgba(0,149,255,0.2)]">
+          <div className="relative p-2 rounded-3xl  bg-white border border-gray-100/80 z-10 shadow-[0_0_20px_5px_rgba(0,149,255,0.1),0_0_5px_2px_rgba(0,149,255,0.1)] sm:shadow-[0_0_40px_10px_rgba(0,149,255,0.2),0_0_10px_2px_rgba(0,149,255,0.2)]">
             <div className="relative rounded-3xl overflow-hidden bg-gray-900 ">
               <div className="aspect-video w-full h-64 sm:h-auto">
                 <iframe
