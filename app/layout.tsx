@@ -38,14 +38,14 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable}  ${manrope.variable} ${plusJakartaSans.variable} w-screen font-plus-jakarta-sans overflow-x-hidden`}
+        className={`${geistSans.variable} ${geistMono.variable}  ${manrope.variable} ${plusJakartaSans.variable} w-screem font-plus-jakarta-sans overflow-x-hidden`}
       >
       <Header />
         {/* <div className="min-h-screen   mt-20 font-plus-jakarta-sans"> */}
           <Image
             src={topoverlay}
             alt=""
-            className="w-screen  absolute -top-1/4 left-0 -z-10"
+            className="w-full  absolute -top-1/4 left-0 -z-10"
           />
           {children}
         {/* </div> */}

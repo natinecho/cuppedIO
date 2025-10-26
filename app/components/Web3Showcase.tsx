@@ -27,7 +27,7 @@ export default function Web3Showcase() {
             </h1>
           </div>
 
-          <p className="text-sm text-slate-500 mb-8 w-4/5 sm:w-1/2 text-center mx-auto">
+          <p className="text-sm text-slate-500 mb-8 w-[90%] sm:w-1/2 text-center mx-auto">
             Beyond AI, SaaS, and Mobile solutions, we partner with ambitious
             teams to build and launch crypto & tokenization projects that push
             the boundaries of innovation.
@@ -38,16 +38,17 @@ export default function Web3Showcase() {
           <Image src={allinone} alt="" className="w-full" />
         </div>
       </div>
-      <div className="flex justify-center text-center">
+      <div className="flex justify-center mt-10">
+        {/* <ButtonCard content="Book a call" arrow={false} calendar={true} href="#" /> */}
          <Link
             href={"https://cal.com/briceroman/welcome-cupped"}
             target="_blank"
             className={
-              "bg-[#09325E] text-white w-44 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+              "bg-[#09325E] text-white w-40 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
             }
           >
             <Calendar className="w-4 h-4" />
-            Book a call
+            Book a Call
           </Link>
       </div>
     </section>

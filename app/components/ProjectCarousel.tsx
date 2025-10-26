@@ -187,8 +187,8 @@ export default function App() {
   const isAtEnd = currentSlide >= totalSlides - slidesToShow;
 
   return (
-    <div className="sm:px-6" id="ourwork">
-      <div className="max-w-7xl mx-auto">
+    <div className="w-[95%] mx-auto sm:px-6" id="ourwork">
+      <div className="max-w-7xl ">
         {/* Header */}
         <div className="flex justify-center mb-4">
           <Image src={ourworkheader} alt="" className="w-16 sm:w-20" />

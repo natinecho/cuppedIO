@@ -93,9 +93,9 @@ export default function FAQItem({
           isOpen ? "shadow-md" : ""
         }`}
       >
-        <div className="font-semibold text-slate-900 mb-2">{question}</div>
+        <div className="font-semibold text-xs sm:text-base text-slate-900 mb-2">{question}</div>
         <div
-          className="text-sm text-slate-600 overflow-hidden transition-all"
+          className="text-[10px] sm:text-sm text-slate-600 overflow-hidden transition-all"
           style={{ maxHeight: isOpen ? 200 : 0 }}
           aria-hidden={!isOpen}
         >

@@ -131,4 +131,116 @@ export const blogs: Blog[] = [
   },
 ];
 
+
+
+export  const ALL_ARTICLES = [
+  {
+    id: 1,
+    title: "Mobile App Development Trends 2025: 5 Keys to a Future-Proof App",
+    description: "In 2025, the mobile app landscape is evolving at breakneck speed. Driven by powerful technological innovations and...",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+    popular: true,
+    tag: "Tech trends"
+  },
+  {
+    id: 2,
+    title: "Lorempsumlorempsum",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+    popular: true,
+    tag: "Mobile Apps"
+  },
+  {
+    id: 3,
+    title: "Another popular article title for AI",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: true,
+    tag: "Artificial intelligence"
+  },
+  {
+    id: 4,
+    title: "Latest Social Media insights",
+    description: "In 2025, the mobile app landscape is evolving at breakneck speed. Driven by powerful technological innovations and...",
+    image: "/images/blog-featured.PNG",
+    isNew: true,
+    popular: false,
+    tag: "Social medias"
+  },
+  {
+    id: 5,
+    title: "Advanced AI for the future",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: false,
+    tag: "Artificial intelligence"
+  },
+  {
+    id: 6,
+    title: "Old trends are coming back",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: false,
+    tag: "Tech trends"
+  },
+  {
+    id: 7,
+    title: "Future of Mobile Apps design",
+    description: "In 2025, the mobile app landscape is evolving at breakneck speed. Driven by powerful technological innovations and...",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: false,
+    tag: "Mobile Apps"
+  },
+  {
+    id: 8,
+    title: "Example article eight",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: false,
+    tag: "Social medias"
+  },
+  {
+    id: 9,
+    title: "Final Article to complete the page",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: false,
+    tag: "Tech trends"
+  },
+  {
+    id: 10,
+    title: "Final Article to complete the page",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: false,
+    tag: "Tech trends"
+  },
+  {
+    id: 11,
+    title: "Final Article to complete the page",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: false,
+    tag: "Tech trends"
+  },
+  {
+    id: 12,
+    title: "Final Article to complete the page",
+    description: "Sed me virtute.NewNewNew Se enim Sed me virtute.NewNewNew Se enim Sedvirtute.NewNe",
+    image: "/images/blog-featured.PNG",
+    isNew: false,
+    popular: false,
+    tag: "Tech trends"
+  },
+];
 export default blogs;
