@@ -44,16 +44,16 @@ const CasePageDetail: React.FC<Props> = ({ params }) => {
       <Link
         href="/"
         aria-label="Go back home"
-        className="group flex items-center gap-3 text-xl font-semibold text-[#09325E] my-8 transition-transform active:scale-95"
+        className="group flex items-center gap-3 text-xl font-semibold text-[#09325E] my-8 transition-transform "
       >
         {/* Wrapper for both layers */}
-        <div className="relative w-12 h-12">
+        <div className="relative w-12 h-12 active:scale-95">
           {/* Blue under-button (bottom layer) */}
-          <div className="absolute inset-0 translate-x-0.5 translate-y-[3px] bg-[#2F7CDC] rounded-full shadow-md transition-all duration-300 group-hover:translate-x-[3px] group-hover:translate-y-1" />
+          <div className="absolute inset-0 translate-x-0.5 translate-y-[3px] bg-[#2F7CDC] rounded-full shadow-md transition-all duration-300 " />
 
           {/* White main button (top layer) */}
-          <div className="relative z-10 flex items-center justify-center w-12 h-12 bg-white rounded-full shadow-lg transition-transform duration-300 group-hover:shadow-[0_0_15px_rgba(0,126,235,0.5)] group-hover:-translate-x-1 group-hover:-translate-y-px">
-            <ArrowLeft className="w-6 h-6 text-[#09325E] transition-transform duration-300 group-hover:-translate-x-1" />
+          <div className="relative z-10 flex items-center justify-center w-12 h-12 bg-white rounded-full shadow-lg transition-transform duration-300 group-hover:shadow-[0_0_15px_rgba(0,126,235,0.5)] ">
+            <ArrowLeft className="w-6 h-6 text-[#09325E] transition-transform duration-300 " />
           </div>
         </div>
 

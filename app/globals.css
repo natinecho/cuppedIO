@@ -59,8 +59,14 @@
   animation: scroll 30s linear infinite;
 }
 
-.group:hover .animate-scroll {
-  animation-play-state: paused;
+.text-bubble-wrap {
+    /* This is the magic property that makes the background and padding 
+       apply to each line break */
+    box-decoration-break: clone;
+    
+    /* Ensure vendor prefixes for maximum compatibility, 
+       though most modern browsers support it without them */
+    -webkit-box-decoration-break: clone;
 }
 
 @utility radiall {

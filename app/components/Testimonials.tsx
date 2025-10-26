@@ -21,7 +21,7 @@ export default function Testimonials() {
       if (card) {
         const containerWidth = container.offsetWidth;
         const cardWidth = card.offsetWidth + 24; // account for gap
-        const count = Math.max(1, Math.floor(containerWidth / cardWidth));
+        const count = Math.max(1, Math.ceil(containerWidth / cardWidth));
         setVisiblePages(count);
       }
     };
@@ -65,7 +65,7 @@ export default function Testimonials() {
   }, [currentPage]);
 
   return (
-    <section className="relative py-16 bg-white">
+    <section className="relative py-16 bg-white scroll-mt-24" id="testimonial">
       <div className="absolute left-1/4 top-0 inset-0 flex pointer-events-none">
         <div className="w-[50px] sm:w-[100px] h-[200px] rounded-full bg-radial-glow bg-[#57a6de37] blur-3xl " />
       </div>

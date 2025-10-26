@@ -2,7 +2,11 @@ import vibemarketing1 from "@/public/images/projects/vibemarketing/vibemarketing
 import vibemarketing2 from "@/public/images/projects/vibemarketing/vibemarketing_2.svg";
 import vibemarketing3 from "@/public/images/projects/vibemarketing/vibemarketing_3.svg";
 import vibemarketing4 from "@/public/images/projects/vibemarketing/vibemarketing_4.svg";
+
+
 import vibemarketing_logo from "@/public/images/projects/vibemarketing/vibemarketing_logo.svg";
+// import clickup_logo from "@/public/images/projects/clickupProject.svg";
+
 
 export interface ProjectData {
   id: string;

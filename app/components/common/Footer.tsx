@@ -1,7 +1,7 @@
 import Image from "next/image";
-import logo from "@/public/images/logoFooter.svg";
-import ButtonCard from "./Button";
+import logo from "@/public/images/FooterLogo.svg";
 import Link from "next/link";
+import { Calendar } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -24,22 +24,22 @@ export default function Footer() {
               <h4 className="font-semibold text-gray-900 mb-3">Our Services</h4>
               <ul className="space-y-2 text-gray-700 text-sm">
                 <li>
-                  <Link href="#" className="hover:text-blue-600">
+                  <Link href="#ourwork" className="hover:text-blue-600">
                     Our Work
                   </Link>
                 </li>
                 <li>
-                  <Link href="#" className="hover:text-blue-600">
+                  <Link href="#testimonial" className="hover:text-blue-600">
                     Testimonials
                   </Link>
                 </li>
                 <li>
-                  <Link href="#" className="hover:text-blue-600">
+                  <Link href="#faq" className="hover:text-blue-600">
                     FAQ
                   </Link>
                 </li>
                 <li>
-                  <Link href="#" className="hover:text-blue-600">
+                  <Link href="/blogs" className="hover:text-blue-600">
                     Blog
                   </Link>
                 </li>
@@ -79,12 +79,19 @@ export default function Footer() {
               className="w-full rounded-xl border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
             />
             <div className="w-44">
-              <ButtonCard
-                content=" Let’s Talk?"
-                arrow={false}
-                calendar={true}
-                href="#"
-              />
+              <div className="flex justify-center mt-10">
+                {/* <ButtonCard content="Book a call" arrow={false} calendar={true} href="#" /> */}
+                <Link
+                  href={"https://cal.com/briceroman/welcome-cupped"}
+                  target="_blank"
+                  className={
+                    "bg-[#09325E] text-white w-40 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+                  }
+                >
+                  <Calendar className="w-4 h-4" />
+                  Let&apos;s Talk?
+                </Link>
+              </div>
             </div>
           </form>
         </div>

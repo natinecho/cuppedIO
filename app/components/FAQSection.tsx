@@ -32,14 +32,14 @@ export default function FAQSection() {
   const toggle = (id: number) => setOpenId((prev) => (prev === id ? null : id));
 
   return (
-    <section className=" px-6 py-12 sm:px-12 max-w-6xl mx-auto" id="faq">
+    <section className=" px-6 py-12 sm:px-12 max-w-6xl mx-auto scroll-mt-24" id="faq">
       <div className="text-center mb-8">
         <h2 className="text-xl sm:text-5xl font-extrabold text-[#09325E]">
           Frequently Asked Questions
         </h2>
       </div>
 
-      <div className="space-y-2 sm:space-y-4">
+      <div className="space-y-4 sm:space-y-8">
         {faqs.map((f, i) => (
           <FAQItem
             key={i}

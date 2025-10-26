@@ -10,8 +10,10 @@ import user2 from "@/public/images/user2.svg";
 import user3 from "@/public/images/user3.svg";
 import robot from "@/public/images/robot.svg";
 import cloud from "@/public/images/cloud.svg";
+
 import { Calendar } from "lucide-react";
 import Link from "next/link";
+import RatingStars from "./common/RattingStar";
 
 export default function CuppedHero() {
   const youtubeEmbedUrl = "https://www.youtube.com/embed/h_gKVGi05go";
@@ -72,7 +74,7 @@ export default function CuppedHero() {
 
         {/* Main Headline */}
         <div className="text-center mb-8">
-          <h1 className=" text-[21px] sm:text-3xl md:text-4xl mb-4  tracking-tight leading-snug">
+          <h1 className=" text-[21px] sm:text-3xl md:text-4xl  tracking-tight leading-snug">
             <span className="text-gray-900">Your Full Dev Team </span>
             <Image
               src={users}
@@ -83,7 +85,7 @@ export default function CuppedHero() {
             <span className="font-extrabold">in One Partner</span>
           </h1>
 
-          <div className="flex w-[85%] items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
+          <div className=" inline-flex  px-2  items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
             {/* Corner circles */}
             <div className="absolute top-0 left-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
             <div className="absolute top-0 right-0   w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
@@ -91,7 +93,7 @@ export default function CuppedHero() {
             <div className="absolute bottom-0 right-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
-            <h1 className="text-2xl sm:text-5xl font-bold text-[#0066CC] text-center relative border-dashed">
+            <h1 className="text-xl sm:text-2xl md:text-4xl font-bold text-[#0066CC] text-center relative border-dashed">
               Strategy, Design, Development, Scale
             </h1>
           </div>
@@ -119,7 +121,7 @@ export default function CuppedHero() {
             {/* <IoCloudy className="text-[#2F88FF] stroke-2 stroke-[#000000f1] text-xl sm:text-3xl" /> */}
           </div>
           <p className=" text-gray-700 text-[9px] xs:text-[10px] sm:text-lg">
-            <span className="text-blue-600 font-medium">
+            <span className="text-[#005FC5] font-medium">
               that deliver tangible outcomes.
             </span>
           </p>
@@ -132,14 +134,14 @@ export default function CuppedHero() {
             href={"https://cal.com/briceroman/welcome-cupped"}
             target="_blank"
             className={
-              "bg-[#09325E] text-white w-64 sm:w-52 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+              "bg-[#09325E] text-white w-64 sm:w-56 font-bold flex items-center gap-2 rounded-full px-4 sm:px-6 py-2 sm:py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
             }
           >
             <Calendar className="w-4 h-4" />
             Schedule Your Call
           </Link>
 
-          <button className="rounded-full w-64 sm:w-44 border py-2 px-8 border-gray-300 text-gray-700 font-semibold hover:bg-[#b8bdc063] transition">
+          <button className="rounded-full w-64 sm:w-44 border py-2 sm:py-3 px-8 border-gray-300 text-gray-700 font-semibold hover:bg-[#b8bdc063] transition">
             Learn More
           </button>
         </div>
@@ -180,8 +182,8 @@ export default function CuppedHero() {
 
               {/* Rating */}
               <div className="flex items-center gap-1">
-                <span className="text-yellow-500">★★★★★</span>
-                <span className="text-black font-semibold">Rated 4.8/5</span>
+                <RatingStars rating={4.8}/>
+                <span className="text-black font-semibold">Rated 4.9/5</span>
               </div>
             </div>
           </div>

@@ -281,7 +281,7 @@ const CuppedMethod = () => {
 
     // How many complete card units fit in the container
     // We add back the gap at the end since the last card doesn't have a gap
-    const visibleCards = Math.max(1, Math.floor((containerWidth + gap) / totalCardUnit));
+    const visibleCards = Math.max(1, Math.ceil((containerWidth + gap) / totalCardUnit));
 
     // Total number of pages/dots required for scrolling
     const requiredDotCount = Math.ceil(services.length / visibleCards);
@@ -352,7 +352,7 @@ const CuppedMethod = () => {
   const shouldShowDots = dotCount > 1;
 
   return (
-    <section className="w-full px-4 font-inter py-12 md:py-20 rounded-xl" id="oursolution">
+    <section className="w-full px-4 font-inter py-12 md:py-20 rounded-xl scroll-mt-24" id="oursolution">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
@@ -365,7 +365,7 @@ const CuppedMethod = () => {
         </div>
 
         {/* CTA Box */}
-        <Link href="#" className="flex items-center justify-center pb-2 relative mb-12 group">
+        <Link href="#" className="flex items-center justify-center pb-2  relative mb-12 group">
           {/* lower card (visual peek effect) */}
           <div className="absolute inset-0 flex justify-center pointer-events-none z-0">
             {/* The translate-y-0.5 is subtle but effective */}
@@ -373,7 +373,7 @@ const CuppedMethod = () => {
           </div>
 
           {/* Main component card */}
-          <div className="relative w-full max-w-2xl px-4 py-3 sm:px-6 sm:py-4 text-center bg-white hover:bg-[#004475]  group rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 transition-all duration-300 ease-out hover:scale-[1.01] hover:shadow-[0_0_20px_10px_rgba(0,102,255,0.3)]">
+          <div className="relative w-full max-w-2xl px-4 py-3 sm:px-6 sm:py-4 text-center bg-white group-hover:bg-[#004475]  group rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 transition-all duration-300 ease-out hover:scale-[1.01] hover:shadow-[0_0_20px_10px_rgba(0,102,255,0.3)]">
             {/* First line of text */}
             <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold mb-1.5 text-slate-900 group-hover:text-white">
               Ready to bring your idea to life?
@@ -417,7 +417,7 @@ const CuppedMethod = () => {
 
              <div
                 key={index}
-                className="shrink-0 relative w-[168px] sm:w-80 bg-white border-2 border-blue-100 rounded-2xl p-2 sm:p-6 hover:border-blue-300 transition-colors sm:shadow-[0_0_10px_5px_rgba(0,149,255,0.1),0_0_5px_4px_rgba(0,149,255,0.1)] shadow-[0_0_3px_2px_rgba(0,149,255,0.1),0_0_3px_2px_rgba(0,149,255,0.1)] flex flex-col"
+                className={`shrink-0 relative ${index === 0 && "ml-2" } ${index === 3 && "mr-2"} mt-2 w-[168px] sm:w-80 bg-white border-2 border-blue-100 rounded-2xl p-2 sm:p-6 hover:border-blue-300 transition-colors sm:shadow-[0_0_10px_5px_rgba(0,149,255,0.1),0_0_5px_4px_rgba(0,149,255,0.1)] shadow-[0_0_3px_2px_rgba(0,149,255,0.1),0_0_3px_2px_rgba(0,149,255,0.1)] flex flex-col`}
               >
                 {/* Icon */}
                 <div className="bg-[#2A6CCB] border-2 border-[#DAF0FF] mx-auto rounded-2xl w-12 h-12 flex items-center justify-center mb-4">
@@ -443,7 +443,7 @@ const CuppedMethod = () => {
                 </ul>
 
                 {/* Description */}
-                <p className="mt-auto w-11/12 mx-auto text-[9px] sm:text-sm bg-[#DBF0FF] p-1 rounded-xl text-[#006BAC]">
+                <p className="inline bg-[#DBF0FF] mt-auto w-11/12 mx-auto text-[9px] sm:text-sm  p-2 rounded-xl text-[#006BAC] text-bubble-wrap">
                   {service.description}
                 </p>
               </div>

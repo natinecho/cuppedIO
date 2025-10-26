@@ -198,7 +198,7 @@ export default function VisionPanel() {
                   href={"https://cal.com/briceroman/welcome-cupped"}
                   target="_blank"
                   className={
-                    "bg-[#09325E] text-white text-sm md:text-base w-40 md:w-44 font-bold flex items-center gap-2 rounded-full py-1 px-4 sm:py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+                    "bg-[#09325E] text-center text-white text-sm md:text-base w-40 font-bold flex items-center gap-2 rounded-full py-1 px-4 sm:py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
                   }
                 >
                   {/* Assumes Calendar component is imported */}

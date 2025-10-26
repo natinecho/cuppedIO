@@ -92,6 +92,7 @@ export default function FAQItem({
         className={`flex-1 bg-blue-50 border border-blue-100 rounded-2xl p-5 transition-shadow ${
           isOpen ? "shadow-md" : ""
         }`}
+        onClick={() => onToggle(id)}
       >
         <div className="font-semibold text-xs sm:text-base text-slate-900 mb-2">{question}</div>
         <div

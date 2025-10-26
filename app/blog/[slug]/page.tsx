@@ -72,11 +72,12 @@ export default async function BlogDetail({ params }: Props) {
 
         {/* Single Hero Image */}
         <div className="w-full flex justify-center mb-10">
-          <div className="max-w-6xl w-full rounded-2xl overflow-hidden">
+          <div className="max-w-6xl w-full h-[200px]  sm:h-[400px] md:h-[500px] rounded-2xl overflow-hidden">
             <Image
               src={blog.heroImage}
               alt={blog.title}
-              className="w-1300 h-auto"
+              
+              className="w-full h-full"
               priority
             />
           </div>
@@ -222,7 +223,7 @@ export default async function BlogDetail({ params }: Props) {
                     <Link
                       href="/blog"
                       className={
-                        "bg-[#09325E] text-white font-bold inline-flex w-fit items-center gap-2 rounded-full px-4 sm:px-6 py-1 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
+                        "bg-[#09325E] text-white font-bold inline-flex w-fit items-center gap-2 rounded-full px-4 sm:px-6 py-1 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
                       }
                     >
                       <ArrowLeft size={16} />

@@ -1,10 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import ButtonCard from "./common/Button"; // Ensure ButtonCard is imported
+import { Calendar } from "lucide-react";
 
 export default function AboutUs() {
   return (
-    <section className="w-full px-6 sm:px-12 max-w-5xl mx-auto" id="aboutus">
+    <section className="w-full px-6 sm:px-12 max-w-5xl mx-auto scroll-mt-24" id="aboutus">
       <div className="bg-linear-to-br from-white to-sky-50 rounded-2xl p-10 border border-sky-100 shadow-[0_10px_30px_rgba(2,6,23,0.04)]">
         <div className="text-center mb-6 gap-3 flex items-center justify-center ">
           <span className="h-0.5 w-10 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
@@ -55,7 +57,19 @@ export default function AboutUs() {
         </div>
 
         <div className="flex justify-center mt-8">
-          <ButtonCard content="Book a call" arrow={false} calendar={true} href="#"/>
+          <div className="flex justify-center mt-10">
+            {/* <ButtonCard content="Book a call" arrow={false} calendar={true} href="#" /> */}
+            <Link
+              href={"https://cal.com/briceroman/welcome-cupped"}
+              target="_blank"
+              className={
+                "bg-[#09325E] text-white w-40 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+              }
+            >
+              <Calendar className="w-4 h-4" />
+              Book a Call
+            </Link>
+          </div>
         </div>
       </div>
     </section>

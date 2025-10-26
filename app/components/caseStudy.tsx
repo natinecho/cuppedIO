@@ -363,7 +363,7 @@ const PhoneMockup = () => (
 
 const CaseStudies = () => {
   return (
-    <section className="relative px-4 sm:px-0 py-16 md:py-24 overflow-hidden" id="casestudies">
+    <section className="relative px-4 sm:px-0 py-16 md:py-24 overflow-hidden scroll-mt-24" id="casestudies">
       <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
         <div className="text-center mb-12 md:mb-16">

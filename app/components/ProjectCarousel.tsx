@@ -21,7 +21,7 @@ const projects = [
     slug: "clickup",
     description: "We built an AI app builder powered by ClickUp AI via the",
     image: clickup,
-    subtitle: "database",
+    subtitle: " database",
   },
   {
     id: 2,
@@ -29,7 +29,7 @@ const projects = [
     slug: "twice",
     description: "Twice is an AI social app unifying ",
     image: twice,
-    subtitle: "networks, calls, messages, NFC and locations.",
+    subtitle: " networks, calls, messages, NFC and locations.",
   },
   {
     id: 3,
@@ -38,7 +38,7 @@ const projects = [
     description:
       "An interactive AI agent strategist for SaaS, brand campaigns, and ",
     image: vibemarketing,
-    subtitle: "social media growth.",
+    subtitle: " social media growth.",
   },
   {
     id: 4,
@@ -47,7 +47,7 @@ const projects = [
     description:
       "Porteiro is an AI-powered platform for effortless service booking.",
     image: porteiro,
-    subtitle: "effortless service booking",
+    subtitle: " effortless service booking",
   },
   {
     id: 5,
@@ -55,7 +55,7 @@ const projects = [
     slug: "siren-x",
     description: "Siren X is a secure all-in-one ",
     image: sirenx,
-    subtitle: "CRM platform.",
+    subtitle: " CRM platform.",
   },
   {
     id: 6,
@@ -94,6 +94,7 @@ export default function App() {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const totalSlides = projects.length;
 
+
   // --- Responsive Slides Logic ---
   useEffect(() => {
     const handleResize = () => {
@@ -102,6 +103,9 @@ export default function App() {
       else setSlidesToShow(3);
     };
     handleResize();
+
+    setCurrentSlide (slidesToShow - 1) 
+
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, []);
@@ -187,7 +191,7 @@ export default function App() {
   const isAtEnd = currentSlide >= totalSlides - slidesToShow;
 
   return (
-    <div className="w-[90%]  mx-auto" id="ourwork">
+    <div className="w-[90%]  mx-auto scroll-mt-24" id="ourwork">
       <div className="">
         {/* Header */}
         <div className="flex justify-center mb-4">
@@ -217,9 +221,8 @@ export default function App() {
         </div>
 
         {/* Carousel */}
-        <div className="relative select-none">
+        <div className="relative select-none ">
           {/* Navigation Arrows */}
-
           <div className="absolute -left-6 top-1/3 -translate-y-1/3 z-10">
             <div
               className={`relative hidden sm:flex items-center justify-center transition-transform active:scale-90`} // 🔥 moved active:scale-90 here
@@ -276,14 +279,16 @@ export default function App() {
 
           {/* Slider */}
           <div
-            className="mx-2 sm:mx-8 overflow-x-auto hide-scrollbar scroll-smooth snap-x snap-mandatory flex  gap-2 sm:gap-3 cursor-grab active:cursor-grabbing touch-pan-x"
+            className="mx-2 sm:mx-8 overflow-x-auto hide-scrollbar scroll-smooth snap-x snap-mandatory flex justify-around  gap-2 sm:gap-3 cursor-grab active:cursor-grabbing touch-pan-x"
             ref={scrollContainerRef}
             onScroll={debouncedHandleScroll}
           >
             {projects.map((project) => (
               <div
                 key={project.id}
-                className="snap-start shrink-0 py-2 w-[168px] sm:w-[230px] md:w-[320px] "
+                className={` shrink-0 py-2 w-[168px] sm:w-[230px] md:w-[320px] ml-1 mt-2 sm:ml-2 ${
+                  project.id === 6 && "mr-4"
+                }  `}
               >
                 <ProjectCard
                   title={project.title}
@@ -302,7 +307,7 @@ export default function App() {
       <div className="flex justify-center gap-2 mt-6">
         {/* We only need (totalSlides - slidesToShow + 1) dots */}
         {Array.from({
-          length: Math.max(0, totalSlides - slidesToShow + 1),
+          length: Math.max(0, totalSlides - slidesToShow  + 1),
         }).map((_, index) => (
           <button
             key={index}

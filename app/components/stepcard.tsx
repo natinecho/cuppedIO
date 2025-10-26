@@ -108,7 +108,7 @@ export function StepCard({
         </p>
 
         {/* Time Investment Tag */}
-        <div className="inline-block bg-blue-50 text-blue-700 text-sm font-medium px-3 py-1 rounded-full">
+        <div className="inline-block bg-[#E8F1F7] text-[#006BAC] text-sm font-medium px-3 py-1 rounded-full">
           Your time investment: {timeInvestment}
         </div>
       </div>

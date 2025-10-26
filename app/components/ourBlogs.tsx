@@ -381,7 +381,7 @@ export default function BlogSection() {
         <div className="mt-12 flex items-center justify-center">
           <Link
             href={"/blog"}
-            className="w-44 text-center bg-[#09325E] text-white font-bold rounded-full px-3 py-2 sm:px-6 sm:py-3 hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
+            className="w-44 text-center bg-[#09325E] text-white font-bold rounded-full px-3 py-2 sm:px-6 sm:py-3 hover:bg-linear-to-b from-[#09325E] to-[#1268C4]  border-4 border-t-8 border-[#0095FF] cursor-pointer"
           >
             See our Blog
           </Link>
