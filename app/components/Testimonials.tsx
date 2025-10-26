@@ -23,7 +23,7 @@ export default function Testimonials() {
       if (card) {
         const containerWidth = container.offsetWidth;
         const cardWidth = card.offsetWidth + 24; // account for gap
-        const count = Math.max(1, Math.ceil(containerWidth / cardWidth));
+        const count = Math.max(1, Math.floor(containerWidth / cardWidth));
         setVisiblePages(count);
       }
     };

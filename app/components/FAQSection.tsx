@@ -4,7 +4,7 @@ import { useState } from "react";
 import FAQItem from "./FAQItem";
 
 export default function FAQSection() {
-  const [openId, setOpenId] = useState<number | null>(0);
+  const [openId, setOpenId] = useState<number | null>(null);
 
   const faqs = [
     {

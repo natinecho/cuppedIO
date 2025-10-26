@@ -281,7 +281,7 @@ const CuppedMethod = () => {
 
     // How many complete card units fit in the container
     // We add back the gap at the end since the last card doesn't have a gap
-    const visibleCards = Math.max(1, Math.ceil((containerWidth + gap) / totalCardUnit));
+    const visibleCards = Math.max(1, Math.floor((containerWidth + gap) / totalCardUnit));
 
     // Total number of pages/dots required for scrolling
     const requiredDotCount = Math.ceil(services.length / visibleCards);

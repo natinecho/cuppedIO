@@ -186,7 +186,7 @@ export default function VisionPanel() {
                   Your vision matters
                 </h1>
                 {/* Reduced text size for better fit on small screens */}
-                <p className="text-[#64748b] text-xs md:text-base">
+                <p className="text-[#64748b] text-xs md:text-base px-4">
                   Let&apos;s shape it together, from your concept to a project
                   that reflects your vision.
                 </p>
