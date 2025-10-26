@@ -52,7 +52,7 @@ export default function Processes() {
         <div className="w-[50px] sm:w-[100px]  h-[200px] rounded-full bg-radial-glow bg-[#57a6de3b] blur-3xl " />
       </div>
       <div className="text-center mb-10 mx-auto">
-        <div className="flex w-[90%] xs:w-[80%] sm:w-[60%] md:w-[50%] items-center justify-center bg-white py-2 px-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm mb-2 ">
+        <div className="inline-flex items-center justify-center bg-white py-2 px-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm mb-2 ">
           {/* Dashed border frame */}
           {/* <div className="absolute top-4 left-2 sm:left-7 right-2 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div> */}
 
@@ -68,7 +68,7 @@ export default function Processes() {
           </h1>
         </div>
 
-        <p className="text-[10px] sm:text-lg md:text-xl text-gray-500 w-11/12 sm:w-1/2 mx-auto">
+        <p className="text-[10px] sm:text-sm md:text-base text-gray-500 w-11/12 sm:w-1/2 mx-auto">
           Consider the journey like making a perfect cup of coffee : we guide
           you from the first idea to a fully brewed, scalable project.
         </p>
