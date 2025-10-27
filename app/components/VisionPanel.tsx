@@ -179,26 +179,26 @@ export default function VisionPanel() {
           {/* Removed flex-col-reverse and sm:flex-row. Used 'flex' for a constant row layout. */}
           <div className="flex flex-col-reverse sm:flex-row relative h-full items-stretch">
             {/* Left Text Content - Added 'self-stretch' for full height, and fixed p-8 padding issue */}
-            <div className="flex flex-col justify-start space-y-2 sm:space-y-4 xs:w-4/5 sm:w-3/5 p-8 self-stretch">
+            <div className="flex flex-col w-full justify-center sm:justify-start space-y-2 sm:space-y-4 sm:w-3/5 p-8 self-stretch">
               <div className="space-y-2 sm:space-y-4">
                 {/* Reduced font size slightly for better fit on small screens */}
-                <h1 className="text-[#09325E] text-xl md:text-4xl font-bold">
+                <h1 className="text-[#09325E] text-2xl md:text-4xl font-bold text-center sm:text-start ">
                   Your vision matters
                 </h1>
                 {/* Reduced text size for better fit on small screens */}
-                <p className="text-[#64748b] text-xs md:text-base px-4">
+                <p className="text-[#64748b] text-xs md:text-base text-center sm:text-start  w-4/5 sm:px-4">
                   Let&apos;s shape it together, from your concept to a project
                   that reflects your vision.
                 </p>
               </div>
 
               {/* Reduced button container width for mobile */}
-              <div className="flex text-center">
+              <div className="flex justify-center sm:justify-start text-center">
                 <Link
                   href={"https://cal.com/briceroman/welcome-cupped"}
                   target="_blank"
                   className={
-                    "bg-[#09325E] text-white w-40 sm:w-60 font-bold flex items-center justify-center gap-2 rounded-full px-4 py-2 sm:px-6 sm:py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+                    "bg-[#09325E] text-white w-40 sm:w-44 md:w-60 font-bold flex items-center justify-center gap-2 rounded-full px-4 py-1.5 sm:px-6 sm:py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
                   }
                 >
                   <Calendar className="w-4 h-4" />

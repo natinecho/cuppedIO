@@ -50,10 +50,10 @@ export default function CuppedHero() {
               <Image
                 src={tropy}
                 alt="trophy"
-                className="-rotate-10 w-6 h-6"
+                className="-rotate-10 w-4 h-4 sm:w-6 sm:h-6"
               />
 
-              <p className="inline-flex flex-wrap  justify-center items-center  text-[12px]   md:text-[14px] gap-x-1">
+              <p className="inline-flex flex-wrap  sm:justify-center items-center  text-[10px]   md:text-[14px] gap-x-1">
                 <span className="text-[#005FC5]   whitespace-nowrap">
                   Nominated
                 </span>
@@ -68,7 +68,7 @@ export default function CuppedHero() {
               <Image
                 src={tropy}
                 alt="trophy"
-                className="rotate-10 w-6 h-6"
+                className="rotate-10 w-4 h-4 sm:w-6 sm:h-6"
               />
             </div>
           </div>
@@ -95,7 +95,7 @@ export default function CuppedHero() {
             <div className="absolute bottom-0 right-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
-            <h1 className="text-[20px] sm:text-[40px] md:text-[54px] font-bold text-[#0066CC] text-center relative border-dashed">
+            <h1 className="text-[22px] sm:text-[40px] md:text-[54px] font-bold text-[#0066CC] text-center relative border-dashed">
               Strategy, Design, Development, Scale
             </h1>
           </div>
@@ -136,7 +136,7 @@ export default function CuppedHero() {
             href={"https://cal.com/briceroman/welcome-cupped"}
             target="_blank"
             className={
-              "bg-[#09325E] text-white w-64 sm:w-56 font-bold flex items-center gap-2 rounded-full px-4 sm:px-6 py-2 sm:py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+              "bg-[#09325E] text-white w-64 sm:w-56 font-bold flex justify-center items-center gap-2 rounded-full px-4 sm:px-6 py-2 sm:py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
             }
           >
             <Calendar className="w-4 h-4" />

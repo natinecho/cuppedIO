@@ -95,7 +95,7 @@ export default function FeaturedArticle({
               <Link
                 href={"/blog/featured-article-slug"}
                 className={
-                  "bg-[#09325E] text-white text-center font-bold  flex  items-center gap-2  rounded-full px-2 py-2 sm:px-6 sm:py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer "
+                  "bg-[#09325E] text-white text-center font-bold  flex justify-center items-center gap-2  rounded-full px-2 py-2 sm:px-6 sm:py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b to-[#09325E] from-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer "
                 }
               >
                 Read more

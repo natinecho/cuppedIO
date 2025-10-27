@@ -86,7 +86,7 @@ export default function Footer() {
                   href={"https://cal.com/briceroman/welcome-cupped"}
                   target="_blank"
                   className={
-                    "bg-[#09325E] text-white w-40 font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+                    "bg-[#09325E] text-white w-40 font-bold flex justify-center items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
                   }
                 >
                   <Calendar className="w-4 h-4" />

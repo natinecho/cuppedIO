@@ -59,6 +59,9 @@
 .animate-scroll {
   animation: scroll 80s linear infinite;
 }
+.animate-scroll-skils {
+  animation: scroll 30s linear infinite;
+}
 
 .text-bubble-wrap {
     /* This is the magic property that makes the background and padding 

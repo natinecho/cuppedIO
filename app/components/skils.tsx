@@ -64,7 +64,7 @@ const Skills = () => {
           <div className="relative rounded-3xl overflow-hidden ">
             <div className="">
               {/* Header */}
-              <div className="text-center mb-12 p-2">
+              <div className="text-center mb-4 p-2">
                 <div className="  flex items-center justify-center text-[#09325E] font-bold text-[12px] xs:text-sm sm:text-lg  md:text-xl gap-2 mb-2">
                   <Image
                     src={topIcon}
@@ -96,7 +96,7 @@ const Skills = () => {
 
                 {/* Scrolling container */}
                 <div className="overflow-hidden group">
-                  <div className="flex gap-4 animate-scroll py-2 group-hover:[animation-play-state:paused]">
+                  <div className="flex gap-4 animate-scroll-skils py-1 sm:py-2 group-hover:[animation-play-state:paused]">
                     {/* First set of skills */}
                     {skills.map((skill, index) => (
                       <div
@@ -106,7 +106,7 @@ const Skills = () => {
                         <Image
                           src={skill.image}
                           alt={skill.name}
-                          className="object-contain w-10 h-10 sm:h-12"
+                          className="object-contain w-8 md:w-10 h-10 md:h-12"
                         />
                       </div>
                     ))}
@@ -120,7 +120,7 @@ const Skills = () => {
                         <Image
                           src={skill.image}
                           alt={skill.name}
-                          className="object-contain w-10 h-10 sm:h-12"
+                          className="object-contain w-8 md:w-10 h-10 md:h-12"
                         />
                       </div>
                     ))}

@@ -5,7 +5,7 @@ import React from "react";
 import Link from "next/link";
 import { MdArrowOutward } from "react-icons/md";
 import ButtonCard from "@/app/components/common/Button";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Calendar } from "lucide-react";
 
 import notfoundIcon from "@/public/images/404_Error_Page.svg";
 
@@ -80,7 +80,7 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
         {project.title}
       </h1>
 
-      <section className="bg-linear-to-b from-[#FDFEFF] to-[#F0F8FF] p-6 sm:p-10 rounded-2xl shadow-sm">
+      <section className="relative bg-linear-to-b from-[#FDFEFF] to-[#F0F8FF] p-6 sm:p-10 rounded-2xl shadow-sm">
         <section className="flex flex-col lg:flex-row items-start gap-8 lg:gap-16 mb-20">
           <div className="flex-1">
             <h2 className="text-2xl font-bold uppercase tracking-wider text-[#222222] mb-4">
@@ -101,11 +101,13 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
             </Link>
           </div>
 
-          <div className="lg:w-1/4 shrink-0 flex">
+          <div className="lg:w-1/5 shrink-0 flex ">
             <Image
               src={project.logoUrl}
               alt={`${project.title} Logo`}
-              className="object-contain w-44 sm:w-60"
+              className={`object-contain ${project.logoUrl <= 2 && "w-36"}   ${
+                project.logoUrl < 4 && "w-44"
+              }`}
             />
           </div>
         </section>
@@ -149,17 +151,22 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
       </section>
 
       {/* CTA */}
-      <section className="flex flex-col items-center text-center py-16 bg-white">
-        <h2 className="text-3xl sm:text-4xl font-extrabold text-[#222222] mb-8">
+      <section className="flex flex-col items-center text-center py-8 bg-white">
+        <h2 className="text-3xl sm:text-4xl font-extrabold text-[#222222] mb-4">
           Ready to Build <span className="text-[#19487B]">Your Product</span>?
         </h2>
-        <ButtonCard
-          content="Book a Call"
-          arrow={true}
-          calendar={true}
-          href="#"
-        />
       </section>
+      <div className="flex items-center justify-center">
+        <Link
+          className={
+            "bg-[#09325E] text-center justify-center text-white font-bold w-40 sm:w-44 flex  items-center gap-2  rounded-full px-6 py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
+          }
+          href={"https://cal.com/briceroman/welcome-cupped"}
+        >
+          <Calendar className="w-4 h-4" />
+          Book a call
+        </Link>
+      </div>
     </div>
   );
 };

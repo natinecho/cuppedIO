@@ -124,7 +124,7 @@ export default function Header() {
               href={"https://cal.com/briceroman/welcome-cupped"}
               target="_blank"
               className={
-                "bg-[#09325E] text-center text-white font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
+                "bg-[#09325E] text-center justify-center text-white font-bold flex items-center gap-2 rounded-full px-4 py-2 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-[3px] border-t-[6px] border-[#0095FF] cursor-pointer"
               }
             >
               <Calendar className="w-4 h-4" />
@@ -235,7 +235,7 @@ export default function Header() {
         <div className="px-6 mt-6">
           <Link
             className={
-              "bg-[#09325E] text-center text-white font-bold  flex  items-center gap-2  rounded-full px-6 py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
+              "bg-[#09325E] text-center justify-center text-white font-bold  flex  items-center gap-2  rounded-full px-6 py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
             }
             onClick={() => {
               setIsMenuOpen(false);

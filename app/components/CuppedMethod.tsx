@@ -365,7 +365,7 @@ const CuppedMethod = () => {
         </div>
 
         {/* CTA Box */}
-        <Link href={"https://cal.com/briceroman/welcome-cupped"}className="flex items-center justify-center pb-2 relative mb-12">
+        <Link href={"https://cal.com/briceroman/welcome-cupped"}className="flex items-center justify-center pb-2 relative mb-12 active:scale-99">
           {/* lower card (visual peek effect) */}
           <div className="absolute inset-0 flex justify-center pointer-events-none z-0">
             {/* The translate-y-0.5 is subtle but effective */}

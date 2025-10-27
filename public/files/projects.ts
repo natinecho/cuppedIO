@@ -31,7 +31,7 @@ export interface ProjectData {
 
 export const projects: ProjectData[] = [
   {
-    id: "vibe-marketing",
+    id: "1",
     slug: "vibe-marketing",
     title: "VibeMarketing",
     aboutProject: `
@@ -57,7 +57,7 @@ export const projects: ProjectData[] = [
     },
   },
   {
-    id: "clickup",
+    id: "2",
     slug: "clickup",
     title: "ClickUp",
     aboutProject: `
@@ -79,7 +79,7 @@ the database that fuels app creation, enabling businesses to launch custom tools
     },
   },
   {
-    id: "twice",
+    id: "3",
     slug: "twice",
     title: "Twice",
     aboutProject: `
@@ -99,7 +99,7 @@ More than just another social app, Twice redefines networking by turning fragmen
     },
   },
   {
-    id: "porteiro",
+    id: "4",
     slug: "porteiro",
     title: "Porteiro",
     aboutProject: `
@@ -116,7 +116,7 @@ Built to deliver a seamless experience across web, iOS, and Android, Porteiro tr
     },
   },
   {
-    id: "siren-x",
+    id: "5",
     slug: "siren-x",
     title: "Siren X",
     aboutProject: `
@@ -140,7 +140,7 @@ at scale.
     },
   },
   {
-    id: "l-imprimante",
+    id: "6",
     slug: "l-imprimante",
     title: "L’imprimante",
     aboutProject: `

@@ -39,17 +39,17 @@ export function ProjectCard({
           {title}
         </h3>
 
-        <p className="text-[10px] sm:text-sm md:text-base leading-relaxed mb-5 min-h-12 grow">
+        <p className="text-[10px] sm:text-sm md:text-base leading-relaxed mb-5 min-h-12 grow ">
           {description}
           <span className="text-[#007EEB] font-bold">{subtitle}</span>
         </p>
 
         {/* Link Button */}
-        <div className="mt-auto  absolute bottom-3 right-4">
+        <div className="mt-auto absolute bottom-2 sm:bottom-3 right-4 sm:right-4">
           <Link
             href={`/projects/${slug}`}
             className={
-              "bg-[#09325E] text-white sm:font-bold flex items-center gap-2 rounded-full px-1 py-1 sm:px-4 sm:py-2  transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border border-t-2 sm:border-[3px] sm:border-t-[6px] border-[#0095FF] cursor-pointer shadow-lg hover:shadow-xl"
+              "bg-[#09325E] text-white sm:font-bold flex items-center gap-2 rounded-full px-2 py-1.5 sm:px-4 sm:py-2  transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-2 border-x-4 sm:border-[3px] sm:border-t-[6px] border-[#0095FF] cursor-pointer shadow-lg hover:shadow-xl"
             }
           >
             <Calendar className="w-3 h-3 sm:w-4 sm:h-4" />
