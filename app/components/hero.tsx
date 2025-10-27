@@ -87,7 +87,7 @@ export default function CuppedHero() {
             <span className="font-extrabold">in One Partner</span>
           </h1>
 
-          <div className="inline-flex px-1  items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm leading-[28px] sm:leading-[50px] lg:leading-[64px]">
+          <div className=" w-[80%] sm:w-auto inline-flex px-1  items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm leading-[28px] sm:leading-[50px] lg:leading-[64px]">
             {/* Corner circles */}
             <div className="absolute top-0 left-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
             <div className="absolute top-0 right-0   w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
