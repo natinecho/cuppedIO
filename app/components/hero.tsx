@@ -243,7 +243,7 @@ export default function CuppedHero() {
                 alt="trophy"
                 width={14}
                 height={14}
-                className="-rotate-12 w-10"
+                className="-rotate-12 w-7 md:w-10"
                 priority
               />
               </div>
@@ -254,7 +254,7 @@ export default function CuppedHero() {
                 alt="trophy"
                 width={14}
                 height={14}
-                className="scale-x-[-1] w-10"
+                className="scale-x-[-1] w-7 md:w-10"
                 priority
               />
               </div>
