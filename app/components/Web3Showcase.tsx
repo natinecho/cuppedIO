@@ -10,8 +10,8 @@ export default function Web3Showcase() {
   return (
     <section className=" px-4 md:px-8">
       <div className="max-w-7xl mx-auto flex flex-col items-center gap-8 mb-6">
-        <div className="w-full">
-          <div className="flex w-4/5 xs:w-[50%]  md:w-[40%] items-center justify-center mb-3 bg-white py-2  md:py-3 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
+        <div className="w-full flex flex-col items-center justify-center">
+          <div className="inline-flex items-center justify-center mb-3 bg-white py-2 px-2 md:py-3 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
             {/* Dashed border frame */}
             {/* <div className="absolute top-4 left-4 sm:left-7 right-4 sm:right-7 bottom-4 border-2 border-dashed border-blue-300 rounded-sm pointer-events-none"></div> */}
 

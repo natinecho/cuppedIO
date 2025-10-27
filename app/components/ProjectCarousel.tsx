@@ -410,17 +410,19 @@ export default function OurWorkCarousel() {
           {projects.map((project) => (
             <CarouselItem
               key={project.id}
-              className="
+              className={`
                 shrink-0
-                basis-[85%]       
-                xs:basis-[49%]
+                basis-[60%]
+                sm:basis-[50%]
                 md:basis-[40%]   
                 ds:basis-[35%]
                 lg:basis-[30%]
                 xl:basis-[25%]    
                 transition-all
-                py-3
-              "
+                py-3 ml-1 mt-2 sm:ml-2 ${
+             project.id === 6 && "mr-4"}
+
+              `}
             >
               <ProjectCard
                 title={project.title}
