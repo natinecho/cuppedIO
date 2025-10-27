@@ -220,11 +220,11 @@ export default function TestimonialsCarousel() {
             ))}
           </div>
           <div className="flex gap-3 items-center justify-center">
-            <span className="h-0.5 w-12 sm:w-16 md:w-32 bg-gradient-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-0.5 w-12 sm:w-16 md:w-32 bg-linear-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
             <h2 className="text-[#09325E] text-lg xs:text-2xl sm:text-4xl font-bold mb-3">
               Our clients say it better than we ever could
             </h2>
-            <span className="h-0.5 w-12 sm:w-16 md:w-32 bg-gradient-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
+            <span className="h-0.5 w-12 sm:w-16 md:w-32 bg-lineaer-to-r from-transparent via-[#bfe1ff] to-transparent rounded-full" />
           </div>
           <p className="text-gray-500">
             Stories from people who turned their ideas into successful projects
