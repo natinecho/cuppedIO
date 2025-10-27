@@ -161,7 +161,7 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
       <div className="flex items-center justify-center">
         <Link
           className={
-            "bg-[#09325E] text-center justify-center text-white font-bold w-40 sm:w-44 flex  items-center gap-2  rounded-full px-6 py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
+            "bg-[#09325E] text-center justify-center text-white font-bold w-44 flex  items-center gap-2  rounded-full px-6 py-3 transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] border-4 border-t-8 border-[#0095FF] cursor-pointer"
           }
           href={"https://cal.com/briceroman/welcome-cupped"}
         >

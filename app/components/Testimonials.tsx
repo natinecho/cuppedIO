@@ -246,10 +246,9 @@ export default function TestimonialsCarousel() {
                   key={index}
                   className="
                     shrink-0
-                    basis-[85%]       
-                    xs:basis-[49%] 
-                    sm: basis-[40%]
-                    md: basis-[35%]  
+                    basis-[80%] 
+                    sm:basis-[60%]
+                    md:basis-[40%]
                     lg:basis-[25%]     
                     transition-all
                     py-3

@@ -39,7 +39,7 @@ export function ProjectCard({
           {title}
         </h3>
 
-        <p className="text-[10px] sm:text-sm md:text-base leading-relaxed mb-5 min-h-12 grow ">
+        <p className="text-[10px] xs:text-[11px] sm:text-base leading-relaxed mb-5 min-h-12 grow ">
           {description}
           <span className="text-[#007EEB] font-bold">{subtitle}</span>
         </p>
@@ -49,7 +49,7 @@ export function ProjectCard({
           <Link
             href={`/projects/${slug}`}
             className={
-              "bg-[#09325E] text-white sm:font-bold flex items-center gap-2 rounded-full px-4 py-2  transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-3 border-x-4 sm:border-[3px] sm:border-t-[6px] border-[#0095FF] cursor-pointer shadow-lg hover:shadow-xl"
+              "bg-[#09325E] text-white font-bold flex items-center gap-2 rounded-full px-6 py-2  transition-all duration-300 ease-in-out hover:bg-linear-to-b from-[#09325E] to-[#1268C4] text-center border-3 border-x-4 sm:border-[3px] sm:border-t-[6px] border-[#0095FF] cursor-pointer shadow-lg hover:shadow-xl"
             }
           >
 

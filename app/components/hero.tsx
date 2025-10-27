@@ -46,7 +46,7 @@ export default function CuppedHero() {
               />
             </div>
 
-            <div className="flex items-center text-gray-600 font-manrope gap-1 sm:gap-2">
+            <div className="inline-flex items-center text-gray-600 font-manrope gap-1 sm:gap-2">
               <Image
                 src={tropy}
                 alt="trophy"
@@ -95,7 +95,7 @@ export default function CuppedHero() {
             <div className="absolute bottom-0 right-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
-            <h1 className="text-[22px] sm:text-[30px] md:text-[40px] lg:text-[54px] font-bold text-[#0066CC] text-center relative border-dashed">
+            <h1 className="text-[22px] sm:text-[px] md:text-[40px] lg:text-[54px] font-bold text-[#0066CC] text-center relative border-dashed">
               Strategy, Design, Development, Scale
             </h1>
           </div>
