@@ -3,6 +3,7 @@ import Image from "next/image";
 import dev from "@/public/images/dev.svg";
 import medium from "@/public/images/medium.svg";
 import substack from "@/public/images/substack.svg";
+import Link from "next/link";
 
 export default function TheyTalkAboutUs() {
   return (
@@ -25,9 +26,16 @@ export default function TheyTalkAboutUs() {
 
         {/* logos row (simple placeholders) */}
         <div className="flex items-center  justify-center gap-6 sm:gap-8 mb-10 xs:mb-12 sm:mb-16 md:mb-20 ">
+          <Link href={"https://dev.to/johanes1977/cupped-co-building-digital-products-with-startups-that-dare-to-grow-1ah2"}>
+          
           <Image src={dev} alt="Dev" className="w-8 sm:w-12 md:w-16" />
+          </Link> 
+          <Link href={"https://leaclemenceau.substack.com/p/why-startups-choose-cupped-agency?r=6fifwn&utm_campaign=post&utm_medium=web&triedRedirect=true"}>
           <Image src={substack} alt="Substack" className="w-20 sm:w-36" />
+          </Link> 
+          <Link href={"https://medium.com/@Claratechblogs/cupped-co-building-scaling-and-optimizing-startups-like-a-true-cto-f5b293c7dfd0"}>
           <Image src={medium} alt="Medium" className="w-20 sm:w-36" />
+          </Link> 
         </div>
 
         <AboutInvestors />

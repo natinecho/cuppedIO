@@ -236,6 +236,28 @@ export default function CuppedHero() {
 
           {/* Main Frame */}
           <div className="relative w-[97%] p-2 rounded-3xl  bg-white border border-gray-100/80 z-10 shadow-[0_0_20px_5px_rgba(0,149,255,0.1),0_0_5px_2px_rgba(0,149,255,0.1)] sm:shadow-[0_0_40px_10px_rgba(0,149,255,0.2),0_0_10px_2px_rgba(0,149,255,0.2)]">
+              
+              <div className="absolute -left-2 top-0 z-10">
+                   <Image
+                src={topIcon}
+                alt="trophy"
+                width={14}
+                height={14}
+                className="-rotate-12 w-10"
+                priority
+              />
+              </div>
+              
+              <div className="absolute -right-2 top-0 z-10">
+                   <Image
+                src={topIcon}
+                alt="trophy"
+                width={14}
+                height={14}
+                className="scale-x-[-1] w-10"
+                priority
+              />
+              </div>
             <div className="relative rounded-3xl overflow-hidden bg-gray-900 ">
               <div className="aspect-video w-full h-64 sm:h-auto">
                 <iframe
