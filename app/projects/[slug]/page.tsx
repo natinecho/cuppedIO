@@ -106,7 +106,9 @@ const VibeMarketingDetail: React.FC<Props> = ({ params }) => {
               src={project.logoUrl}
               alt={`${project.title} Logo`}
               className={`object-contain ${project.logoUrl <= 2 && "w-36"}   ${
-                project.logoUrl < 4 && "w-44"
+                project.logoUrl <= 4 && "w-44"
+              }    ${
+                project.logoUrl <= 3 && "w-60"
               }`}
             />
           </div>
