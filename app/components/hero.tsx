@@ -22,7 +22,7 @@ export default function CuppedHero() {
 
   return (
     <section className="relative w-full pt-16 pb-10 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto ">
         {/* Top Badge */}
         <div className="text-center mb-4">
           <div className="flex flex-col items-center justify-center gap-2 px-2 sm:px-4 py-2 rounded-full  font-medium">
@@ -87,7 +87,7 @@ export default function CuppedHero() {
             <span className="font-extrabold">in One Partner</span>
           </h1>
 
-          <div className=" w-[80%] sm:w-auto inline-flex px-2  items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm">
+          <div className="inline-flex px-1  items-center justify-center py-2 relative mx-auto border-2 border-dashed border-blue-300 rounded-sm leading-[28px] sm:leading-[50px] lg:leading-[64px]">
             {/* Corner circles */}
             <div className="absolute top-0 left-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white -translate-x-1/2 -translate-y-1/2"></div>
             <div className="absolute top-0 right-0   w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 -translate-y-1/2"></div>
@@ -95,7 +95,7 @@ export default function CuppedHero() {
             <div className="absolute bottom-0 right-0  w-4 h-4 rounded-full border-2 border-blue-300 bg-white translate-x-1/2 translate-y-1/2"></div>
 
             {/* Main text */}
-            <h1 className="text-[22px] sm:text-[40px] md:text-[54px] font-bold text-[#0066CC] text-center relative border-dashed">
+            <h1 className="text-[22px] sm:text-[40px] lg:text-[54px] font-bold text-[#0066CC] text-center relative border-dashed">
               Strategy, Design, Development, Scale
             </h1>
           </div>
@@ -192,7 +192,7 @@ export default function CuppedHero() {
         </div>
 
         {/* Main Showcase Image Container */}
-        <div className="relative w-full sm:px-4 z-10 ">
+        <div className="relative  flex items-center justify-center  sm:px-4 md:px-6 lg:px-10 z-10 ">
           {/* Decorative dots - left (Preserved) */}
           <div className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-24  -z-1">
             <div className="grid grid-cols-16 gap-2 opacity-30">
@@ -235,7 +235,7 @@ export default function CuppedHero() {
           </div>
 
           {/* Main Frame */}
-          <div className="relative p-2 rounded-3xl  bg-white border border-gray-100/80 z-10 shadow-[0_0_20px_5px_rgba(0,149,255,0.1),0_0_5px_2px_rgba(0,149,255,0.1)] sm:shadow-[0_0_40px_10px_rgba(0,149,255,0.2),0_0_10px_2px_rgba(0,149,255,0.2)]">
+          <div className="relative w-[97%] p-2 rounded-3xl  bg-white border border-gray-100/80 z-10 shadow-[0_0_20px_5px_rgba(0,149,255,0.1),0_0_5px_2px_rgba(0,149,255,0.1)] sm:shadow-[0_0_40px_10px_rgba(0,149,255,0.2),0_0_10px_2px_rgba(0,149,255,0.2)]">
             <div className="relative rounded-3xl overflow-hidden bg-gray-900 ">
               <div className="aspect-video w-full h-64 sm:h-auto">
                 <iframe

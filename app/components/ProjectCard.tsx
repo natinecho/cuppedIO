@@ -22,7 +22,7 @@ export function ProjectCard({
     <div className=" rounded-4xl overflow-hidden min-h-[50px] transition-all duration-300  hover:scale-[1.01] border border-gray-100  sm:shadow-[0_0_10px_5px_rgba(0,149,255,0.1),0_0_5px_4px_rgba(0,149,255,0.1)] shadow-[0_0_3px_2px_rgba(0,149,255,0.1),0_0_3px_2px_rgba(0,149,255,0.1)]">
       {/* Image Section - Replaced Next/Image with standard img */}
       <div className="flex items-center justify-center border-b border-gray-100">
-        <div className="w-full h-[148px] sm:h-[168px] md:h-[260px] relative">
+        <div className="w-full h-[148px] sm:h-[255px] md:h-[290px] relative">
           <Image
             src={image}
             alt={title}
