@@ -18,21 +18,21 @@ import Link from "next/link";
 import RatingStars from "./common/RattingStar";
 
 export default function CuppedHero() {
-  const youtubeEmbedUrl = "https://www.youtube.com/embed/h_gKVGi05go";
+  const youtubeEmbedUrl = "https://www.youtube.com/embed/HFvZtnd0MmI";
 
   return (
-    <section className="relative w-full pt-12 pb-10 overflow-hidden">
+    <section className="relative w-full pt-16 pb-10 overflow-hidden">
       <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
         {/* Top Badge */}
         <div className="text-center mb-4">
           <div className="flex flex-col items-center justify-center gap-2 px-2 sm:px-4 py-2 rounded-full  font-medium">
-            <div className="flex items-center text-[#09325E] font-semibold xs:font-bold   text-[14px]   md:text-[16px] gap-1 sm:gap-2">
+            <div className="inline-flex items-center text-[#09325E] font-bold    text-[14px]   md:text-[18px] gap-1 sm:gap-2">
               <Image
                 src={topIcon}
                 alt="trophy"
                 width={14}
                 height={14}
-                className="-rotate-12 w-6 "
+                className="-rotate-12 w-4 "
                 priority
               />
               Coding the Perfect Cup, From Bean to Brew ☕
@@ -41,7 +41,7 @@ export default function CuppedHero() {
                 alt="trophy"
                 width={14}
                 height={14}
-                className="scale-x-[-1] w-6"
+                className="scale-x-[-1] w-4"
                 priority
               />
             </div>

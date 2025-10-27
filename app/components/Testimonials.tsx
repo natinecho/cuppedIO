@@ -219,8 +219,8 @@ export default function TestimonialsSwiperEqualSlides() {
             spaceBetween={24}
             loop={true}
             breakpoints={{
-              0: { slidesPerView: 1 },
-              640: { slidesPerView: 2 },
+              0: { slidesPerView: 1.25 },
+              640: { slidesPerView: 2.5 },
               1024: { slidesPerView: 3 },
             }}
             pagination={{
@@ -266,9 +266,6 @@ export default function TestimonialsSwiperEqualSlides() {
             ))}
           </Swiper>
         </div>
-
-        {/* Custom Pagination Container */}
-        <div className="swiper-pagination-custom flex justify-center gap-2 mt-4" />
       </div>
     </section>
   );

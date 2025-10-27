@@ -95,71 +95,31 @@ html {
   scroll-behavior:smooth;
 }
 
-
-/* Add this to your global CSS file (e.g., globals.css) */
-.swiper-pagination-custom {
-  position: static !important; /* Override Swiper's absolute positioning */
-  display: flex;
-  justify-content: center;
-  gap: 8px; /* For gap-2 */
+.swiper {
+    /* Ensure no internal space is reserved for pagination at the bottom */
+    padding-bottom: 0px !important; 
 }
 
-/* Base dot styles */
+/* 3. Target the pagination element and change it from absolute to relative/static positioning */
+.swiper-pagination {
+    /* Use 'position: static' to make it flow right after the slides */
+    position: static !important;
+    /* Add margin on top to create the desired space between slides and dots */
+    margin-top: 1.5rem; 
+    /* Ensure it takes up the full width and is centered */
+    left: 0 !important;
+    width: 100% !important;
+    transform: none !important;
+}
+
+/* 4. (Optional) Style the dots to match your design */
 .swiper-pagination-bullet {
-  background: #bfdbfe; /* bg-blue-200 */
-  opacity: 1; /* Make sure it's not transparent */
-  width: 8px; /* w-2 */
-  height: 8px; /* h-2 */
-  border-radius: 9999px; /* rounded-full */
-  transition: all 300ms ease;
-  margin: 0 !important; /* Override Swiper's default margins */
+    background: #D1D5DB; /* Inactive dot color */
+    opacity: 1; 
 }
 
-/* Active dot styles */
 .swiper-pagination-bullet-active {
-  background: #2563eb; /* bg-blue-600 */
-  width: 32px; /* w-8 */
+    background: #0066ff; /* Active dot color (Adjust this to your blue) */
+    transform: scale(1.2); 
+    transition: all 0.3s ease;
 }
-
-/* :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
-} */

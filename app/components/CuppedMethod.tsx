@@ -352,20 +352,20 @@ const CuppedMethod = () => {
   const shouldShowDots = dotCount > 1;
 
   return (
-    <section className="w-full px-4 font-inter py-8 xs:py-12 md:py-20 rounded-xl scroll-mt-24" id="oursolution">
+    <section className="w-full px-4 font-inter py-12 md:py-20 rounded-xl" id="oursolution">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
-        <div className="text-center mb-4 xs:mb-8 sm:mb-12">
-          <h2 className="text-xl xs:text-[22px] md:text-3xl lg:text-5xl font-extrabold text-[#09325E] font-manrope mb-3">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-5xl font-extrabold text-[#09325E] font-manrope mb-3">
             The Cupped Method
           </h2>
-          <p className="text-gray-600 text-[9px] xs:text-sm sm:text-lg max-w-2xl mx-auto">
+          <p className="text-gray-600 text-sm sm:text-lg max-w-2xl mx-auto">
             We co-build your digital products that spark innovation and deliver real business value.
           </p>
         </div>
 
         {/* CTA Box */}
-        <Link href="#" className="flex items-center justify-center pb-2  relative mb-4 xs:mb-8 sm:mb-12 group">
+        <Link href={"https://cal.com/briceroman/welcome-cupped"}className="flex items-center justify-center pb-2 relative mb-12">
           {/* lower card (visual peek effect) */}
           <div className="absolute inset-0 flex justify-center pointer-events-none z-0">
             {/* The translate-y-0.5 is subtle but effective */}
@@ -373,14 +373,14 @@ const CuppedMethod = () => {
           </div>
 
           {/* Main component card */}
-          <div className="relative w-full max-w-2xl px-4 py-3 sm:px-6 sm:py-4 text-center bg-white group-hover:bg-[#004475]  group rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 transition-all duration-300 ease-out hover:scale-[1.01] hover:shadow-[0_0_20px_10px_rgba(0,102,255,0.3)]">
+          <div className="relative w-full max-w-2xl px-4 py-3 sm:px-6 sm:py-4 text-center bg-white hover:bg-[#004475]  group rounded-2xl border-[3px] border-[#0066ff] shadow-xl shadow-[#007EEB]/40 z-10 transition-all duration-300 ease-out hover:scale-[1.01] hover:shadow-[0_0_20px_10px_rgba(0,102,255,0.3)]">
             {/* First line of text */}
-            <h3 className="text-base xs:text-xl sm:text-2xl md:text-3xl font-extrabold mb-1.5 text-slate-900 group-hover:text-white">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold mb-1.5 text-slate-900 group-hover:text-white">
               Ready to bring your idea to life?
             </h3>
 
             {/* Second line of text */}
-            <p className="text-base xs:text-xl sm:text-2xl md:text-4xl font-extrabold text-slate-700 group-hover:text-white">
+            <p className="text-xl sm:text-2xl md:text-4xl font-extrabold text-slate-700 group-hover:text-white">
               {/* "Book a free call" with its gradient underline */}
               <span className="relative inline-block transition-all duration-300">
                 <span className="text-[#0066ff] group-hover:text-white transition-colors duration-300">
@@ -399,7 +399,7 @@ const CuppedMethod = () => {
 
         {/* Tagline */}
         <div className="mx-auto text-center mb-12">
-          <p className="inline-block bg-[#DBF0FF] px-4 py-2 rounded-full text-[#006BAC] text-[10px] xs:text-xs sm:text-lg font-semibold shadow-inner shadow-blue-100">
+          <p className="inline-block bg-[#DBF0FF] px-4 py-2 rounded-full text-[#006BAC] text-sm sm:text-lg font-semibold shadow-inner shadow-blue-100">
             Built for those who don&apos;t settle for average
           </p>
         </div>
@@ -417,7 +417,7 @@ const CuppedMethod = () => {
 
              <div
                 key={index}
-                className={`shrink-0 relative ${index === 0 && "ml-2" } ${index === 3 && "mr-2"} mt-2 w-[168px] sm:w-80 bg-white border-2 border-blue-100 rounded-2xl p-2 sm:p-6 hover:border-blue-300 transition-colors sm:shadow-[0_0_10px_5px_rgba(0,149,255,0.1),0_0_5px_4px_rgba(0,149,255,0.1)] shadow-[0_0_3px_2px_rgba(0,149,255,0.1),0_0_3px_2px_rgba(0,149,255,0.1)] flex flex-col`}
+                className="shrink-0 relative w-[168px] sm:w-80 bg-white border-2 border-blue-100 rounded-2xl p-2 sm:p-6 hover:border-blue-300 transition-colors sm:shadow-[0_0_10px_5px_rgba(0,149,255,0.1),0_0_5px_4px_rgba(0,149,255,0.1)] shadow-[0_0_3px_2px_rgba(0,149,255,0.1),0_0_3px_2px_rgba(0,149,255,0.1)] flex flex-col"
               >
                 {/* Icon */}
                 <div className="bg-[#2A6CCB] border-2 border-[#DAF0FF] mx-auto rounded-2xl w-12 h-12 flex items-center justify-center mb-4">
@@ -443,7 +443,7 @@ const CuppedMethod = () => {
                 </ul>
 
                 {/* Description */}
-                <p className="inline bg-[#DBF0FF] mt-auto w-11/12 mx-auto text-[9px] sm:text-sm  p-2 rounded-xl text-[#006BAC] text-bubble-wrap">
+                <p className="mt-auto w-11/12 mx-auto text-[9px] sm:text-sm bg-[#DBF0FF] p-1 rounded-xl text-[#006BAC]">
                   {service.description}
                 </p>
               </div>

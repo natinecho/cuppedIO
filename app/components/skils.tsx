@@ -96,7 +96,7 @@ const Skills = () => {
 
                 {/* Scrolling container */}
                 <div className="overflow-hidden group">
-                  <div className="flex gap-4 animate-scroll py-3 group-hover:[animation-play-state:paused]">
+                  <div className="flex gap-4 animate-scroll py-2 group-hover:[animation-play-state:paused]">
                     {/* First set of skills */}
                     {skills.map((skill, index) => (
                       <div
@@ -106,7 +106,7 @@ const Skills = () => {
                         <Image
                           src={skill.image}
                           alt={skill.name}
-                          className="object-contain w-10 h-10 sm:w-12 sm:h-12"
+                          className="object-contain w-10 h-10 sm:h-12"
                         />
                       </div>
                     ))}
@@ -120,7 +120,7 @@ const Skills = () => {
                         <Image
                           src={skill.image}
                           alt={skill.name}
-                          className="object-contain w-10 h-10 sm:w-12 sm:h-12"
+                          className="object-contain w-10 h-10 sm:h-12"
                         />
                       </div>
                     ))}

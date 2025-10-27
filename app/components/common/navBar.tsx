@@ -82,7 +82,7 @@ export default function Header() {
   // =========================================================================
   return (
     <>
-      <header className="w-full flex items-center justify-center fixed top-6 left-1/2 -translate-x-1/2 z-40 px-4 ">
+      <header className="w-full flex items-center justify-center fixed top-8 left-1/2 -translate-x-1/2 z-40">
         {/* DESKTOP NAVBAR */}
         <div className="w-full max-w-7xl bg-[#0000000e] backdrop-blur-xl text-black justify-between gap-2 items-center px-4 md:px-6 py-4 rounded-full shadow-lg hidden ds:flex">
           {/* Logo */}

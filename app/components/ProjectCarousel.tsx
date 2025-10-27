@@ -21,7 +21,7 @@ const projects = [
     slug: "clickup",
     description: "We built an AI app builder powered by ClickUp AI via the",
     image: clickup,
-    subtitle: " database",
+    subtitle: " database.",
   },
   {
     id: 2,
@@ -47,7 +47,7 @@ const projects = [
     description:
       "Porteiro is an AI-powered platform for effortless service booking.",
     image: porteiro,
-    subtitle: " effortless service booking",
+    subtitle: " effortless service booking.",
   },
   {
     id: 5,
@@ -64,7 +64,7 @@ const projects = [
     description:
       "L'imprimante is a SaaS copy-trading bot fully integrated with",
     image: limprente,
-    subtitle: " Telegram and MT5",
+    subtitle: " Telegram and MT5.",
   },
 ];
 

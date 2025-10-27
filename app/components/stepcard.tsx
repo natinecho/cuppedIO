@@ -103,7 +103,7 @@ export function StepCard({
         </div>
 
         {/* Description */}
-        <p className="text-[10px] xs:text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
+        <p className="text-[10px] xs:text-xs sm:text-sm text-gray-600 leading-relaxed mb-4 w-11/12">
           {description}
         </p>
 
@@ -115,7 +115,7 @@ export function StepCard({
 
       {/* Large decorative number in the corner */}
       <div
-        className="absolute bottom-2 right-2 sm:bottom-3 sm:right-3 text-[80px] xs:text-[100px] ds:text-[120px] lg:text-[140px] font-extrabold opacity-40 sm:opacity-60 bg-linear-to-b from-[#266ACA] to-[#F5FAFD] bg-clip-text text-transparent translate-x-1/5 translate-y-1/5 select-none"
+        className="absolute bottom-2 right-2 sm:bottom-3  text-[80px] xs:text-[100px] ds:text-[120px] font-extrabold opacity-40 sm:opacity-60 bg-linear-to-b from-[#266ACA] to-[#F5FAFD] bg-clip-text text-transparent translate-x-1/5 translate-y-1/5 select-none"
         style={{ lineHeight: 0.8 }} // Ensures the number fits vertically
         aria-hidden="true"
       >
